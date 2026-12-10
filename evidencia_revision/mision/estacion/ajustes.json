@@ -1,0 +1,47 @@
+{
+  "pose_retorno_m_rad": [
+    10.88,
+    8.2,
+    -1.5707963267948966
+  ],
+  "pose_acople_m_rad": [
+    11.17738099192313,
+    6.356349426865795,
+    -0.002188327310849513,
+    -3.0951610412412767
+  ],
+  "horizonte_s": 34.0,
+  "periodo_supervisor_s": 0.2,
+  "periodo_brazo_s": 0.02,
+  "dosis": {
+    "k_sigma": 2.0,
+    "tasa_sin_soporte_Gy_s": 0.001,
+    "presupuesto_Gy": {
+      "general": 8.0,
+      "camara": 6.0
+    },
+    "velocidades_m_s": [
+      0.35,
+      0.46
+    ],
+    "umbral_acelerar": 0.68,
+    "factor_retorno": 1.25,
+    "espera_contingencia_s": 1.5,
+    "anticipacion_m": 0.75,
+    "paso_perfil_m": 0.08,
+    "fraccion_velocidad_efectiva": 0.76,
+    "giro_estimado_rad_s": 0.42,
+    "asentamiento_s": 1.2,
+    "espera_inspeccion_s": 3.0,
+    "tolerancia_hito_m": 0.075,
+    "tolerancia_base_m": 0.012
+  },
+  "estiba_rad": [
+    0.0,
+    2.251474735072685,
+    -2.91469985083053,
+    0.0,
+    -0.9075712110370514,
+    0.0
+  ]
+}

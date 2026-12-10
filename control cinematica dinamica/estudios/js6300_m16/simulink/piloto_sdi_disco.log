@@ -1,0 +1,12 @@
+{Error using assert
+El resultado de Simulink no conserva los sellos o los nueve canales.
+
+Error in verificar_integracion_dosis_m16 (line 101)
+assert(numel(dosis.Time) == numel(tROS) ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+[Warning: Due to low available disk space or excessive disk usage, turning off
+recording of all data.
+Suggested Actions:
+    • Open Simulation Data Inspector preferences and change Storage options
+] 

@@ -1,0 +1,43 @@
+% Diagrama nativo PGF/TikZ. Requiere la biblioteca arrows.meta.
+\begingroup
+\definecolor{drlTinta}{HTML}{203949}
+\definecolor{drlLinea}{HTML}{557686}
+\definecolor{drlAzul}{HTML}{EDF4F7}
+\definecolor{drlVerde}{HTML}{E8F3F1}
+\definecolor{drlAmbar}{HTML}{80521B}
+\definecolor{drlAmbarClaro}{HTML}{FCF2E1}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\normalfont\normalsize,text=drlTinta,
+  paso dqn/.style={draw=drlLinea,fill=drlAzul,line width=.55pt,rounded corners=1mm,
+    minimum height=11mm,minimum width=37mm,align=center,inner sep=1.4mm},
+  flecha dqn/.style={-{Stealth[length=1.8mm,width=1.25mm]},draw=drlLinea,
+    line width=.7pt,shorten <=.35mm,shorten >=.5mm},
+  copia dqn/.style={flecha dqn,draw=drlAmbar,densely dashed},
+  rotulo dqn/.style={inner sep=.5mm}]
+
+  \node[paso dqn] (banco) at (19,43) {\textbf{Banco cartesiano}\\$\varepsilon$ codiciosa con máscara};
+  \node[paso dqn,minimum width=45mm] (memoria) at (75,43) {\textbf{Memoria circular}\\$(s,a,r,s',d)$};
+  \node[paso dqn] (lote) at (130,43) {\textbf{Muestreo}\\Lote de 96 transiciones};
+
+  \node[paso dqn,fill=drlVerde] (activa) at (19,26) {\textbf{Red activa $Q_\theta$}\\Elige $a^\star$ en $\mathcal A(s')$};
+  \node[paso dqn,minimum width=45mm,fill=drlVerde] (objetivo) at (75,26) {\textbf{Red objetivo $Q_{\bar\theta}$}\\Valora $a^\star$ en $s'$};
+  \node[paso dqn,fill=drlAmbarClaro,draw=drlAmbar] (meta) at (130,26) {\textbf{Objetivo TD}\\Forma $y$ con $r$ y $\gamma$};
+
+  \node[paso dqn,fill=drlVerde] (actual) at (19,9) {\textbf{Predicción activa}\\Evalúa $Q_\theta(s,a)$};
+  \node[paso dqn,minimum width=45mm] (ajuste) at (75,9) {\textbf{Pérdida Huber y Adam}\\Ajustan los parámetros $\theta$};
+  \node[paso dqn,fill=drlAmbarClaro,draw=drlAmbar] (copia) at (130,9) {\textbf{Copia periódica}\\$\bar\theta\gets\theta$ cada 200 ajustes};
+
+  \draw[flecha dqn] (banco.east) -- (memoria.west);
+  \draw[flecha dqn] (memoria.east) -- (lote.west);
+  \draw[draw=drlLinea,line width=.7pt] (lote.south) -- (130,34.5) -- (19,34.5);
+  \draw[flecha dqn] (19,34.5) -- (activa.north);
+  \draw[flecha dqn] (75,34.5) -- (objetivo.north);
+  \draw[flecha dqn] (130,34.5) -- (meta.north);
+  \draw[flecha dqn] (activa.east) -- node[rotulo dqn,above] {$a^\star$} (objetivo.west);
+  \draw[flecha dqn] (objetivo.east) -- (meta.west);
+  \draw[flecha dqn] (activa.south) -- (actual.north);
+  \draw[flecha dqn] (actual.east) -- (ajuste.west);
+  \draw[flecha dqn] (meta.south) -- (130,17.5) -| (ajuste.north);
+  \draw[copia dqn] (ajuste.east) -- (copia.west);
+  \draw[copia dqn] (copia.east) -- (152,9) -- (152,19) -- (96,19) -- (96,20.5);
+\end{tikzpicture}%
+\endgroup

@@ -1,0 +1,47 @@
+Datos adjuntos al preprint de inspección radiológica civil
+
+Estas tablas y señales proceden de simulaciones y sirven para repetir
+los cotejos numéricos del manuscrito. Se conservan las precisiones de
+exportación. El punto es separador decimal en CSV y las unidades figuran
+en cada encabezado. Cuando aparezca nan, la variable no se publica para
+ese estado. El PDF contiene los métodos, criterios y ejemplos manuales.
+
+mision/estacion y mision/ruta
+  Ajustes, señales sincronizadas, trazas de las seis articulaciones,
+  acuses y resúmenes. Descomprima el archivo manteniendo las carpetas
+  y ejecute python3 verificar_mision.py para repetir las comprobaciones
+  del Apéndice F con la biblioteca estándar. Las tasas del CSV supervisor
+  están en Gy(Si)/s y los presupuestos y acumulados en Gy(Si). La pose de
+  acople de ajustes.json tiene orden x, y, z, guiñada. La de regreso tiene
+  orden x, y, guiñada. Los canales conservan sus nombres de adquisición.
+
+campo/
+  Los archivos de recinto contienen tasas medias y desviaciones en
+  microGy(Si)/s, con arreglos z, x, y. Los vectores x_m, y_m, z_m son
+  bordes de celda. Se pueden cargar con numpy.load(..., allow_pickle=False).
+  El archivo de piscina conserva la tasa en Gy(Si)/h y sus bordes.
+  Los CSV de cotejo registran las salidas del integrador discreto por
+  caso. El Apéndice E identifica coeficientes y ejemplos. Ejecute
+  python3 verificar_campo.py con NumPy y SciPy para comparar las tasas
+  de mapa, la cobertura y los códigos de soporte.
+
+control/
+  Parámetros DH, propiedades inerciales, ganancias, nudos y traza de la
+  perturbación de J2. Par en N·m, ángulos en rad y tiempo en s. Véase A.
+
+aprendizaje/
+  120 escenarios comunes y sus 360 resultados por método, 20 092 filas
+  de decisiones del banco y 51 decisiones de la misión. El Apéndice B
+  define las acciones, máscaras, recompensas, retornos y estratos.
+
+estructura/
+  Reacciones, sondas de esfuerzo, factores de seguridad y fatiga por
+  tramo de unión. Las geometrías y criterios aparecen en el Apéndice C.
+
+electrotermica/
+  Series de corriente por fallo, temperaturas de carcasa y balances
+  CFD. Los tiempos están en segundos y la temperatura en grados Celsius.
+  El Apéndice D documenta cargas, montaje, criterios y resultados.
+
+La revisión de salidas se diferencia de volver a ejecutar los modelos
+completos de simulación o de comprobar el diseño con un prototipo.

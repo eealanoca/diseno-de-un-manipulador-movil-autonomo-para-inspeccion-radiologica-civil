@@ -1,0 +1,68 @@
+% Datos generados por exportar_comparacion_tex.py.
+\newcommand{\drlComparacionProtocolo}{%
+Ajuste emparejado & 50\,000 transiciones por red. Semillas 13, 29, 47, 61, 79. Inicialización emparejada y el mismo generador de casos por semilla. El corte final puede truncar el último episodio. \\
+Actualizaciones & 12\,373 ajustes Adam y 61 copias de la red objetivo por corrida completa. \\
+Exploración & $\epsilon_t=\max(0{,}06,1-t/37\,500)$ con $t$ transiciones previas. La elección exploratoria es uniforme sobre las acciones habilitadas. \\
+Cortes de validación & 10\,000 transiciones entre cortes y evaluación inicial. 40 casos fijos (100000--100039). La elección maximiza éxitos y desempata con menos pasos en éxitos, el primer corte y la menor semilla. \\
+Pesos seleccionados & DQN clásico semilla 47 (50\,000 transiciones) y Double DQN semilla 47 (50\,000 transiciones). \\
+Prueba de los tres métodos & 120 casos (200000--200119). Se reutilizaron los casos del estudio inicial y se excluyeron del ajuste y de la selección de esta corrida. \\
+}
+\newcommand{\drlComparacionExito}{%
+Transferencia completa & 119/120 (99,17~\%) & 118/120 (98,33~\%) & 119/120 (99,17~\%) \\
+IC 95~\% global [\%] & [95,43; 99,85] & [94,13; 99,54] & [95,43; 99,85] \\
+Con obstáculo & 54/55 & 53/55 & 54/55 \\
+Sin obstáculo & 65/65 & 65/65 & 65/65 \\
+Aproximación & 120/120 & 120/120 & 120/120 \\
+Bajada al agarre & 120/120 & 120/120 & 120/120 \\
+Levantamiento & 120/120 & 120/120 & 120/120 \\
+Traslado & 119/120 & 118/120 & 119/120 \\
+Bajada al depósito & 119/119 & 118/118 & 119/119 \\
+Retirada & 119/119 & 118/118 & 119/119 \\
+Término por horizonte & 1 & 2 & 1 \\
+Término sin acción admisible & 0 & 0 & 0 \\
+}
+\newcommand{\drlComparacionPares}{%
+Double DQN / DQN & 0 & 1 & -0,83 [-5,20; 3,58] & 1,000 \\
+Double DQN / Regla & 0 & 1 & -0,83 [-5,20; 3,58] & 1,000 \\
+DQN / Regla & 0 & 0 & 0,00 [-3,59; 3,59] & 1,000 \\
+}
+\newcommand{\drlComparacionOperacion}{%
+Acciones por éxito, P50 / P95 & 56,00 / 62,10 & 56,00 / 62,15 & 56,00 / 62,00 \\
+Longitud por éxito, P50 / P95 [m] & 1,05 / 1,17 & 1,05 / 1,17 & 1,05 / 1,16 \\
+Retorno acumulado medio & 41,91 & 41,56 & 41,94 \\
+Plan reducido, P50 / P95 [ms] & 5,34 / 6,26 & 5,29 / 6,53 & 3,93 / 4,88 \\
+Una decisión, P50 / P95 [$\mu$s] & 29,97 / 36,19 & 29,98 / 36,81 & 9,42 / 12,96 \\
+Holgura al trasladar, mín. / P05 [mm] & 19,12 / 19,81 & 19,12 / 19,97 & 18,38 / 19,07 \\
+Contactos del TCP / segmentos de traslado con caja & 0/1121 & 0/1193 & 0/1097 \\
+Contactos del TCP / segmentos de las seis fases con caja & 22/3139 & 30/3200 & 47/3115 \\
+Éxitos sin contactos del TCP / casos con caja & 46/55 & 44/55 & 39/55 \\
+Vetos de avance / segmentos de traslado con caja & 133/1121 & 198/1193 & 291/1097 \\
+Visitas repetidas / segmentos de traslado con caja & 74/1121 & 176/1193 & 77/1097 \\
+}
+\newcommand{\drlComparacionQ}{%
+Decisiones Q evaluadas & 6\,685 & 6\,746 \\
+Sesgo medio / MAE / RMSE & -1,72 / 2,26 / 3,38 & -2,10 / 2,85 / 4,10 \\
+Sesgo con igual peso por episodio & -1,81 & -2,33 \\
+Sobreestimación, decisiones [\%] & 26,28 & 16,90 \\
+Sesgo en traslado con caja & -5,58 & -4,92 \\
+Sesgo en episodios fallidos & 9,68 & 10,13 \\
+Decisiones con dos o más alternativas & 3\,639 & 3\,626 \\
+Margen Q admisible, P05 / P50 & 0,003 / 0,039 & 0,004 / 0,062 \\
+Máximo bruto vetado, decisiones [\%] & 0,00 & 2,03 \\
+}
+\newcommand{\drlComparacionSemillas}{%
+DQN clásico & 13 & 40\,000 & 35/40 & 48/55 & 113/120 \\
+DQN clásico & 29 & 50\,000 & 36/40 & 40/55 & 105/120 \\
+DQN clásico & 47* & 50\,000 & 40/40 & 54/55 & 119/120 \\
+DQN clásico & 61 & 50\,000 & 37/40 & 49/55 & 114/120 \\
+DQN clásico & 79 & 50\,000 & 39/40 & 51/55 & 116/120 \\
+Double DQN & 13 & 50\,000 & 39/40 & 51/55 & 116/120 \\
+Double DQN & 29 & 40\,000 & 37/40 & 45/55 & 110/120 \\
+Double DQN & 47* & 50\,000 & 40/40 & 53/55 & 118/120 \\
+Double DQN & 61 & 50\,000 & 40/40 & 54/55 & 119/120 \\
+Double DQN & 79 & 50\,000 & 40/40 & 53/55 & 118/120 \\
+}
+\newcommand{\drlComparacionTotal}{120}
+\newcommand{\drlComparacionDQNExitos}{119}
+\newcommand{\drlComparacionDobleExitos}{118}
+\newcommand{\drlComparacionReglaExitos}{119}

@@ -1,0 +1,14 @@
+{
+  "modelo": "aether_urdf_animacion_r07.slx",
+  "duracion_s": 6,
+  "posicion_final_rad": [
+    0,
+    2.2514747350726849,
+    -1.8325957145940461,
+    0,
+    -1.9896753472735358,
+    0
+  ],
+  "error_final_rad": 0,
+  "velocidad_maxima_rad_s": 0.3381575425739014
+}

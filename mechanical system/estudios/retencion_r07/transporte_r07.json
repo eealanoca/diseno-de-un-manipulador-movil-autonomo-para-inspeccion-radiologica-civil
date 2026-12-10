@@ -1,0 +1,29 @@
+{
+  "masa_estiba_kg": 40.03458381521168,
+  "com_estiba_m": [
+    -0.002740438231818519,
+    0.002004844646697011,
+    0.24071961400416128
+  ],
+  "inercia_z_kg_m2": 1.3459270158733156,
+  "semi_apoyo_m": [
+    0.14,
+    0.174
+  ],
+  "pendiente_max_deg": 5.0,
+  "pendiente_giro_max_deg": 3.0000000000000004,
+  "rendimiento": 0.9,
+  "aceleracion_frenado_m_s2": 0.6,
+  "muestras": 97,
+  "muestras_permitidas": 81,
+  "coef_rodadura": 0.0702,
+  "coef_lateral_giro": 0.65,
+  "velocidad_recta_m_s": 0.65,
+  "velocidad_giro_rad_s": 0.55,
+  "rpm_pico": 107.88837965138583,
+  "margen_minimo_mm": 101.27820459222275,
+  "par_pico_por_oruga_Nm": 5.036586224642158,
+  "adherencia_requerida": 0.4649459183298648,
+  "adherencia_pico_casos_descartados": 0.5393748022257611,
+  "adherencia_referencia": 0.55
+}

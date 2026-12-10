@@ -1,0 +1,17 @@
+{Error using ejecutar_actuacion_m20 (line 75)
+Error evaluating registered method 'Outputs' of MATLAB S-Function
+'intercambio_actuacion_m20' in 'aether_actuacion_ros_m20/Intercambio ROS 2'.
+The following is the MATLAB call stack (file names and line numbers) that
+produced this error:
+ ['/home/efr_al/Documents/personal_projects/semestre_ii2026/mecatronica_ii/proyecto_final/control
+ cinematica dinamica/matlab/js6300/intercambio_actuacion_m20.m'] [87]
+ ['/home/efr_al/Documents/personal_projects/semestre_ii2026/mecatronica_ii/proyecto_final/control
+ cinematica dinamica/matlab/js6300/intercambio_actuacion_m20.m'] [37]
+ ['/home/efr_al/Documents/personal_projects/semestre_ii2026/mecatronica_ii/proyecto_final/control
+ cinematica dinamica/matlab/js6300/intercambio_actuacion_m20.m'] [15]
+ ['/home/efr_al/Documents/personal_projects/semestre_ii2026/mecatronica_ii/proyecto_final/control
+ cinematica dinamica/matlab/js6300/ejecutar_actuacion_m20.m'] [75]
+Caused by:
+    Error using ejecutar_actuacion_m20 (line 75)
+    No llegó la solicitud ROS 2 para el paso 61.
+} 

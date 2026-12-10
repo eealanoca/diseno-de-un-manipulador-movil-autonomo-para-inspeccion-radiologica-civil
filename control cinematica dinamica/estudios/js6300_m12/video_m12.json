@@ -1,0 +1,13 @@
+{
+  "duracion_simulada_s": 168.697460952566,
+  "cuadros_originales": 507,
+  "frecuencia_video_hz": 24,
+  "frecuencia_sensores_hz": 10,
+  "resolucion": [
+    1280,
+    800
+  ],
+  "aceleracion": 4,
+  "visor_3d": "VTK, geometría de SDF y mallas URDF",
+  "rgb": "escena virtual del marco de cámara"
+}

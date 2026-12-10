@@ -1,0 +1,37 @@
+{
+  "modelo": "aether_urdf_r07.slx",
+  "version_matlab": "25.2.0.2998904 (R2025b)",
+  "sha256_cad": "6ea93ee7afc2805cb5ac1a451ff03394d874a8914dc64a250adb5edc2bd2254e",
+  "juntas_revolutas": 6,
+  "solidos_visuales": 44,
+  "masa_kg": 40.034583815211718,
+  "posturas_cotejadas_DH": 3,
+  "error_maximo_TCP_m": 1.1102230246251565E-16,
+  "estiba_rad": [
+    0,
+    2.2514747350726849,
+    -2.91469985083053,
+    0,
+    -0.90757121103705141,
+    0
+  ],
+  "tcp_estiba_m": [
+    0.18970169468078468,
+    0,
+    0.31141673396106317,
+    1
+  ],
+  "radio_oruga_m": 0.057532078993496952,
+  "comprobacion_dinamica_inversa": {
+    "muestras": 193,
+    "error_max_Nm": 1.0302869668521453E-13,
+    "pares_pico_Nm": [
+      0.016563082331631965,
+      29.412456572852417,
+      24.510682668589922,
+      0.017743145560715119,
+      0.10039850351651972,
+      4.4703436834954781E-5
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "estado": "sumergido",
+  "version": "0.16.0",
+  "historias": 540000,
+  "lotes": 18,
+  "semilla": 481123,
+  "malla": [
+    59,
+    54,
+    12
+  ],
+  "factor_virtual_fotones_s": 5e+16,
+  "max_Gy_h": 0.0,
+  "mediana_relativa_pct": null,
+  "fraccion_sin_puntaje": 1.0,
+  "xml_sha256": "5f1c3cb0c4f67c006d6185dfa77fd201a331529c7008187690deaa47a355038c",
+  "biblioteca_sha256": "335422df8b98e3ed1ef42bde0db4e37fc5e15e0fcffcd4c981d7e34703ee2352"
+}

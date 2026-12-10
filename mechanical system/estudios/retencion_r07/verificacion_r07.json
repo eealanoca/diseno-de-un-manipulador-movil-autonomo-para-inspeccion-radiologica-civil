@@ -1,0 +1,108 @@
+{
+  "revision": "AETHER-M07-R07",
+  "partes": 979,
+  "sha256_cad": "6ea93ee7afc2805cb5ac1a451ff03394d874a8914dc64a250adb5edc2bd2254e",
+  "sha256_propiedades": "e75f84307938849c29a0646b61738d013ff34f2c8dc543e6d52dcff308719999",
+  "step_solidos": 992,
+  "error_volumen_step_mm3": 0.013618797063827515,
+  "error_volumen_step_relativo": 1.1353173708784388e-09,
+  "estiba_radio_conservador_mm": 328.8646258426157,
+  "estiba_interferencias": [],
+  "motores_y_equipos_fuera_de_reserva": [],
+  "extraccion_rectilinea": {
+    "bateria": [],
+    "potencia": [],
+    "control": [],
+    "frente_positivo": [],
+    "escintilador": [],
+    "bandeja_percepcion": [],
+    "motor_I": [],
+    "motor_D": [],
+    "apoyos_abatibles_desplegados": []
+  },
+  "desviacion_paso_mm": 1.7763568394002505e-14,
+  "zapatas_apoyadas": 32,
+  "minima_altura_mm": 0.0,
+  "posturas": {
+    "780": {
+      "angulo_deg": [
+        0.0,
+        83.87857613955325,
+        -76.81696277925579,
+        0.0,
+        -97.06161336029747,
+        0.0
+      ],
+      "tcp_mm": [
+        610.0000000000081,
+        0.0,
+        779.9999999999317
+      ],
+      "interferencias": []
+    },
+    "865": {
+      "angulo_deg": [
+        0.0,
+        81.35766808130877,
+        -64.19748904944305,
+        0.0,
+        -107.16017903186572,
+        0.0
+      ],
+      "tcp_mm": [
+        609.9999999999797,
+        0.0,
+        865.000000000038
+      ],
+      "interferencias": []
+    }
+  },
+  "estiba_extremos_x_mm": [
+    -266.10776815143026,
+    268.9893699936868
+  ],
+  "holgura_apertura_mm": 1.3453624047073558,
+  "margen_dedos_mesa_mm": 8.000000000004889,
+  "estabilizadores": [
+    {
+      "fraccion_despliegue": 0.0,
+      "altura_zapatas_mm": [
+        197.00000000000003,
+        197.00000000000003
+      ],
+      "interferencias": []
+    },
+    {
+      "fraccion_despliegue": 0.25,
+      "altura_zapatas_mm": [
+        158.70548257411886,
+        158.70548257411886
+      ],
+      "interferencias": []
+    },
+    {
+      "fraccion_despliegue": 0.5,
+      "altura_zapatas_mm": [
+        107.81980515339467,
+        107.81980515339467
+      ],
+      "interferencias": []
+    },
+    {
+      "fraccion_despliegue": 0.75,
+      "altura_zapatas_mm": [
+        52.08985084531804,
+        52.08985084531804
+      ],
+      "interferencias": []
+    },
+    {
+      "fraccion_despliegue": 1.0,
+      "altura_zapatas_mm": [
+        0.0,
+        0.0
+      ],
+      "interferencias": []
+    }
+  ]
+}

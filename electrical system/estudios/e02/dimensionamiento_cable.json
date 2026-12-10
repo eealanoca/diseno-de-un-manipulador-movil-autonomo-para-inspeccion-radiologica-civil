@@ -1,0 +1,76 @@
+{
+  "conductores": [
+    {
+      "id": "W01",
+      "seccion_mm2": 6,
+      "longitud_ida_m": 0.2785741526336012,
+      "resistencia_mohm": 1.944331512818939,
+      "caida_V": 0.043747459038426126,
+      "perdida_W": 0.9843178283645878,
+      "radio_mm": 20.8,
+      "radio_requerido_mm": 20.8,
+      "criterio_corriente": true
+    },
+    {
+      "id": "W02",
+      "seccion_mm2": 4,
+      "longitud_ida_m": 0.18000000000000002,
+      "resistencia_mohm": 1.8844875,
+      "caida_V": 0.0320362875,
+      "perdida_W": 0.5446168875,
+      "radio_mm": 999,
+      "radio_requerido_mm": 18.0,
+      "criterio_corriente": true
+    },
+    {
+      "id": "W03",
+      "seccion_mm2": 2.5,
+      "longitud_ida_m": 0.168,
+      "resistencia_mohm": 2.8141679999999996,
+      "caida_V": 0.0319408068,
+      "perdida_W": 0.3625281571799999,
+      "radio_mm": 999,
+      "radio_requerido_mm": 15.6,
+      "criterio_corriente": true
+    },
+    {
+      "id": "W04",
+      "seccion_mm2": 1,
+      "longitud_ida_m": 0.096,
+      "resistencia_mohm": 4.020239999999999,
+      "caida_V": 0.014874888,
+      "perdida_W": 0.0550370856,
+      "radio_mm": 999,
+      "radio_requerido_mm": 12,
+      "criterio_corriente": true
+    },
+    {
+      "id": "W05",
+      "seccion_mm2": 1.5,
+      "longitud_ida_m": 0.44840282763286243,
+      "resistencia_mohm": 12.518659609463466,
+      "caida_V": 0.06259329804731732,
+      "perdida_W": 0.3129664902365866,
+      "radio_mm": 13.2,
+      "radio_requerido_mm": 13.2,
+      "criterio_corriente": true
+    },
+    {
+      "id": "W06",
+      "seccion_mm2": 0.75,
+      "longitud_ida_m": 0.096,
+      "resistencia_mohm": 5.360319999999999,
+      "caida_V": 0.014472863999999998,
+      "perdida_W": 0.0390767328,
+      "radio_mm": 999,
+      "radio_requerido_mm": 10.4,
+      "criterio_corriente": true
+    }
+  ],
+  "diseno_W": 401.59801643505887,
+  "potencia_limite_W": 402,
+  "corriente_pack_A": 21.860543221477414,
+  "tension_pack_V": 20.43255111006703,
+  "perdidas_convertidor_W": 44.666666666666686,
+  "resistencia_termica_objetivo_K_W": 1.231343283582089
+}

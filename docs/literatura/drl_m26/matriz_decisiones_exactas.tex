@@ -1,0 +1,73 @@
+\begingroup
+\definecolor{drlMLinea}{HTML}{BBC6CC}
+\definecolor{drlMVetada}{HTML}{F3F5F6}
+\definecolor{drlMAdmisible}{HTML}{DDECEE}
+\definecolor{drlMElegida}{HTML}{135B65}
+\definecolor{drlMMaximo}{HTML}{A14028}
+\definecolor{drlMMaximoFondo}{HTML}{FAE4DA}
+\newcommand{\drlCeldaBrazo}[4]{%
+  \path[drl e#4] (#1,#2) rectangle ++(\drlCeldaAncho,-4.5)
+    node[pos=.5,drl q#4,inner sep=0pt] {\pgfmathprintnumber[fixed,precision=2,fixed zerofill,use comma]{#3}};}
+\newcommand{\drlColumnaBrazo}[3]{%
+  \ifnum#1<\drlLimiteIndice\relax
+  \ifnum#1>\drlPrevioIndice\relax
+    \pgfmathsetmacro{\drlCol}{(#1-\drlPrevioIndice-1)*\drlCeldaAncho}%
+    \node[inner sep=0pt] at ({\drlCol+\drlCeldaAncho/2},6.4) {#1};%
+    \node[inner sep=0pt,text=black!75] at ({\drlCol+\drlCeldaAncho/2},2.45)
+      {\pgfmathprintnumber[fixed,precision=2,fixed zerofill,use comma]{#2}};%
+    \foreach[count=\drlFila from 0] \drlValor/\drlEstado in {#3}{%
+      \drlCeldaBrazo{\drlCol}{-4.5*\drlFila}{\drlValor}{\drlEstado}%
+    }%
+  \fi\fi}
+\newcommand{\drlBandaBrazo}[3]{%
+  \begin{scope}[yshift=#3mm]
+    \pgfmathtruncatemacro{\drlPrevioIndice}{#1-1}%
+    \pgfmathtruncatemacro{\drlLimiteIndice}{#2+1}%
+    \pgfmathsetmacro{\drlCeldaAncho}{145/(#2-#1+1)}%
+    \foreach[count=\drlFila from 0] \drlDireccion in {+X,-X,+Y,-Y,+Z,-Z}{%
+      \node[anchor=east,inner sep=0pt] at (-1.4,{-4.5*\drlFila-2.25}) {$\drlDireccion$};
+    }%
+    \input{literatura/drl_m26/datos/matriz_decisiones_brazo}
+    \node[anchor=east,inner sep=0pt] at (-1.7,6.4) {$k$};
+    \node[anchor=east,inner sep=0pt] at (-1.7,2.45) {$t$};
+  \end{scope}}
+\newcommand{\drlRotuloBrazo}[3]{%
+  \draw[drlMLinea,line width=.35pt] (#1,8.65) -- (#2,8.65);
+  \node[font=\normalfont\bfseries,inner sep=0pt] at ({(#1+#2)/2},11.25) {#3};}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\normalfont\small,
+  drl e0/.style={fill=drlMVetada,draw=drlMLinea,line width=.23pt},
+  drl e1/.style={fill=drlMAdmisible,draw=drlMLinea,line width=.23pt},
+  drl e2/.style={fill=drlMElegida,draw=drlMLinea,line width=.23pt},
+  drl e3/.style={fill=drlMMaximoFondo,draw=drlMMaximo,line width=.60pt},
+  drl q0/.style={text=black!82},
+  drl q1/.style={text=black},
+  drl q2/.style={text=white,font=\normalfont\small\bfseries},
+  drl q3/.style={text=drlMMaximo,font=\normalfont\small\bfseries}]
+  \drlBandaBrazo{1}{14}{0}
+  \drlRotuloBrazo{0}{145}{Aproximación}
+  \drlBandaBrazo{15}{28}{-42}
+  \begin{scope}[yshift=-42mm]
+    \drlRotuloBrazo{0}{51.4}{Bajada al agarre}
+    \drlRotuloBrazo{52.2}{103.2}{Levantamiento}
+    \drlRotuloBrazo{104}{145}{Traslado (inicio)}
+    \draw[drlMLinea,line width=.65pt] (51.79,0) -- (51.79,-27);
+    \draw[drlMLinea,line width=.65pt] (103.57,0) -- (103.57,-27);
+  \end{scope}
+  \drlBandaBrazo{29}{41}{-84}
+  \begin{scope}[yshift=-84mm]
+    \drlRotuloBrazo{0}{145}{Traslado (continuación)}
+  \end{scope}
+  \drlBandaBrazo{42}{51}{-126}
+  \begin{scope}[yshift=-126mm]
+    \drlRotuloBrazo{0}{72.1}{Bajada al depósito}
+    \drlRotuloBrazo{72.9}{145}{Retirada}
+    \draw[drlMLinea,line width=.65pt] (72.5,0) -- (72.5,-27);
+  \end{scope}
+  \foreach \drlX/\drlE/\drlEtiqueta in
+      {0/0/Vetada,23/1/Admisible no elegida,72/2/Elegida,97/3/Máximo bruto vetado}{%
+    \path[drl e\drlE] (\drlX,-157) rectangle ++(4,-3.5);
+    \node[anchor=west,inner sep=0pt] at ({\drlX+5.8},-158.75) {\drlEtiqueta};
+  }
+  \node[anchor=west,inner sep=0pt,text=black!78] at (0,-164) {$k$ indica la decisión y $t$ su tiempo en la maniobra [s].};
+\end{tikzpicture}%
+\endgroup

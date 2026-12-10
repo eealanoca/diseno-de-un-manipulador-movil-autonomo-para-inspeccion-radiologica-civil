@@ -1,0 +1,405 @@
+{
+  "algoritmo": "Double DQN",
+  "arquitectura": [
+    15,
+    48,
+    48,
+    6
+  ],
+  "parametros_entrenables": 3414,
+  "activacion_oculta": "ReLU",
+  "descuento": 0.97,
+  "tasa_adam": 0.0008,
+  "lote": 96,
+  "transiciones_memoria": 24000,
+  "periodo_actualizacion_objetivo": 200,
+  "pasos_por_gradiente": 4,
+  "exploracion_minima": 0.06,
+  "escala_paso_m": 0.02,
+  "tolerancia_m": 0.004,
+  "elevacion_m": 0.13,
+  "limite_pasos": 120,
+  "semillas_optimizador": [
+    13,
+    29,
+    47
+  ],
+  "semilla_elegida_validacion": 13,
+  "criterio_validacion_elegido": [
+    0.975,
+    -54.666666666666664
+  ],
+  "episodios_por_red": 900,
+  "semillas_validacion": [
+    100000,
+    100039
+  ],
+  "semillas_prueba": [
+    200000,
+    200119
+  ],
+  "dqn_elegido": {
+    "total": {
+      "episodios": 120,
+      "exitos": 117,
+      "fraccion_exito": 0.975,
+      "ic95_wilson": [
+        0.9290699666721339,
+        0.9914618252300978
+      ],
+      "pasos_exito_media": 55.05982905982906,
+      "pasos_exito_p95": 62.0,
+      "distancia_exito_media_m": 1.0369423786228813,
+      "retorno_medio": 41.34261787163983,
+      "vetos": 174,
+      "vetos_en_ruta": 115,
+      "exitos_por_fase": [
+        120,
+        120,
+        120,
+        117,
+        117,
+        117
+      ]
+    },
+    "con_interferencia": {
+      "episodios": 55,
+      "exitos": 52,
+      "fraccion_exito": 0.9454545454545454,
+      "ic95_wilson": [
+        0.8514693945594621,
+        0.9812767844453155
+      ],
+      "pasos_exito_media": 55.69230769230769,
+      "pasos_exito_p95": 63.449999999999996,
+      "distancia_exito_media_m": 1.0506640048210054,
+      "retorno_medio": 40.506222602749716,
+      "vetos": 174,
+      "vetos_en_ruta": 115,
+      "exitos_por_fase": [
+        55,
+        55,
+        55,
+        52,
+        52,
+        52
+      ]
+    },
+    "sin_interferencia": {
+      "episodios": 65,
+      "exitos": 65,
+      "fraccion_exito": 1.0,
+      "ic95_wilson": [
+        0.9441984686771432,
+        1.0
+      ],
+      "pasos_exito_media": 54.55384615384615,
+      "pasos_exito_p95": 60.0,
+      "distancia_exito_media_m": 1.0259650776643818,
+      "retorno_medio": 42.05033694531607,
+      "vetos": 0,
+      "vetos_en_ruta": 0,
+      "exitos_por_fase": [
+        65,
+        65,
+        65,
+        65,
+        65,
+        65
+      ]
+    }
+  },
+  "convencional": {
+    "total": {
+      "episodios": 120,
+      "exitos": 119,
+      "fraccion_exito": 0.9916666666666667,
+      "ic95_wilson": [
+        0.9543037087549505,
+        0.998527444266658
+      ],
+      "pasos_exito_media": 54.96638655462185,
+      "pasos_exito_p95": 62.0,
+      "distancia_exito_media_m": 1.0349666091679526,
+      "retorno_medio": 41.935399852301195,
+      "vetos": 484,
+      "vetos_en_ruta": 291,
+      "exitos_por_fase": [
+        120,
+        120,
+        120,
+        119,
+        119,
+        119
+      ]
+    },
+    "con_interferencia": {
+      "episodios": 55,
+      "exitos": 54,
+      "fraccion_exito": 0.9818181818181818,
+      "ic95_wilson": [
+        0.903942239378376,
+        0.9967832195451589
+      ],
+      "pasos_exito_media": 55.46296296296296,
+      "pasos_exito_p95": 63.349999999999994,
+      "distancia_exito_media_m": 1.0458017859778057,
+      "retorno_medio": 41.799565106010874,
+      "vetos": 484,
+      "vetos_en_ruta": 291,
+      "exitos_por_fase": [
+        55,
+        55,
+        55,
+        54,
+        54,
+        54
+      ]
+    },
+    "sin_interferencia": {
+      "episodios": 65,
+      "exitos": 65,
+      "fraccion_exito": 1.0,
+      "ic95_wilson": [
+        0.9441984686771432,
+        1.0
+      ],
+      "pasos_exito_media": 54.55384615384615,
+      "pasos_exito_p95": 60.0,
+      "distancia_exito_media_m": 1.0259650776643818,
+      "retorno_medio": 42.05033694531607,
+      "vetos": 0,
+      "vetos_en_ruta": 0,
+      "exitos_por_fase": [
+        65,
+        65,
+        65,
+        65,
+        65,
+        65
+      ]
+    }
+  },
+  "prueba_por_semilla_red": {
+    "13": {
+      "total": {
+        "episodios": 120,
+        "exitos": 117,
+        "fraccion_exito": 0.975,
+        "ic95_wilson": [
+          0.9290699666721339,
+          0.9914618252300978
+        ],
+        "pasos_exito_media": 55.05982905982906,
+        "pasos_exito_p95": 62.0,
+        "distancia_exito_media_m": 1.0369423786228813,
+        "retorno_medio": 41.34261787163983,
+        "vetos": 174,
+        "vetos_en_ruta": 115,
+        "exitos_por_fase": [
+          120,
+          120,
+          120,
+          117,
+          117,
+          117
+        ]
+      },
+      "con_interferencia": {
+        "episodios": 55,
+        "exitos": 52,
+        "fraccion_exito": 0.9454545454545454,
+        "ic95_wilson": [
+          0.8514693945594621,
+          0.9812767844453155
+        ],
+        "pasos_exito_media": 55.69230769230769,
+        "pasos_exito_p95": 63.449999999999996,
+        "distancia_exito_media_m": 1.0506640048210054,
+        "retorno_medio": 40.506222602749716,
+        "vetos": 174,
+        "vetos_en_ruta": 115,
+        "exitos_por_fase": [
+          55,
+          55,
+          55,
+          52,
+          52,
+          52
+        ]
+      },
+      "sin_interferencia": {
+        "episodios": 65,
+        "exitos": 65,
+        "fraccion_exito": 1.0,
+        "ic95_wilson": [
+          0.9441984686771432,
+          1.0
+        ],
+        "pasos_exito_media": 54.55384615384615,
+        "pasos_exito_p95": 60.0,
+        "distancia_exito_media_m": 1.0259650776643818,
+        "retorno_medio": 42.05033694531607,
+        "vetos": 0,
+        "vetos_en_ruta": 0,
+        "exitos_por_fase": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          65
+        ]
+      }
+    },
+    "29": {
+      "total": {
+        "episodios": 120,
+        "exitos": 112,
+        "fraccion_exito": 0.9333333333333333,
+        "ic95_wilson": [
+          0.8739486959646967,
+          0.9658346931390938
+        ],
+        "pasos_exito_media": 54.80357142857143,
+        "pasos_exito_p95": 62.0,
+        "distancia_exito_media_m": 1.031940380353772,
+        "retorno_medio": 39.91153478145413,
+        "vetos": 239,
+        "vetos_en_ruta": 146,
+        "exitos_por_fase": [
+          120,
+          120,
+          120,
+          112,
+          112,
+          112
+        ]
+      },
+      "con_interferencia": {
+        "episodios": 55,
+        "exitos": 47,
+        "fraccion_exito": 0.8545454545454545,
+        "ic95_wilson": [
+          0.7383908706854773,
+          0.9244071085224069
+        ],
+        "pasos_exito_media": 55.148936170212764,
+        "pasos_exito_p95": 63.699999999999996,
+        "distancia_exito_media_m": 1.040204096839098,
+        "retorno_medio": 37.38385949689001,
+        "vetos": 239,
+        "vetos_en_ruta": 146,
+        "exitos_por_fase": [
+          55,
+          55,
+          55,
+          47,
+          47,
+          47
+        ]
+      },
+      "sin_interferencia": {
+        "episodios": 65,
+        "exitos": 65,
+        "fraccion_exito": 1.0,
+        "ic95_wilson": [
+          0.9441984686771432,
+          1.0
+        ],
+        "pasos_exito_media": 54.55384615384615,
+        "pasos_exito_p95": 60.0,
+        "distancia_exito_media_m": 1.0259650776643818,
+        "retorno_medio": 42.05033694531607,
+        "vetos": 0,
+        "vetos_en_ruta": 0,
+        "exitos_por_fase": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          65
+        ]
+      }
+    },
+    "47": {
+      "total": {
+        "episodios": 120,
+        "exitos": 110,
+        "fraccion_exito": 0.9166666666666666,
+        "ic95_wilson": [
+          0.8533776783593434,
+          0.9541063496250703
+        ],
+        "pasos_exito_media": 54.93636363636364,
+        "pasos_exito_p95": 61.55,
+        "distancia_exito_media_m": 1.0347709605314872,
+        "retorno_medio": 39.321259348806535,
+        "vetos": 219,
+        "vetos_en_ruta": 106,
+        "exitos_por_fase": [
+          120,
+          120,
+          120,
+          110,
+          110,
+          110
+        ]
+      },
+      "con_interferencia": {
+        "episodios": 55,
+        "exitos": 45,
+        "fraccion_exito": 0.8181818181818182,
+        "ic95_wilson": [
+          0.6966954036336236,
+          0.8981232956555033
+        ],
+        "pasos_exito_media": 55.48888888888889,
+        "pasos_exito_p95": 63.8,
+        "distancia_exito_media_m": 1.0474905691173058,
+        "retorno_medio": 36.09598582565891,
+        "vetos": 219,
+        "vetos_en_ruta": 106,
+        "exitos_por_fase": [
+          55,
+          55,
+          55,
+          45,
+          45,
+          45
+        ]
+      },
+      "sin_interferencia": {
+        "episodios": 65,
+        "exitos": 65,
+        "fraccion_exito": 1.0,
+        "ic95_wilson": [
+          0.9441984686771432,
+          1.0
+        ],
+        "pasos_exito_media": 54.55384615384615,
+        "pasos_exito_p95": 60.0,
+        "distancia_exito_media_m": 1.0259650776643818,
+        "retorno_medio": 42.05033694531607,
+        "vetos": 0,
+        "vetos_en_ruta": 0,
+        "exitos_por_fase": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          65
+        ]
+      }
+    }
+  },
+  "pares": {
+    "exito_ambos": 117,
+    "solo_dqn": 0,
+    "solo_convencional": 2
+  },
+  "pared_s": 43.63388985600068,
+  "pico_rss_kib": 45000
+}

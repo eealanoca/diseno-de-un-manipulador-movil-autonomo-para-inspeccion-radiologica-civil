@@ -1,0 +1,519 @@
+{
+  "modelo": "urdf/aether_impacto_urdf_r07.slx",
+  "version_matlab": "25.2.0.2998904 (R2025b)",
+  "interfaz": {
+    "masa_carga_kg": 2,
+    "fuerza_admisible_N": 1132.9155800428528,
+    "umbral_fluencia_o_engrane_N": 3398.746740128558,
+    "pieza_limitante_fluencia_en_umbral": "flexion_mordaza_17_4PH",
+    "codigos_CAD_guias": [
+      "PI051",
+      "PI052"
+    ],
+    "guia_fluencia_MPa": 650,
+    "guia_flexion_MPa_por_N": 0.090400007676196548,
+    "rigidez_translacion_N_m": 3.9309031282350374E+6,
+    "amortiguamiento_translacion_N_s_m": 616.85607949760174,
+    "rigidez_giro_Nm_rad": [
+      14151.251261646134,
+      1419.0560292928485,
+      14151.251261646134
+    ],
+    "amortiguamiento_giro_Nms_rad": [
+      1.4828954297480881,
+      0.34454489046266323,
+      1.3610525115743362
+    ],
+    "brazo_par_minimo_m": 0.019,
+    "solape_minimo_exigido_mm": 2.8,
+    "solape_inicial_mm": 3.1,
+    "espesor_diente_x_mm": 22,
+    "espesor_diente_z_mm": 19,
+    "tensiones_por_unidad_de_fuerza": {
+      "flexion_guia_440C": {
+        "MPa_por_N": 0.090400007676196548,
+        "fluencia_MPa": 650,
+        "fuerza_fluencia_N": 7190.2648761738228
+      },
+      "flexion_mordaza_17_4PH": {
+        "MPa_por_N": 0.21331392287634141,
+        "fluencia_MPa": 725,
+        "fuerza_fluencia_N": 3398.746740128558
+      },
+      "flexion_llave_integral": {
+        "MPa_por_N": 0.008462082487984612,
+        "fluencia_MPa": 725,
+        "fuerza_fluencia_N": 85676.309706202243
+      },
+      "aplastamiento_alojamiento_17_4PH": {
+        "MPa_por_N": 0.02736842105263158,
+        "fluencia_MPa": 725,
+        "fuerza_fluencia_N": 26490.384615384613
+      }
+    },
+    "luz_guia_mm": 35.5,
+    "inercia_guia_mm4": 490.87385212340519,
+    "E_guia_MPa": 200000,
+    "rigidez_guia_N_mm": 105330.96731611354,
+    "rigidez_mordaza_N_mm": 7858.3286383170553,
+    "rigidez_marco_asumida_N_mm": 8500,
+    "fuentes": {
+      "guia": "https://uk.misumi-ec.com/files/images/products/docs/linearshafts.pdf#page=7",
+      "placa_7075": "https://online.kaiseraluminum.com/depot/PublicProductInformation/Document/1010/Kaiser_Aluminum_Sheet___Plate.pdf#page=21",
+      "acero_17_4PH": "https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Custom%20630%20%2817-4%20PH%29.pdf#page=6",
+      "acero_316L": "https://www.outokumpu.com/en/products/product-ranges/-/media/files/products/supra/outokumpu-supra-range-datasheet.pdf#page=7",
+      "bronce": "https://www.ampcometal.com/documents/Technical-Datasheet-AMPCO-18-EN.pdf#page=2",
+      "flexion": "https://engineeringlibrary.org/reference/simple-beam-bending-air-force-stress-manual",
+      "pernos": "https://ntrs.nasa.gov/citations/19900009424",
+      "norma_pernos": "https://www.iso.org/standard/60610.html"
+    },
+    "verificacion_direccional": {
+      "factor_fluencia": 3,
+      "marco": "TCP, ejes XYZ de la pinza. Se verifica cada lado con toda la resultante aplicada.",
+      "semiluz_mordaza_mm": 60,
+      "x_guia_relativo_tcp_mm": -41.5,
+      "z_guia_mm": 15.5,
+      "guia_d_mm": 10,
+      "apoyo_guia_interior_mm": 47,
+      "apoyo_guia_exterior_mm": 82.5,
+      "ancho_apoyo_guia_mm": 7,
+      "fluencia_apoyo_guia_MPa": 435,
+      "ancho_casquillo_mm": 16,
+      "brazo_carga_casquillo_mm": 12,
+      "fluencia_casquillo_MPa": 270,
+      "x_raiz_mordaza_mm": -30,
+      "ancho_raiz_mordaza_y_mm": 10.4,
+      "alto_raiz_mordaza_z_mm": 23.6,
+      "fluencia_mordaza_MPa": 725,
+      "factor_entalla_mordaza": 1.65,
+      "factor_modulo_torsion_mordaza": 0.2,
+      "largo_llave_mm": 22,
+      "alto_llave_mm": 19,
+      "profundidad_apoyo_llave_mm": 2.5,
+      "reserva_desgaste_mm": 0.1,
+      "fluencia_cajera_MPa": 725,
+      "validez_cajera": "Ambas llaves tienen solape. El momento de cabeceo My y las fuerzas se atribuyen por entero a una llave. Mx y Mz se transmiten con un par de reacciones opuestas entre llaves; requiere mantener los dos encastres."
+    }
+  },
+  "sha256_CAD": "6ea93ee7afc2805cb5ac1a451ff03394d874a8914dc64a250adb5edc2bd2254e",
+  "casos": [
+    {
+      "caso": "corte_durante_descenso",
+      "escenario": "referencia_sin_impacto",
+      "muestras": 2708,
+      "paso_maximo_s": 0.00035,
+      "puntos_por_envolvente": 8,
+      "rigidez_por_punto_N_m": 250000,
+      "amortiguamiento_por_punto_N_s_m": 150,
+      "hubo_contacto": false,
+      "primer_contacto_mayor_1N": [],
+      "pico_normal_mesa_N": 0,
+      "pico_normal_mesa_por_cuerpo_N": [
+        0,
+        0,
+        0
+      ],
+      "penetracion_numerica_mm": 0,
+      "pico_fuerza_llaves_N": 47.257108548726393,
+      "pico_momento_llaves_Nm": 0.10705037994742078,
+      "pico_equivalente_llave_N": 50.607137173783286,
+      "pico_par_husillo_Nm": 0.0004599354173944542,
+      "pico_utilizacion_retencion": 0.051240943859453165,
+      "pico_utilizacion_por_modo": {
+        "guia": 0.026914004398505425,
+        "apoyo_guia": 0.0055481589320360734,
+        "casquillo": 0.038717218387723219,
+        "raiz_mordaza": 0.051240943859453165,
+        "llave": 0.012917270224750171,
+        "cajera": 0.0049033651786862037
+      },
+      "pico_utilizacion_con_solape_limite": 0.051240943859453165,
+      "pico_utilizacion_con_solape_2p5_mm": 0.051240943859453165,
+      "pico_fuerza_total_j6_N": 76.116910123244111,
+      "pico_momento_total_j6_Nm": 1.3395192358563415,
+      "demanda_flexion_guia_elastica_MPa": 4.574885588980341,
+      "pico_asiento_N": 0,
+      "pico_punto_asiento_N": 0,
+      "compresion_asiento_mm": 0,
+      "utilizacion_asiento": 0,
+      "solape_minimo_mm": 3.0915283634006476,
+      "perdida_geometrica_prevista": false,
+      "supera_umbral_fluencia_o_engrane": false,
+      "cumple_criterio_retencion": true,
+      "error_TCP_inicial_m": 1.3652413351527269E-15
+    },
+    {
+      "caso": "corte_cerca_del_apoyo",
+      "escenario": "mesa_nominal",
+      "muestras": 3602,
+      "paso_maximo_s": 0.00035,
+      "puntos_por_envolvente": 8,
+      "rigidez_por_punto_N_m": 250000,
+      "amortiguamiento_por_punto_N_s_m": 150,
+      "hubo_contacto": true,
+      "primer_contacto_mayor_1N": {
+        "instante_ms": 33.8423647030043,
+        "cuerpo": "portacarga",
+        "punto_mm_en_base": [
+          649.722965531061,
+          59.99576959846268,
+          749.98476702354935
+        ]
+      },
+      "pico_normal_mesa_N": 739.915909418503,
+      "pico_normal_mesa_por_cuerpo_N": [
+        0,
+        0,
+        739.915909418503
+      ],
+      "penetracion_numerica_mm": 0.87920632010950961,
+      "pico_fuerza_llaves_N": 416.18899601016551,
+      "pico_momento_llaves_Nm": 7.9715610518802453,
+      "pico_equivalente_llave_N": 779.31561419501679,
+      "pico_par_husillo_Nm": 0.0057542470462085011,
+      "pico_utilizacion_retencion": 0.47470474132778673,
+      "pico_utilizacion_por_modo": {
+        "guia": 0.25815979939027467,
+        "apoyo_guia": 0.053599600445347007,
+        "casquillo": 0.34937768017091247,
+        "raiz_mordaza": 0.47470474132778673,
+        "llave": 0.14079089806278658,
+        "cajera": 0.20933366112045518
+      },
+      "pico_utilizacion_con_solape_limite": 0.47470474132778673,
+      "pico_utilizacion_con_solape_2p5_mm": 0.47470474132778673,
+      "pico_fuerza_total_j6_N": 267.82352372046518,
+      "pico_momento_total_j6_Nm": 5.5837596785075334,
+      "demanda_flexion_guia_elastica_MPa": 70.450137505409344,
+      "pico_asiento_N": 123.35902917613993,
+      "pico_punto_asiento_N": 61.959909982118106,
+      "compresion_asiento_mm": 0.061007633799253468,
+      "utilizacion_asiento": 0.057660302258175165,
+      "solape_minimo_mm": 3.0905921806371883,
+      "perdida_geometrica_prevista": false,
+      "supera_umbral_fluencia_o_engrane": false,
+      "cumple_criterio_retencion": true,
+      "error_TCP_inicial_m": 1.1433663631710754E-15
+    },
+    {
+      "caso": "sensibilidad_cierre_lento",
+      "escenario": "mesa_nominal",
+      "muestras": 4231,
+      "paso_maximo_s": 0.00035,
+      "puntos_por_envolvente": 8,
+      "rigidez_por_punto_N_m": 250000,
+      "amortiguamiento_por_punto_N_s_m": 150,
+      "hubo_contacto": true,
+      "primer_contacto_mayor_1N": {
+        "instante_ms": 84.531154747667543,
+        "cuerpo": "portacarga",
+        "punto_mm_en_base": [
+          646.32806018368444,
+          60.002827105041462,
+          749.98940065419549
+        ]
+      },
+      "pico_normal_mesa_N": 1189.8162867673377,
+      "pico_normal_mesa_por_cuerpo_N": [
+        0,
+        0,
+        1189.8162867673377
+      ],
+      "penetracion_numerica_mm": 2.3623297439979654,
+      "pico_fuerza_llaves_N": 425.50896739408239,
+      "pico_momento_llaves_Nm": 23.746152181308,
+      "pico_equivalente_llave_N": 1472.7982718830772,
+      "pico_par_husillo_Nm": 0.018167810032214286,
+      "pico_utilizacion_retencion": 0.64940793396629171,
+      "pico_utilizacion_por_modo": {
+        "guia": 0.30762013533172367,
+        "apoyo_guia": 0.064201840052825032,
+        "casquillo": 0.37104035901304477,
+        "raiz_mordaza": 0.64940793396629171,
+        "llave": 0.23468258407318429,
+        "cajera": 0.548931298203519
+      },
+      "pico_utilizacion_con_solape_limite": 0.64940793396629171,
+      "pico_utilizacion_con_solape_2p5_mm": 0.65646951903635264,
+      "pico_fuerza_total_j6_N": 470.32312678189118,
+      "pico_momento_total_j6_Nm": 20.356466507117556,
+      "demanda_flexion_guia_elastica_MPa": 133.14097508371918,
+      "pico_asiento_N": 655.5204500706152,
+      "pico_punto_asiento_N": 329.63042682298544,
+      "compresion_asiento_mm": 0.32864112397440826,
+      "utilizacion_asiento": 0.30675625657929484,
+      "solape_minimo_mm": 3.0895944264470727,
+      "perdida_geometrica_prevista": false,
+      "supera_umbral_fluencia_o_engrane": false,
+      "cumple_criterio_retencion": true,
+      "error_TCP_inicial_m": 1.3652413351527269E-15
+    },
+    {
+      "caso": "sensibilidad_cierre_lento",
+      "escenario": "mesa_complaciente",
+      "muestras": 4530,
+      "paso_maximo_s": 0.00035,
+      "puntos_por_envolvente": 8,
+      "rigidez_por_punto_N_m": 62500,
+      "amortiguamiento_por_punto_N_s_m": 75,
+      "hubo_contacto": true,
+      "primer_contacto_mayor_1N": {
+        "instante_ms": 84.535112037577846,
+        "cuerpo": "portacarga",
+        "punto_mm_en_base": [
+          646.32749672399484,
+          60.002828155683822,
+          749.985510617135
+        ]
+      },
+      "pico_normal_mesa_N": 639.811702657115,
+      "pico_normal_mesa_por_cuerpo_N": [
+        0,
+        0,
+        639.811702657115
+      ],
+      "penetracion_numerica_mm": 5.0428859067918506,
+      "pico_fuerza_llaves_N": 234.18350051507124,
+      "pico_momento_llaves_Nm": 14.95896583456345,
+      "pico_equivalente_llave_N": 900.58985870238484,
+      "pico_par_husillo_Nm": 0.0081050558549392721,
+      "pico_utilizacion_retencion": 0.34961163304483572,
+      "pico_utilizacion_por_modo": {
+        "guia": 0.18485531630862531,
+        "apoyo_guia": 0.039193780811995808,
+        "casquillo": 0.19860773075159785,
+        "raiz_mordaza": 0.34667064154543331,
+        "llave": 0.14678229918083066,
+        "cajera": 0.34961163304483572
+      },
+      "pico_utilizacion_con_solape_limite": 0.38735536064108128,
+      "pico_utilizacion_con_solape_2p5_mm": 0.41834378949236783,
+      "pico_fuerza_total_j6_N": 239.46153400970928,
+      "pico_momento_total_j6_Nm": 11.68190833176458,
+      "demanda_flexion_guia_elastica_MPa": 81.413330139800351,
+      "pico_asiento_N": 244.66504650751696,
+      "pico_punto_asiento_N": 122.78649235852217,
+      "compresion_asiento_mm": 0.12266368778984463,
+      "utilizacion_asiento": 0.11426592234651074,
+      "solape_minimo_mm": 3.0909243879092685,
+      "perdida_geometrica_prevista": false,
+      "supera_umbral_fluencia_o_engrane": false,
+      "cumple_criterio_retencion": true,
+      "error_TCP_inicial_m": 1.3652413351527269E-15
+    },
+    {
+      "caso": "sensibilidad_cierre_lento",
+      "escenario": "mesa_rigida",
+      "muestras": 4231,
+      "paso_maximo_s": 0.00035,
+      "puntos_por_envolvente": 8,
+      "rigidez_por_punto_N_m": 1.0E+6,
+      "amortiguamiento_por_punto_N_s_m": 300,
+      "hubo_contacto": true,
+      "primer_contacto_mayor_1N": {
+        "instante_ms": 84.527559655543371,
+        "cuerpo": "portacarga",
+        "punto_mm_en_base": [
+          646.32857204106176,
+          60.002826150446623,
+          749.99293453492623
+        ]
+      },
+      "pico_normal_mesa_N": 1824.8997238389452,
+      "pico_normal_mesa_por_cuerpo_N": [
+        0,
+        0,
+        1824.8997238389452
+      ],
+      "penetracion_numerica_mm": 0.91196352022222815,
+      "pico_fuerza_llaves_N": 743.099483868596,
+      "pico_momento_llaves_Nm": 36.642333172134833,
+      "pico_equivalente_llave_N": 2405.4478324256352,
+      "pico_par_husillo_Nm": 0.043659781588110833,
+      "pico_utilizacion_retencion": 0.9642928747645636,
+      "pico_utilizacion_por_modo": {
+        "guia": 0.50456580564215381,
+        "apoyo_guia": 0.10378538320704117,
+        "casquillo": 0.64640564593170513,
+        "raiz_mordaza": 0.9642928747645636,
+        "llave": 0.38357841884131633,
+        "cajera": 0.86355920329422131
+      },
+      "pico_utilizacion_con_solape_limite": 0.9642928747645636,
+      "pico_utilizacion_con_solape_2p5_mm": 1.0324468984290158,
+      "pico_fuerza_total_j6_N": 838.24786788492383,
+      "pico_momento_total_j6_Nm": 29.242153988870839,
+      "demanda_flexion_guia_elastica_MPa": 217.45250251596778,
+      "pico_asiento_N": 1065.2175341232842,
+      "pico_punto_asiento_N": 535.58966872886162,
+      "compresion_asiento_mm": 0.5338962526055937,
+      "utilizacion_asiento": 0.49842329006247466,
+      "solape_minimo_mm": 3.0856845500551535,
+      "perdida_geometrica_prevista": false,
+      "supera_umbral_fluencia_o_engrane": false,
+      "cumple_criterio_retencion": true,
+      "error_TCP_inicial_m": 1.3652413351527269E-15
+    },
+    {
+      "caso": "sensibilidad_cierre_lento",
+      "escenario": "paso_fino",
+      "muestras": 5435,
+      "paso_maximo_s": 0.000175,
+      "puntos_por_envolvente": 8,
+      "rigidez_por_punto_N_m": 250000,
+      "amortiguamiento_por_punto_N_s_m": 150,
+      "hubo_contacto": true,
+      "primer_contacto_mayor_1N": {
+        "instante_ms": 84.531021124140565,
+        "cuerpo": "portacarga",
+        "punto_mm_en_base": [
+          646.328079203717,
+          60.002827069219428,
+          749.9895320028952
+        ]
+      },
+      "pico_normal_mesa_N": 1189.8147302380996,
+      "pico_normal_mesa_por_cuerpo_N": [
+        0,
+        0,
+        1189.8147302380996
+      ],
+      "penetracion_numerica_mm": 2.3623311140623087,
+      "pico_fuerza_llaves_N": 425.50924185376488,
+      "pico_momento_llaves_Nm": 23.746152641415637,
+      "pico_equivalente_llave_N": 1472.7984777931933,
+      "pico_par_husillo_Nm": 0.018167821167482102,
+      "pico_utilizacion_retencion": 0.64940848079347546,
+      "pico_utilizacion_por_modo": {
+        "guia": 0.30761991963454488,
+        "apoyo_guia": 0.06420182140633475,
+        "casquillo": 0.37103984291301978,
+        "raiz_mordaza": 0.64940848079347546,
+        "llave": 0.23468260244701461,
+        "cajera": 0.54893371641235889
+      },
+      "pico_utilizacion_con_solape_limite": 0.64940848079347546,
+      "pico_utilizacion_con_solape_2p5_mm": 0.65647215885378951,
+      "pico_fuerza_total_j6_N": 470.32667850079963,
+      "pico_momento_total_j6_Nm": 20.355861309435056,
+      "demanda_flexion_guia_elastica_MPa": 133.14099369799527,
+      "pico_asiento_N": 655.48737051183275,
+      "pico_punto_asiento_N": 329.61397297710261,
+      "compresion_asiento_mm": 0.32863302079766232,
+      "utilizacion_asiento": 0.30674094452143053,
+      "solape_minimo_mm": 3.0895944276550158,
+      "perdida_geometrica_prevista": false,
+      "supera_umbral_fluencia_o_engrane": false,
+      "cumple_criterio_retencion": true,
+      "error_TCP_inicial_m": 1.3652413351527269E-15
+    },
+    {
+      "caso": "sensibilidad_cierre_lento",
+      "escenario": "malla_fina",
+      "muestras": 4537,
+      "paso_maximo_s": 0.00035,
+      "puntos_por_envolvente": 26,
+      "rigidez_por_punto_N_m": 111111.11111111111,
+      "amortiguamiento_por_punto_N_s_m": 66.666666666666671,
+      "hubo_contacto": true,
+      "primer_contacto_mayor_1N": {
+        "instante_ms": 84.537761088369933,
+        "cuerpo": "portacarga",
+        "punto_mm_en_base": [
+          646.32711953012961,
+          60.002828863964254,
+          749.98290653735842
+        ]
+      },
+      "pico_normal_mesa_N": 1217.0215580990539,
+      "pico_normal_mesa_por_cuerpo_N": [
+        0,
+        0,
+        1217.0215580990539
+      ],
+      "penetracion_numerica_mm": 2.9703147222422346,
+      "pico_fuerza_llaves_N": 403.148123567124,
+      "pico_momento_llaves_Nm": 20.291539799600606,
+      "pico_equivalente_llave_N": 1305.9929283527022,
+      "pico_par_husillo_Nm": 0.01266912678887863,
+      "pico_utilizacion_retencion": 0.62126995001502849,
+      "pico_utilizacion_por_modo": {
+        "guia": 0.25972735358199384,
+        "apoyo_guia": 0.054304190684874305,
+        "casquillo": 0.34183597363665652,
+        "raiz_mordaza": 0.62126995001502849,
+        "llave": 0.23034459850203329,
+        "cajera": 0.47211958740427173
+      },
+      "pico_utilizacion_con_solape_limite": 0.62126995001502849,
+      "pico_utilizacion_con_solape_2p5_mm": 0.62126995001502849,
+      "pico_fuerza_total_j6_N": 447.71748642528485,
+      "pico_momento_total_j6_Nm": 17.679587107597449,
+      "demanda_flexion_guia_elastica_MPa": 118.06177074814268,
+      "pico_asiento_N": 551.22958838712759,
+      "pico_punto_asiento_N": 277.43530941923768,
+      "compresion_asiento_mm": 0.27648288754569977,
+      "utilizacion_asiento": 0.25818313491450195,
+      "solape_minimo_mm": 3.0900152405963555,
+      "perdida_geometrica_prevista": false,
+      "supera_umbral_fluencia_o_engrane": false,
+      "cumple_criterio_retencion": true,
+      "error_TCP_inicial_m": 1.3652413351527269E-15
+    }
+  ],
+  "comprobacion_paso_mitad": {
+    "normal_mesa_rel": 1.3082114369566966E-6,
+    "fuerza_equivalente_rel": 1.3980875135377602E-7,
+    "utilizacion_retencion_rel": 8.420388706298354E-7
+  },
+  "cotejo_malla": "Nube de 8 y 26 puntos. Rigidez y amortiguamiento ajustados para conservar su suma por cara.",
+  "alcance": "Impacto con tablero finito y casco anclado. Unión elástica equivalente, sin plasticidad ni desprendimiento automático. El resultado se coteja por fuerza y solape.",
+  "asiento": {
+    "centro_plano_m": [
+      -0.030199999999999998,
+      0,
+      0
+    ],
+    "semilados_z_y_m": [
+      0.04,
+      0.04
+    ],
+    "puntos_carga_m": [
+      [
+        -0.03,
+        -0.029,
+        -0.031
+      ],
+      [
+        -0.03,
+        -0.029,
+        0.031
+      ],
+      [
+        -0.03,
+        0.029,
+        -0.031
+      ],
+      [
+        -0.03,
+        0.029,
+        0.031
+      ]
+    ],
+    "rigidez_por_punto_N_m": 1.0E+6,
+    "amortiguamiento_por_punto_N_s_m": 110,
+    "fuerza_admisible_N": 2149.1358024691358,
+    "fuerza_admisible_por_punto_N": 1074.5679012345679,
+    "umbral_fluencia_N": 6447.4074074074078,
+    "carrera_elastica_max_m": 0.001,
+    "area_anillo_mm2": 85.105744985747478,
+    "modulo_respaldo_mm3": 170.66666666666666,
+    "sigma_respaldo_MPa_por_N": 0.052734375,
+    "sigma_nervio_MPa_por_N": 0.095857895291090373,
+    "asiento_alcance": "Flexión nominal del nervio y del respaldo y compresión del aro. El par en la brida AK40 se comprueba por separado."
+  },
+  "urdf": "urdf/aether_r07.urdf",
+  "masa_importada_kg": 40.034583815211718,
+  "planta": "smimport, eslabones y juntas del URDF; soldadura de carga sustituida por contacto.",
+  "sha256_urdf": "58b82bdb7dd2de9d363f4cf32599b76f1c4f05aaca4bfaaea8ddd67a8cb1937f"
+}

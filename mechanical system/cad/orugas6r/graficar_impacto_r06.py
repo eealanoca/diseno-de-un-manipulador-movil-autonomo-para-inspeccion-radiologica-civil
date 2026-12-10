@@ -1,0 +1,1 @@
+../../../control cinematica dinamica/modelos/graficar_impacto_r06.py

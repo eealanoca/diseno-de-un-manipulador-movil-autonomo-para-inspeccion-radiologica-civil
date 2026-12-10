@@ -1,0 +1,577 @@
+<?xml version='1.0' encoding='utf-8'?>
+<model>
+  <materials>
+    <cross_sections>/home/efr_al/Documents/personal_projects/IRRADIUM/nuclear-data/cross_sections.xml</cross_sections>
+    <material id="1" name="Aire seco">
+      <density value="0.001205" units="g/cm3"/>
+      <nuclide name="C0" wo="0.000124"/>
+      <nuclide name="N14" wo="0.752305244741685"/>
+      <nuclide name="N15" wo="0.002962755258314888"/>
+      <nuclide name="O16" wo="0.23168764200367722"/>
+      <nuclide name="O17" wo="9.335799632278212e-05"/>
+      <nuclide name="Ar36" wo="3.8527345040032535e-05"/>
+      <nuclide name="Ar38" wo="7.667262798076369e-06"/>
+      <nuclide name="Ar40" wo="0.012780805392161892"/>
+    </material>
+    <material id="2" name="Concreto ordinario">
+      <density value="2.3" units="g/cm3"/>
+      <nuclide name="H1" wo="0.02209312264903175"/>
+      <nuclide name="H2" wo="6.877350968250874e-06"/>
+      <nuclide name="C0" wo="0.002484"/>
+      <nuclide name="O16" wo="0.5746984266060383"/>
+      <nuclide name="O17" wo="0.0002315733939617878"/>
+      <nuclide name="Na23" wo="0.015208"/>
+      <nuclide name="Mg24" wo="0.0009863360639149484"/>
+      <nuclide name="Mg25" wo="0.0001304032523909056"/>
+      <nuclide name="Mg26" wo="0.00014926068369414605"/>
+      <nuclide name="Al27" wo="0.019953"/>
+      <nuclide name="Si28" wo="0.2798715394931871"/>
+      <nuclide name="Si29" wo="0.014718815964406412"/>
+      <nuclide name="Si30" wo="0.010036644542406442"/>
+      <nuclide name="K39" wo="0.009335527929552606"/>
+      <nuclide name="K40" wo="1.2012871969376925e-06"/>
+      <nuclide name="K41" wo="0.0007082707832504547"/>
+      <nuclide name="Ca40" wo="0.04151720676721007"/>
+      <nuclide name="Ca42" wo="0.0002909326405278777"/>
+      <nuclide name="Ca43" wo="6.215163600579411e-05"/>
+      <nuclide name="Ca44" wo="0.0009826397780431284"/>
+      <nuclide name="Ca46" wo="1.9699144005446173e-06"/>
+      <nuclide name="Ca48" wo="9.609926381259581e-05"/>
+      <nuclide name="Fe54" wo="0.0003632916716311861"/>
+      <nuclide name="Fe56" wo="0.005913863376964844"/>
+      <nuclide name="Fe57" wo="0.00013901972028996284"/>
+      <nuclide name="Fe58" wo="1.8825231114007384e-05"/>
+    </material>
+    <material id="3" name="Acero equivalente de armarios">
+      <density value="0.785" units="g/cm3"/>
+      <nuclide name="Fe54" wo="0.056455582227068556"/>
+      <nuclide name="Fe56" wo="0.9190152877956246"/>
+      <nuclide name="Fe57" wo="0.021603686136746365"/>
+      <nuclide name="Fe58" wo="0.0029254438405605884"/>
+    </material>
+    <material id="4" name="Aluminio">
+      <density value="2.7" units="g/cm3"/>
+      <nuclide name="Al27" wo="1.0"/>
+    </material>
+    <material id="5" name="Agua de piscina">
+      <density value="0.997" units="g/cm3"/>
+      <nuclide name="H1" wo="0.11185917944302075"/>
+      <nuclide name="H2" wo="3.4820556979251724e-05"/>
+      <nuclide name="O16" wo="0.8877482838943561"/>
+      <nuclide name="O17" wo="0.0003577161056438653"/>
+    </material>
+    <material id="6" name="Contenedor de fibra homogeneizado">
+      <density value="0.16" units="g/cm3"/>
+      <nuclide name="C0" wo="0.35"/>
+      <nuclide name="H1" wo="0.04998444038242478"/>
+      <nuclide name="H2" wo="1.5559617575228222e-05"/>
+      <nuclide name="O16" wo="0.3898429137048944"/>
+      <nuclide name="O17" wo="0.00015708629510566023"/>
+      <nuclide name="Si28" wo="0.19293438629395718"/>
+      <nuclide name="Si29" wo="0.010146675614851431"/>
+      <nuclide name="Si30" wo="0.006918938091191368"/>
+    </material>
+  </materials>
+  <geometry>
+    <cell id="1" name="Cerramiento y cubeto ideal" material="2" region="((-2 1 -4 3 -6 5 (128 | -127 | 130 | -129 | 132 | -131) (134 | -133 | 136 | -135 | 138 | -137 | -139) (141 | -140 | 143 | -142 | 145 | -144) (147 | -146 | 149 | -148 | 151 | -150) (153 | -152 | 155 | -154 | 157 | -156) (159 | -158 | 161 | -160 | 163 | -162) (165 | -164 | 167 | -166 | 169 | -168) (171 | -170 | 173 | -172 | 175 | -174) (177 | -176 | 179 | -178 | 181 | -180) (183 | -182 | 185 | -184 | 187 | -186) (189 | -188 | 191 | -190 | 193 | -192) (195 | -194 | 197 | -196 | 199 | -198) (201 | -200 | 203 | -202 | 205 | -204) (207 | -206 | 209 | -208 | 211 | -210) (213 | -212 | 215 | -214 | 217 | -216) (219 | -218 | 221 | -220 | 223 | -222) (225 | -224 | 227 | -226 | 229 | -228) (231 | -230 | 233 | -232 | 235 | -234) (237 | -236 | 239 | -238 | 241 | -240) (243 | -242 | 245 | -244 | 247 | -246) (249 | -248 | 251 | -250 | 253 | -252) (255 | -254 | 257 | -256 | 259 | -258) (261 | -260 | 263 | -262 | 265 | -264) (267 | -266 | 269 | -268 | 271 | -270) (273 | -272 | 275 | -274 | 277 | -276) (279 | -278 | 281 | -280 | 283 | -282) (285 | -284 | 287 | -286 | 289 | -288) (291 | -290 | 293 | -292 | 295 | -294) (297 | -296 | 299 | -298 | 301 | -300) (303 | -302 | 305 | -304 | 307 | -306) (309 | -308 | 311 | -310 | 313 | -312) (315 | -314 | 317 | -316 | 319 | -318) (321 | -320 | 323 | -322 | 325 | -324) (327 | -326 | 329 | -328 | 331 | -330) (333 | -332 | 335 | -334 | 337 | -336) (339 | -338 | 341 | -340 | 343 | -342) (345 | -344 | 347 | -346 | 349 | -348) (351 | -350 | 353 | -352 | 355 | -354) (357 | -356 | 359 | -358 | 361 | -360) (363 | -362 | 365 | -364 | 367 | -366) (369 | -368 | 371 | -370 | 373 | -372) (375 | -374 | 377 | -376 | 379 | -378) (381 | -380 | 383 | -382 | 385 | -384) (387 | -386 | 389 | -388 | 391 | -390) (393 | -392 | 395 | -394 | 397 | -396)) | (-32 31 -34 33 -36 35) | (-38 37 -40 39 -42 41) | (-44 43 -46 45 -48 47) | (-50 49 -52 51 -54 53) | (-56 55 -58 57 -60 59) | (-62 61 -64 63 -66 65) | (-68 67 -70 69 -72 71) | (-74 73 -76 75 -78 77) | (-80 79 -82 81 -84 83) | (-86 85 -88 87 -90 89) | (-92 91 -94 93 -96 95) | (-98 97 -100 99 -102 101) | (-104 103 -106 105 -108 107) | (-110 109 -112 111 -114 113) | (-116 115 -118 117 -120 119) | (-122 121 -124 123 -126 125)) (2 | -1 | 4 | -3 | 6 | -5) (8 | -7 | 10 | -9 | 12 | -11) (14 | -13 | 16 | -15 | 18 | -17) (74 | -73 | 76 | -75 | 78 | -77)" universe="1"/>
+    <cell id="2" name="Piscina de almacenamiento" material="5" region="-8 7 -10 9 -12 11" universe="1"/>
+    <cell id="3" name="Exterior virtual bajo losa" material="1" region="-20 19 -22 21 -24 23 (2 | -1 | 4 | -3 | 6 | -5) (32 | -31 | 34 | -33 | 36 | -35) (38 | -37 | 40 | -39 | 42 | -41) (44 | -43 | 46 | -45 | 48 | -47) (50 | -49 | 52 | -51 | 54 | -53) (56 | -55 | 58 | -57 | 60 | -59) (62 | -61 | 64 | -63 | 66 | -65) (68 | -67 | 70 | -69 | 72 | -71) (74 | -73 | 76 | -75 | 78 | -77) (80 | -79 | 82 | -81 | 84 | -83) (86 | -85 | 88 | -87 | 90 | -89) (92 | -91 | 94 | -93 | 96 | -95) (98 | -97 | 100 | -99 | 102 | -101) (104 | -103 | 106 | -105 | 108 | -107) (110 | -109 | 112 | -111 | 114 | -113) (116 | -115 | 118 | -117 | 120 | -119) (122 | -121 | 124 | -123 | 126 | -125)" universe="1"/>
+    <cell id="4" name="Hoja exterior" material="3" region="-74 73 -76 75 -78 77" universe="1"/>
+    <cell id="5" name="Aire sobre la lámina de agua" material="1" region="-14 13 -16 15 -18 17" universe="1"/>
+    <cell id="6" name="muro_laberinto_antecamara_d" material="2" region="-128 127 -130 129 -132 131" universe="1"/>
+    <cell id="7" name="muro_laberinto_ala_oeste" material="2" region="-134 133 -136 135 -138 137 139" universe="1"/>
+    <cell id="8" name="muro_laberinto_ala_norte" material="2" region="-141 140 -143 142 -145 144" universe="1"/>
+    <cell id="9" name="bastidor_transferencia" material="3" region="-147 146 -149 148 -151 150" universe="1"/>
+    <cell id="10" name="barrera_modelo" material="3" region="-153 152 -155 154 -157 156" universe="1"/>
+    <cell id="11" name="bandeja_producto_bajo_1" material="3" region="-159 158 -161 160 -163 162" universe="1"/>
+    <cell id="12" name="caja_producto_bajo_1_2" material="6" region="-165 164 -167 166 -169 168" universe="1"/>
+    <cell id="13" name="caja_producto_bajo_1_3" material="6" region="-171 170 -173 172 -175 174" universe="1"/>
+    <cell id="14" name="caja_producto_bajo_1_4" material="6" region="-177 176 -179 178 -181 180" universe="1"/>
+    <cell id="15" name="bandeja_producto_bajo_2" material="3" region="-183 182 -185 184 -187 186" universe="1"/>
+    <cell id="16" name="caja_producto_bajo_2_1" material="6" region="-189 188 -191 190 -193 192" universe="1"/>
+    <cell id="17" name="caja_producto_bajo_2_2" material="6" region="-195 194 -197 196 -199 198" universe="1"/>
+    <cell id="18" name="caja_producto_bajo_2_3" material="6" region="-201 200 -203 202 -205 204" universe="1"/>
+    <cell id="19" name="caja_producto_bajo_2_4" material="6" region="-207 206 -209 208 -211 210" universe="1"/>
+    <cell id="20" name="bandeja_producto_bajo_3" material="3" region="-213 212 -215 214 -217 216" universe="1"/>
+    <cell id="21" name="caja_producto_bajo_3_1" material="6" region="-219 218 -221 220 -223 222" universe="1"/>
+    <cell id="22" name="caja_producto_bajo_3_2" material="6" region="-225 224 -227 226 -229 228" universe="1"/>
+    <cell id="23" name="caja_producto_bajo_3_3" material="6" region="-231 230 -233 232 -235 234" universe="1"/>
+    <cell id="24" name="caja_producto_bajo_3_4" material="6" region="-237 236 -239 238 -241 240" universe="1"/>
+    <cell id="25" name="bandeja_producto_bajo_4" material="3" region="-243 242 -245 244 -247 246" universe="1"/>
+    <cell id="26" name="caja_producto_bajo_4_1" material="6" region="-249 248 -251 250 -253 252" universe="1"/>
+    <cell id="27" name="caja_producto_bajo_4_2" material="6" region="-255 254 -257 256 -259 258" universe="1"/>
+    <cell id="28" name="caja_producto_bajo_4_3" material="6" region="-261 260 -263 262 -265 264" universe="1"/>
+    <cell id="29" name="bandeja_producto_alto_1" material="3" region="-267 266 -269 268 -271 270" universe="1"/>
+    <cell id="30" name="caja_producto_alto_1_1" material="6" region="-273 272 -275 274 -277 276" universe="1"/>
+    <cell id="31" name="caja_producto_alto_1_2" material="6" region="-279 278 -281 280 -283 282" universe="1"/>
+    <cell id="32" name="caja_producto_alto_1_3" material="6" region="-285 284 -287 286 -289 288" universe="1"/>
+    <cell id="33" name="caja_producto_alto_1_4" material="6" region="-291 290 -293 292 -295 294" universe="1"/>
+    <cell id="34" name="bandeja_producto_alto_2" material="3" region="-297 296 -299 298 -301 300" universe="1"/>
+    <cell id="35" name="caja_producto_alto_2_1" material="6" region="-303 302 -305 304 -307 306" universe="1"/>
+    <cell id="36" name="caja_producto_alto_2_2" material="6" region="-309 308 -311 310 -313 312" universe="1"/>
+    <cell id="37" name="caja_producto_alto_2_3" material="6" region="-315 314 -317 316 -319 318" universe="1"/>
+    <cell id="38" name="caja_producto_alto_2_4" material="6" region="-321 320 -323 322 -325 324" universe="1"/>
+    <cell id="39" name="bandeja_producto_alto_3" material="3" region="-327 326 -329 328 -331 330" universe="1"/>
+    <cell id="40" name="caja_producto_alto_3_1" material="6" region="-333 332 -335 334 -337 336" universe="1"/>
+    <cell id="41" name="caja_producto_alto_3_2" material="6" region="-339 338 -341 340 -343 342" universe="1"/>
+    <cell id="42" name="caja_producto_alto_3_3" material="6" region="-345 344 -347 346 -349 348" universe="1"/>
+    <cell id="43" name="caja_producto_alto_3_4" material="6" region="-351 350 -353 352 -355 354" universe="1"/>
+    <cell id="44" name="bandeja_producto_alto_4" material="3" region="-357 356 -359 358 -361 360" universe="1"/>
+    <cell id="45" name="caja_producto_alto_4_1" material="6" region="-363 362 -365 364 -367 366" universe="1"/>
+    <cell id="46" name="caja_producto_alto_4_2" material="6" region="-369 368 -371 370 -373 372" universe="1"/>
+    <cell id="47" name="caja_producto_alto_4_3" material="6" region="-375 374 -377 376 -379 378" universe="1"/>
+    <cell id="48" name="soporte_pistones_oeste" material="3" region="-381 380 -383 382 -385 384" universe="1"/>
+    <cell id="49" name="soporte_pistones_este_1" material="3" region="-387 386 -389 388 -391 390" universe="1"/>
+    <cell id="50" name="soporte_pistones_este_2" material="3" region="-393 392 -395 394 -397 396" universe="1"/>
+    <cell id="51" name="Aire" material="1" region="-2 1 -4 3 -6 5 (128 | -127 | 130 | -129 | 132 | -131) (134 | -133 | 136 | -135 | 138 | -137 | -139) (141 | -140 | 143 | -142 | 145 | -144) (147 | -146 | 149 | -148 | 151 | -150) (153 | -152 | 155 | -154 | 157 | -156) (159 | -158 | 161 | -160 | 163 | -162) (165 | -164 | 167 | -166 | 169 | -168) (171 | -170 | 173 | -172 | 175 | -174) (177 | -176 | 179 | -178 | 181 | -180) (183 | -182 | 185 | -184 | 187 | -186) (189 | -188 | 191 | -190 | 193 | -192) (195 | -194 | 197 | -196 | 199 | -198) (201 | -200 | 203 | -202 | 205 | -204) (207 | -206 | 209 | -208 | 211 | -210) (213 | -212 | 215 | -214 | 217 | -216) (219 | -218 | 221 | -220 | 223 | -222) (225 | -224 | 227 | -226 | 229 | -228) (231 | -230 | 233 | -232 | 235 | -234) (237 | -236 | 239 | -238 | 241 | -240) (243 | -242 | 245 | -244 | 247 | -246) (249 | -248 | 251 | -250 | 253 | -252) (255 | -254 | 257 | -256 | 259 | -258) (261 | -260 | 263 | -262 | 265 | -264) (267 | -266 | 269 | -268 | 271 | -270) (273 | -272 | 275 | -274 | 277 | -276) (279 | -278 | 281 | -280 | 283 | -282) (285 | -284 | 287 | -286 | 289 | -288) (291 | -290 | 293 | -292 | 295 | -294) (297 | -296 | 299 | -298 | 301 | -300) (303 | -302 | 305 | -304 | 307 | -306) (309 | -308 | 311 | -310 | 313 | -312) (315 | -314 | 317 | -316 | 319 | -318) (321 | -320 | 323 | -322 | 325 | -324) (327 | -326 | 329 | -328 | 331 | -330) (333 | -332 | 335 | -334 | 337 | -336) (339 | -338 | 341 | -340 | 343 | -342) (345 | -344 | 347 | -346 | 349 | -348) (351 | -350 | 353 | -352 | 355 | -354) (357 | -356 | 359 | -358 | 361 | -360) (363 | -362 | 365 | -364 | 367 | -366) (369 | -368 | 371 | -370 | 373 | -372) (375 | -374 | 377 | -376 | 379 | -378) (381 | -380 | 383 | -382 | 385 | -384) (387 | -386 | 389 | -388 | 391 | -390) (393 | -392 | 395 | -394 | 397 | -396)" universe="1"/>
+    <surface id="1" type="x-plane" coeffs="0.0"/>
+    <surface id="2" type="x-plane" coeffs="1170.0"/>
+    <surface id="3" type="y-plane" coeffs="0.0"/>
+    <surface id="4" type="y-plane" coeffs="1080.0"/>
+    <surface id="5" type="z-plane" coeffs="0.0"/>
+    <surface id="6" type="z-plane" coeffs="380.0"/>
+    <surface id="7" type="x-plane" coeffs="602.0"/>
+    <surface id="8" type="x-plane" coeffs="860.0"/>
+    <surface id="9" type="y-plane" coeffs="388.0"/>
+    <surface id="10" type="y-plane" coeffs="750.0"/>
+    <surface id="11" type="z-plane" coeffs="-584.0"/>
+    <surface id="12" type="z-plane" coeffs="-34.0"/>
+    <surface id="13" type="x-plane" coeffs="602.0"/>
+    <surface id="14" type="x-plane" coeffs="860.0"/>
+    <surface id="15" type="y-plane" coeffs="388.0"/>
+    <surface id="16" type="y-plane" coeffs="750.0"/>
+    <surface id="17" type="z-plane" coeffs="-34.0"/>
+    <surface id="18" type="z-plane" coeffs="0.0"/>
+    <surface id="19" type="x-plane" boundary="vacuum" coeffs="-145.0"/>
+    <surface id="20" type="x-plane" boundary="vacuum" coeffs="1460.0"/>
+    <surface id="21" type="y-plane" boundary="vacuum" coeffs="-204.99999999999997"/>
+    <surface id="22" type="y-plane" boundary="vacuum" coeffs="1365.0"/>
+    <surface id="23" type="z-plane" boundary="vacuum" coeffs="-674.0"/>
+    <surface id="24" type="z-plane" boundary="vacuum" coeffs="565.0"/>
+    <surface id="31" type="x-plane" coeffs="-85.0"/>
+    <surface id="32" type="x-plane" coeffs="1435.0"/>
+    <surface id="33" type="y-plane" coeffs="-0.0"/>
+    <surface id="34" type="y-plane" coeffs="1340.0"/>
+    <surface id="35" type="z-plane" coeffs="-65.0"/>
+    <surface id="36" type="z-plane" coeffs="0.0"/>
+    <surface id="37" type="x-plane" coeffs="0.0"/>
+    <surface id="38" type="x-plane" coeffs="1170.0"/>
+    <surface id="39" type="y-plane" coeffs="1080.0"/>
+    <surface id="40" type="y-plane" coeffs="1340.0"/>
+    <surface id="41" type="z-plane" coeffs="0.0"/>
+    <surface id="42" type="z-plane" coeffs="380.0"/>
+    <surface id="43" type="x-plane" coeffs="1170.0"/>
+    <surface id="44" type="x-plane" coeffs="1435.0"/>
+    <surface id="45" type="y-plane" coeffs="-0.0"/>
+    <surface id="46" type="y-plane" coeffs="1340.0"/>
+    <surface id="47" type="z-plane" coeffs="0.0"/>
+    <surface id="48" type="z-plane" coeffs="380.0"/>
+    <surface id="49" type="x-plane" coeffs="-85.0"/>
+    <surface id="50" type="x-plane" coeffs="0.0"/>
+    <surface id="51" type="y-plane" coeffs="155.0"/>
+    <surface id="52" type="y-plane" coeffs="1340.0"/>
+    <surface id="53" type="z-plane" coeffs="0.0"/>
+    <surface id="54" type="z-plane" coeffs="380.0"/>
+    <surface id="55" type="x-plane" coeffs="-120.0"/>
+    <surface id="56" type="x-plane" coeffs="-85.0"/>
+    <surface id="57" type="y-plane" coeffs="155.0"/>
+    <surface id="58" type="y-plane" coeffs="320.0"/>
+    <surface id="59" type="z-plane" coeffs="0.0"/>
+    <surface id="60" type="z-plane" coeffs="380.0"/>
+    <surface id="61" type="x-plane" coeffs="-120.0"/>
+    <surface id="62" type="x-plane" coeffs="0.0"/>
+    <surface id="63" type="y-plane" coeffs="-0.0"/>
+    <surface id="64" type="y-plane" coeffs="15.0"/>
+    <surface id="65" type="z-plane" coeffs="0.0"/>
+    <surface id="66" type="z-plane" coeffs="380.0"/>
+    <surface id="67" type="x-plane" coeffs="-85.0"/>
+    <surface id="68" type="x-plane" coeffs="0.0"/>
+    <surface id="69" type="y-plane" coeffs="15.0"/>
+    <surface id="70" type="y-plane" coeffs="155.0"/>
+    <surface id="71" type="z-plane" coeffs="235.0"/>
+    <surface id="72" type="z-plane" coeffs="380.0"/>
+    <surface id="73" type="x-plane" coeffs="-14.000000000000002"/>
+    <surface id="74" type="x-plane" coeffs="0.0"/>
+    <surface id="75" type="y-plane" coeffs="15.0"/>
+    <surface id="76" type="y-plane" coeffs="155.0"/>
+    <surface id="77" type="z-plane" coeffs="0.0"/>
+    <surface id="78" type="z-plane" coeffs="235.0"/>
+    <surface id="79" type="x-plane" coeffs="-120.0"/>
+    <surface id="80" type="x-plane" coeffs="0.0"/>
+    <surface id="81" type="y-plane" coeffs="-180.0"/>
+    <surface id="82" type="y-plane" coeffs="0.0"/>
+    <surface id="83" type="z-plane" coeffs="-65.0"/>
+    <surface id="84" type="z-plane" coeffs="72.0"/>
+    <surface id="85" type="x-plane" coeffs="150.0"/>
+    <surface id="86" type="x-plane" coeffs="270.0"/>
+    <surface id="87" type="y-plane" coeffs="-180.0"/>
+    <surface id="88" type="y-plane" coeffs="0.0"/>
+    <surface id="89" type="z-plane" coeffs="-65.0"/>
+    <surface id="90" type="z-plane" coeffs="72.0"/>
+    <surface id="91" type="x-plane" coeffs="0.0"/>
+    <surface id="92" type="x-plane" coeffs="150.0"/>
+    <surface id="93" type="y-plane" coeffs="-180.0"/>
+    <surface id="94" type="y-plane" coeffs="-120.0"/>
+    <surface id="95" type="z-plane" coeffs="-65.0"/>
+    <surface id="96" type="z-plane" coeffs="72.0"/>
+    <surface id="97" type="x-plane" coeffs="0.0"/>
+    <surface id="98" type="x-plane" coeffs="150.0"/>
+    <surface id="99" type="y-plane" coeffs="-120.0"/>
+    <surface id="100" type="y-plane" coeffs="0.0"/>
+    <surface id="101" type="z-plane" coeffs="-65.0"/>
+    <surface id="102" type="z-plane" coeffs="0.0"/>
+    <surface id="103" type="x-plane" coeffs="150.0"/>
+    <surface id="104" type="x-plane" coeffs="1435.0"/>
+    <surface id="105" type="y-plane" coeffs="-0.0"/>
+    <surface id="106" type="y-plane" coeffs="1340.0"/>
+    <surface id="107" type="z-plane" coeffs="380.0"/>
+    <surface id="108" type="z-plane" coeffs="540.0"/>
+    <surface id="109" type="x-plane" coeffs="-85.0"/>
+    <surface id="110" type="x-plane" coeffs="150.0"/>
+    <surface id="111" type="y-plane" coeffs="-0.0"/>
+    <surface id="112" type="y-plane" coeffs="1340.0"/>
+    <surface id="113" type="z-plane" coeffs="380.0"/>
+    <surface id="114" type="z-plane" coeffs="439.99999999999994"/>
+    <surface id="115" type="x-plane" coeffs="-120.0"/>
+    <surface id="116" type="x-plane" coeffs="-85.0"/>
+    <surface id="117" type="y-plane" coeffs="-0.0"/>
+    <surface id="118" type="y-plane" coeffs="320.0"/>
+    <surface id="119" type="z-plane" coeffs="380.0"/>
+    <surface id="120" type="z-plane" coeffs="439.99999999999994"/>
+    <surface id="121" type="x-plane" coeffs="536.9999999999999"/>
+    <surface id="122" type="x-plane" coeffs="925.0"/>
+    <surface id="123" type="y-plane" coeffs="323.0"/>
+    <surface id="124" type="y-plane" coeffs="815.0"/>
+    <surface id="125" type="z-plane" coeffs="-649.0"/>
+    <surface id="126" type="z-plane" coeffs="0.0"/>
+    <surface id="127" type="x-plane" coeffs="150.0"/>
+    <surface id="128" type="x-plane" coeffs="1170.0"/>
+    <surface id="129" type="y-plane" coeffs="0.0"/>
+    <surface id="130" type="y-plane" coeffs="265.0"/>
+    <surface id="131" type="z-plane" coeffs="0.0"/>
+    <surface id="132" type="z-plane" coeffs="380.0"/>
+    <surface id="133" type="x-plane" coeffs="150.0"/>
+    <surface id="134" type="x-plane" coeffs="360.0"/>
+    <surface id="135" type="y-plane" coeffs="265.0"/>
+    <surface id="136" type="y-plane" coeffs="944.9999999999999"/>
+    <surface id="137" type="z-plane" coeffs="0.0"/>
+    <surface id="138" type="z-plane" coeffs="380.0"/>
+    <surface id="139" type="plane" coeffs="1 -1 0 -754.9999999999999"/>
+    <surface id="140" type="x-plane" coeffs="360.0"/>
+    <surface id="141" type="x-plane" coeffs="760.0"/>
+    <surface id="142" type="y-plane" coeffs="880.0000000000001"/>
+    <surface id="143" type="y-plane" coeffs="944.9999999999999"/>
+    <surface id="144" type="z-plane" coeffs="0.0"/>
+    <surface id="145" type="z-plane" coeffs="380.0"/>
+    <surface id="146" type="x-plane" coeffs="926.0"/>
+    <surface id="147" type="x-plane" coeffs="994.9999999999999"/>
+    <surface id="148" type="y-plane" coeffs="600.0"/>
+    <surface id="149" type="y-plane" coeffs="660.0"/>
+    <surface id="150" type="z-plane" coeffs="0.0"/>
+    <surface id="151" type="z-plane" coeffs="275.0"/>
+    <surface id="152" type="x-plane" coeffs="0.0"/>
+    <surface id="153" type="x-plane" coeffs="150.0"/>
+    <surface id="154" type="y-plane" coeffs="0.0"/>
+    <surface id="155" type="y-plane" coeffs="5.0"/>
+    <surface id="156" type="z-plane" coeffs="0.0"/>
+    <surface id="157" type="z-plane" coeffs="220.00000000000003"/>
+    <surface id="158" type="x-plane" coeffs="579.0"/>
+    <surface id="159" type="x-plane" coeffs="625.0"/>
+    <surface id="160" type="y-plane" coeffs="425.0"/>
+    <surface id="161" type="y-plane" coeffs="694.0"/>
+    <surface id="162" type="z-plane" coeffs="53.0"/>
+    <surface id="163" type="z-plane" coeffs="61.0"/>
+    <surface id="164" type="x-plane" coeffs="582.0"/>
+    <surface id="165" type="x-plane" coeffs="622.0"/>
+    <surface id="166" type="y-plane" coeffs="504.0"/>
+    <surface id="167" type="y-plane" coeffs="544.0"/>
+    <surface id="168" type="z-plane" coeffs="61.0"/>
+    <surface id="169" type="z-plane" coeffs="151.0"/>
+    <surface id="170" type="x-plane" coeffs="582.0"/>
+    <surface id="171" type="x-plane" coeffs="622.0"/>
+    <surface id="172" type="y-plane" coeffs="575.0"/>
+    <surface id="173" type="y-plane" coeffs="615.0"/>
+    <surface id="174" type="z-plane" coeffs="61.0"/>
+    <surface id="175" type="z-plane" coeffs="151.0"/>
+    <surface id="176" type="x-plane" coeffs="582.0"/>
+    <surface id="177" type="x-plane" coeffs="622.0"/>
+    <surface id="178" type="y-plane" coeffs="646.0"/>
+    <surface id="179" type="y-plane" coeffs="686.0"/>
+    <surface id="180" type="z-plane" coeffs="61.0"/>
+    <surface id="181" type="z-plane" coeffs="151.0"/>
+    <surface id="182" type="x-plane" coeffs="632.0"/>
+    <surface id="183" type="x-plane" coeffs="678.0"/>
+    <surface id="184" type="y-plane" coeffs="425.0"/>
+    <surface id="185" type="y-plane" coeffs="694.0"/>
+    <surface id="186" type="z-plane" coeffs="53.0"/>
+    <surface id="187" type="z-plane" coeffs="61.0"/>
+    <surface id="188" type="x-plane" coeffs="635.0"/>
+    <surface id="189" type="x-plane" coeffs="675.0"/>
+    <surface id="190" type="y-plane" coeffs="433.0"/>
+    <surface id="191" type="y-plane" coeffs="473.00000000000006"/>
+    <surface id="192" type="z-plane" coeffs="61.0"/>
+    <surface id="193" type="z-plane" coeffs="151.0"/>
+    <surface id="194" type="x-plane" coeffs="635.0"/>
+    <surface id="195" type="x-plane" coeffs="675.0"/>
+    <surface id="196" type="y-plane" coeffs="504.0"/>
+    <surface id="197" type="y-plane" coeffs="544.0"/>
+    <surface id="198" type="z-plane" coeffs="61.0"/>
+    <surface id="199" type="z-plane" coeffs="151.0"/>
+    <surface id="200" type="x-plane" coeffs="635.0"/>
+    <surface id="201" type="x-plane" coeffs="675.0"/>
+    <surface id="202" type="y-plane" coeffs="575.0"/>
+    <surface id="203" type="y-plane" coeffs="615.0"/>
+    <surface id="204" type="z-plane" coeffs="61.0"/>
+    <surface id="205" type="z-plane" coeffs="151.0"/>
+    <surface id="206" type="x-plane" coeffs="635.0"/>
+    <surface id="207" type="x-plane" coeffs="675.0"/>
+    <surface id="208" type="y-plane" coeffs="646.0"/>
+    <surface id="209" type="y-plane" coeffs="686.0"/>
+    <surface id="210" type="z-plane" coeffs="61.0"/>
+    <surface id="211" type="z-plane" coeffs="151.0"/>
+    <surface id="212" type="x-plane" coeffs="765.0"/>
+    <surface id="213" type="x-plane" coeffs="811.0"/>
+    <surface id="214" type="y-plane" coeffs="425.0"/>
+    <surface id="215" type="y-plane" coeffs="694.0"/>
+    <surface id="216" type="z-plane" coeffs="53.0"/>
+    <surface id="217" type="z-plane" coeffs="61.0"/>
+    <surface id="218" type="x-plane" coeffs="768.0"/>
+    <surface id="219" type="x-plane" coeffs="808.0"/>
+    <surface id="220" type="y-plane" coeffs="433.0"/>
+    <surface id="221" type="y-plane" coeffs="473.00000000000006"/>
+    <surface id="222" type="z-plane" coeffs="61.0"/>
+    <surface id="223" type="z-plane" coeffs="151.0"/>
+    <surface id="224" type="x-plane" coeffs="768.0"/>
+    <surface id="225" type="x-plane" coeffs="808.0"/>
+    <surface id="226" type="y-plane" coeffs="504.0"/>
+    <surface id="227" type="y-plane" coeffs="544.0"/>
+    <surface id="228" type="z-plane" coeffs="61.0"/>
+    <surface id="229" type="z-plane" coeffs="151.0"/>
+    <surface id="230" type="x-plane" coeffs="768.0"/>
+    <surface id="231" type="x-plane" coeffs="808.0"/>
+    <surface id="232" type="y-plane" coeffs="575.0"/>
+    <surface id="233" type="y-plane" coeffs="615.0"/>
+    <surface id="234" type="z-plane" coeffs="61.0"/>
+    <surface id="235" type="z-plane" coeffs="151.0"/>
+    <surface id="236" type="x-plane" coeffs="768.0"/>
+    <surface id="237" type="x-plane" coeffs="808.0"/>
+    <surface id="238" type="y-plane" coeffs="646.0"/>
+    <surface id="239" type="y-plane" coeffs="686.0"/>
+    <surface id="240" type="z-plane" coeffs="61.0"/>
+    <surface id="241" type="z-plane" coeffs="151.0"/>
+    <surface id="242" type="x-plane" coeffs="818.0"/>
+    <surface id="243" type="x-plane" coeffs="864.0"/>
+    <surface id="244" type="y-plane" coeffs="425.0"/>
+    <surface id="245" type="y-plane" coeffs="694.0"/>
+    <surface id="246" type="z-plane" coeffs="53.0"/>
+    <surface id="247" type="z-plane" coeffs="61.0"/>
+    <surface id="248" type="x-plane" coeffs="821.0000000000001"/>
+    <surface id="249" type="x-plane" coeffs="861.0"/>
+    <surface id="250" type="y-plane" coeffs="433.0"/>
+    <surface id="251" type="y-plane" coeffs="473.00000000000006"/>
+    <surface id="252" type="z-plane" coeffs="61.0"/>
+    <surface id="253" type="z-plane" coeffs="151.0"/>
+    <surface id="254" type="x-plane" coeffs="821.0000000000001"/>
+    <surface id="255" type="x-plane" coeffs="861.0"/>
+    <surface id="256" type="y-plane" coeffs="504.0"/>
+    <surface id="257" type="y-plane" coeffs="544.0"/>
+    <surface id="258" type="z-plane" coeffs="61.0"/>
+    <surface id="259" type="z-plane" coeffs="151.0"/>
+    <surface id="260" type="x-plane" coeffs="821.0000000000001"/>
+    <surface id="261" type="x-plane" coeffs="861.0"/>
+    <surface id="262" type="y-plane" coeffs="575.0"/>
+    <surface id="263" type="y-plane" coeffs="615.0"/>
+    <surface id="264" type="z-plane" coeffs="61.0"/>
+    <surface id="265" type="z-plane" coeffs="151.0"/>
+    <surface id="266" type="x-plane" coeffs="579.0"/>
+    <surface id="267" type="x-plane" coeffs="625.0"/>
+    <surface id="268" type="y-plane" coeffs="425.0"/>
+    <surface id="269" type="y-plane" coeffs="694.0"/>
+    <surface id="270" type="z-plane" coeffs="165.0"/>
+    <surface id="271" type="z-plane" coeffs="173.0"/>
+    <surface id="272" type="x-plane" coeffs="582.0"/>
+    <surface id="273" type="x-plane" coeffs="622.0"/>
+    <surface id="274" type="y-plane" coeffs="433.0"/>
+    <surface id="275" type="y-plane" coeffs="473.00000000000006"/>
+    <surface id="276" type="z-plane" coeffs="173.0"/>
+    <surface id="277" type="z-plane" coeffs="263.0"/>
+    <surface id="278" type="x-plane" coeffs="582.0"/>
+    <surface id="279" type="x-plane" coeffs="622.0"/>
+    <surface id="280" type="y-plane" coeffs="504.0"/>
+    <surface id="281" type="y-plane" coeffs="544.0"/>
+    <surface id="282" type="z-plane" coeffs="173.0"/>
+    <surface id="283" type="z-plane" coeffs="263.0"/>
+    <surface id="284" type="x-plane" coeffs="582.0"/>
+    <surface id="285" type="x-plane" coeffs="622.0"/>
+    <surface id="286" type="y-plane" coeffs="575.0"/>
+    <surface id="287" type="y-plane" coeffs="615.0"/>
+    <surface id="288" type="z-plane" coeffs="173.0"/>
+    <surface id="289" type="z-plane" coeffs="263.0"/>
+    <surface id="290" type="x-plane" coeffs="582.0"/>
+    <surface id="291" type="x-plane" coeffs="622.0"/>
+    <surface id="292" type="y-plane" coeffs="646.0"/>
+    <surface id="293" type="y-plane" coeffs="686.0"/>
+    <surface id="294" type="z-plane" coeffs="173.0"/>
+    <surface id="295" type="z-plane" coeffs="263.0"/>
+    <surface id="296" type="x-plane" coeffs="632.0"/>
+    <surface id="297" type="x-plane" coeffs="678.0"/>
+    <surface id="298" type="y-plane" coeffs="425.0"/>
+    <surface id="299" type="y-plane" coeffs="694.0"/>
+    <surface id="300" type="z-plane" coeffs="165.0"/>
+    <surface id="301" type="z-plane" coeffs="173.0"/>
+    <surface id="302" type="x-plane" coeffs="635.0"/>
+    <surface id="303" type="x-plane" coeffs="675.0"/>
+    <surface id="304" type="y-plane" coeffs="433.0"/>
+    <surface id="305" type="y-plane" coeffs="473.00000000000006"/>
+    <surface id="306" type="z-plane" coeffs="173.0"/>
+    <surface id="307" type="z-plane" coeffs="263.0"/>
+    <surface id="308" type="x-plane" coeffs="635.0"/>
+    <surface id="309" type="x-plane" coeffs="675.0"/>
+    <surface id="310" type="y-plane" coeffs="504.0"/>
+    <surface id="311" type="y-plane" coeffs="544.0"/>
+    <surface id="312" type="z-plane" coeffs="173.0"/>
+    <surface id="313" type="z-plane" coeffs="263.0"/>
+    <surface id="314" type="x-plane" coeffs="635.0"/>
+    <surface id="315" type="x-plane" coeffs="675.0"/>
+    <surface id="316" type="y-plane" coeffs="575.0"/>
+    <surface id="317" type="y-plane" coeffs="615.0"/>
+    <surface id="318" type="z-plane" coeffs="173.0"/>
+    <surface id="319" type="z-plane" coeffs="263.0"/>
+    <surface id="320" type="x-plane" coeffs="635.0"/>
+    <surface id="321" type="x-plane" coeffs="675.0"/>
+    <surface id="322" type="y-plane" coeffs="646.0"/>
+    <surface id="323" type="y-plane" coeffs="686.0"/>
+    <surface id="324" type="z-plane" coeffs="173.0"/>
+    <surface id="325" type="z-plane" coeffs="263.0"/>
+    <surface id="326" type="x-plane" coeffs="765.0"/>
+    <surface id="327" type="x-plane" coeffs="811.0"/>
+    <surface id="328" type="y-plane" coeffs="425.0"/>
+    <surface id="329" type="y-plane" coeffs="694.0"/>
+    <surface id="330" type="z-plane" coeffs="165.0"/>
+    <surface id="331" type="z-plane" coeffs="173.0"/>
+    <surface id="332" type="x-plane" coeffs="768.0"/>
+    <surface id="333" type="x-plane" coeffs="808.0"/>
+    <surface id="334" type="y-plane" coeffs="433.0"/>
+    <surface id="335" type="y-plane" coeffs="473.00000000000006"/>
+    <surface id="336" type="z-plane" coeffs="173.0"/>
+    <surface id="337" type="z-plane" coeffs="263.0"/>
+    <surface id="338" type="x-plane" coeffs="765.5"/>
+    <surface id="339" type="x-plane" coeffs="805.5"/>
+    <surface id="340" type="y-plane" coeffs="504.0"/>
+    <surface id="341" type="y-plane" coeffs="544.0"/>
+    <surface id="342" type="z-plane" coeffs="173.0"/>
+    <surface id="343" type="z-plane" coeffs="263.0"/>
+    <surface id="344" type="x-plane" coeffs="768.0"/>
+    <surface id="345" type="x-plane" coeffs="808.0"/>
+    <surface id="346" type="y-plane" coeffs="575.0"/>
+    <surface id="347" type="y-plane" coeffs="615.0"/>
+    <surface id="348" type="z-plane" coeffs="173.0"/>
+    <surface id="349" type="z-plane" coeffs="263.0"/>
+    <surface id="350" type="x-plane" coeffs="768.0"/>
+    <surface id="351" type="x-plane" coeffs="808.0"/>
+    <surface id="352" type="y-plane" coeffs="646.0"/>
+    <surface id="353" type="y-plane" coeffs="686.0"/>
+    <surface id="354" type="z-plane" coeffs="173.0"/>
+    <surface id="355" type="z-plane" coeffs="263.0"/>
+    <surface id="356" type="x-plane" coeffs="818.0"/>
+    <surface id="357" type="x-plane" coeffs="864.0"/>
+    <surface id="358" type="y-plane" coeffs="425.0"/>
+    <surface id="359" type="y-plane" coeffs="694.0"/>
+    <surface id="360" type="z-plane" coeffs="165.0"/>
+    <surface id="361" type="z-plane" coeffs="173.0"/>
+    <surface id="362" type="x-plane" coeffs="821.0000000000001"/>
+    <surface id="363" type="x-plane" coeffs="861.0"/>
+    <surface id="364" type="y-plane" coeffs="433.0"/>
+    <surface id="365" type="y-plane" coeffs="473.00000000000006"/>
+    <surface id="366" type="z-plane" coeffs="173.0"/>
+    <surface id="367" type="z-plane" coeffs="263.0"/>
+    <surface id="368" type="x-plane" coeffs="821.0000000000001"/>
+    <surface id="369" type="x-plane" coeffs="861.0"/>
+    <surface id="370" type="y-plane" coeffs="504.0"/>
+    <surface id="371" type="y-plane" coeffs="544.0"/>
+    <surface id="372" type="z-plane" coeffs="173.0"/>
+    <surface id="373" type="z-plane" coeffs="263.0"/>
+    <surface id="374" type="x-plane" coeffs="821.0000000000001"/>
+    <surface id="375" type="x-plane" coeffs="861.0"/>
+    <surface id="376" type="y-plane" coeffs="575.0"/>
+    <surface id="377" type="y-plane" coeffs="615.0"/>
+    <surface id="378" type="z-plane" coeffs="173.0"/>
+    <surface id="379" type="z-plane" coeffs="263.0"/>
+    <surface id="380" type="x-plane" coeffs="504.0"/>
+    <surface id="381" type="x-plane" coeffs="572.0"/>
+    <surface id="382" type="y-plane" coeffs="340.0"/>
+    <surface id="383" type="y-plane" coeffs="819.9999999999999"/>
+    <surface id="384" type="z-plane" coeffs="0.0"/>
+    <surface id="385" type="z-plane" coeffs="156.0"/>
+    <surface id="386" type="x-plane" coeffs="926.0"/>
+    <surface id="387" type="x-plane" coeffs="994.0"/>
+    <surface id="388" type="y-plane" coeffs="380.0"/>
+    <surface id="389" type="y-plane" coeffs="600.0"/>
+    <surface id="390" type="z-plane" coeffs="0.0"/>
+    <surface id="391" type="z-plane" coeffs="156.0"/>
+    <surface id="392" type="x-plane" coeffs="926.0"/>
+    <surface id="393" type="x-plane" coeffs="994.0"/>
+    <surface id="394" type="y-plane" coeffs="660.0"/>
+    <surface id="395" type="y-plane" coeffs="785.0"/>
+    <surface id="396" type="z-plane" coeffs="0.0"/>
+    <surface id="397" type="z-plane" coeffs="156.0"/>
+  </geometry>
+  <settings>
+    <run_mode>fixed source</run_mode>
+    <particles>30000</particles>
+    <batches>18</batches>
+    <source type="independent" strength="1.0" particle="photon">
+      <space type="box">
+        <parameters>713.5 565.0 -547.0 729.5 625.0 -456.99999999999994</parameters>
+      </space>
+      <angle type="isotropic"/>
+      <energy type="discrete">
+        <parameters>1173200.0 1332500.0 0.5 0.5</parameters>
+      </energy>
+    </source>
+    <output>
+      <summary>false</summary>
+      <tallies>false</tallies>
+    </output>
+    <state_point>
+      <batches>18</batches>
+    </state_point>
+    <photon_transport>true</photon_transport>
+    <seed>481123</seed>
+    <survival_biasing>true</survival_biasing>
+  </settings>
+  <tallies>
+    <mesh id="1" type="rectilinear">
+      <x_grid>0.0 19.83050847457627 39.66101694915254 59.49152542372881 79.32203389830508 99.15254237288136 118.98305084745762 138.81355932203388 158.64406779661016 178.47457627118644 198.3050847457627 218.13559322033896 237.96610169491524 257.7966101694915 277.62711864406776 297.45762711864404 317.2881355932203 337.1186440677966 356.9491525423729 376.77966101694915 396.6101694915254 416.44067796610165 436.2711864406779 456.1016949152542 475.9322033898305 495.76271186440675 515.593220338983 535.4237288135593 555.2542372881355 575.0847457627118 594.9152542372881 614.7457627118644 634.5762711864406 654.4067796610169 674.2372881355932 694.0677966101695 713.8983050847457 733.728813559322 753.5593220338983 773.3898305084746 793.2203389830509 813.050847457627 832.8813559322033 852.7118644067796 872.5423728813558 892.3728813559321 912.2033898305084 932.0338983050847 951.864406779661 971.6949152542372 991.5254237288135 1011.3559322033898 1031.186440677966 1051.0169491525423 1070.8474576271185 1090.677966101695 1110.508474576271 1130.3389830508474 1150.1694915254236 1170.0</x_grid>
+      <y_grid>0.0 20.0 40.0 60.0 80.0 100.0 120.0 140.0 160.0 180.0 200.0 220.0 240.0 260.0 280.0 300.0 320.0 340.0 360.0 380.0 400.0 420.0 440.0 460.0 480.0 500.0 520.0 540.0 560.0 580.0 600.0 620.0 640.0 660.0 680.0 700.0 720.0 740.0 760.0 780.0 800.0 820.0 840.0 860.0 880.0 900.0 920.0 940.0 960.0 980.0 1000.0 1020.0 1040.0 1060.0 1080.0</y_grid>
+      <z_grid>0.0 12.0 24.0 38.0 56.00000000000001 80.0 105.0 135.0 170.0 210.0 254.99999999999997 310.0 380.0</z_grid>
+    </mesh>
+    <mesh id="2" type="rectilinear">
+      <x_grid>602.0 625.4545454545455 648.9090909090909 672.3636363636364 695.8181818181818 719.2727272727273 742.7272727272727 766.1818181818182 789.6363636363636 813.090909090909 836.5454545454545 860.0</x_grid>
+      <y_grid>388.0 439.7142857142857 491.42857142857144 543.1428571428571 594.8571428571429 646.5714285714286 698.2857142857142 750.0</y_grid>
+      <z_grid>-584.0 -562.8461538461538 -541.6923076923077 -520.5384615384615 -499.38461538461536 -478.2307692307692 -457.0769230769231 -435.9230769230769 -414.7692307692308 -393.61538461538464 -372.46153846153845 -351.3076923076923 -330.1538461538462 -309.0 -287.84615384615387 -266.6923076923077 -245.53846153846155 -224.38461538461542 -203.23076923076923 -182.0769230769231 -160.9230769230769 -139.76923076923077 -118.61538461538464 -97.46153846153845 -76.30769230769232 -55.15384615384619 -34.0</z_grid>
+    </mesh>
+    <filter id="2" type="mesh">
+      <bins>1</bins>
+    </filter>
+    <filter id="3" type="particle">
+      <bins>photon</bins>
+    </filter>
+    <filter id="1" type="energyfunction">
+      <energy>1000.0 1019.23248753328 1038.834863643279 1058.8142422074352 1079.1778739207502 1099.9331489271226 1121.0875995013062 1142.64890278243 1164.6248835601104 1187.023517114128 1209.8529321087371 1233.1214135426208 1256.8374057556014 1281.009515493156 1305.6465150298927 1330.7573453530756 1356.351119407401 1382.4371254021544 1409.0248301819963 1436.1238826625536 1463.7441173321085 1491.8955578206103 1520.5884205373527 1549.8331183785874 1579.64026450647 1610.0206762006578 1640.9853787840118 1672.5456096237704 1704.7128222097035 1737.4986903106744 1770.9151122111668 1804.9742150292655 1839.6883591177098 1875.0701425495615 1911.1324056901738 1947.8882358570577 1985.3509720694035 2023.5342098889137 2062.4518063537703 2102.1178850074602 2142.5468410243534 2183.753346433823 2225.7523554448726 2268.5591098731347 2312.189144672281 2356.6582935717765 2401.9826948230993 2448.178797056439 2495.2633652500704 2543.2534868144926 2592.1665777936264 2642.0203891852275 2692.833013382907 2744.622890741999 2797.4088162717526 2851.2099464561866 2906.0458062061725 2961.9362959451737 3018.901698831309 3076.9626881182835 3136.1403346578895 3196.456114546814 3257.931916920513 3320.5900518969656 3384.453258673211 3449.5447137776127 3515.888039480833 3583.5073123685606 3652.4270720791105 3722.672330209087 3794.26857939032 3867.2418025413645 3941.6184822969253 4017.425610618647 4094.6906985907503 4173.44178640404 4253.70745353193 4335.516829102203 4418.899602468237 4503.886033983529 4590.506965983436 4678.793833978148 4768.77867806092 4860.494154535704 4953.973547768393 5049.250782266053 5146.36043498839 5245.337747896075 5346.21864074033 5449.039724098564 5553.838312660637 5660.652438770742 5769.520866229632 5880.483104362399 5993.579422356713 6108.850863876919 6226.339261959099 6346.0872541927065 6468.138298194075 6592.536687377631 6719.327567030313 6848.556950695256 6980.271736870462 7114.519726028737 7251.34963796486 7390.811129476482 7532.954812384966 7677.83227190293 7825.496085354919 7975.999841258248 8129.398158770691 8285.746707512328 8445.102227768475 8607.522551081316 8773.066621237416 8941.794515659 9113.767467206573 9289.047886400847 9467.699384072093 9649.786794445103 9835.37619866809 10024.534948794104 10217.331692223717 10413.836396617797 10614.120375289367 10818.256313083877 11026.31829275709 11238.381821860521 11454.523860143718 11674.822847483592 11899.358732351073 12128.213000825042 12361.468706164376 12599.210498948742 12841.524657798944 13088.499120688371 13340.223516856386 13596.789199335495 13858.289278104354 14124.818653878085 14396.474052548638 14673.3540602875 14955.559159323384 15243.191764408304 15536.356259984716 15835.15903806747 16139.70853685461 16450.11528008044 16766.491917125608 17088.953263898602 17417.616344503338 17752.600433708456 18094.027100233092 18442.02025086516 18796.706175428422 19158.21359261408 19526.673696693946 19902.220205132082 20284.98940711188 20675.120212996877 21072.75420474245 21478.035687277035 21891.111740871936 22312.1322745179 22741.25008032846 23178.620888989582 23624.40342627575 24078.759470652778 24541.853911988957 25013.854811394915 25494.933462214347 25985.264452188192 26485.025726813885 26994.398653923436 27513.568089503467 28042.7224447809 28582.05375459938 29131.757747110314 29692.03391480415 30263.08558690835 30845.120003177155 31438.348389100785 32042.98603256115 32659.25236196145 33287.37102585912 33927.5699741297 34580.08154069164 35245.1425278228 35922.99429209783 36613.88283197869 37318.058877089774 38035.77797920962 38767.30060501338 39512.8922305983 40272.82343782712 41047.37001252512 41836.81304456495 42641.43902987671 43461.53997442003 44297.41350015522 45149.3629530535 46017.69751318374 46902.7323069163 47804.788521285845 48724.193520552566 49661.28096500572 50616.39093205202 51589.87003963234 52582.071572013105 53593.355607996 54624.089151593435 55674.64626521823 56745.40820543382 57836.76356131572 58949.10839547411 60082.84638778805 61238.38898190516 62416.15553455794 63616.573467751594 64840.07842388013 66087.1144238243 67358.13402809096 68653.59850105137 69973.97797833766 71319.75163746005 72691.40787170414 74089.44446737343 75514.36878443982 76966.69794067008 78446.95899929176 79955.68916026936 81493.43595525924 83060.75744631291 84658.22242840394 86286.41063584803 87945.91295269347 89637.33162715909 91361.28049019493 93118.3851782471 94909.2833603071 96734.62496932676 98595.07243808587 100491.30093959441 102423.99863211825 104393.86690891917 106401.62065279586 108447.98849552155 110533.7130822712 112659.55134113315 114826.27475780665 117034.66965557916 119285.53748069164 121579.69509318966 123917.97506336942 126301.225973925 128730.31272790676 131206.11686260148 133729.53686945155 136301.48852012487 138922.9051988557 141594.73824117976 144317.95727918128 147093.5505933816 149922.5254713947 152805.9085734815 155744.74630513252 158740.10519682016 161793.07229104958 164904.75553685828 168076.28419189953 171308.80923226028 174603.50377016078 177961.5634796878 181384.2070307139 184872.6765311664 188428.23797779618 192052.18171562208 195745.82290620703 199510.5020049423 203347.5852475108 207258.4651457066 211244.56099278817 215307.31937855564 219448.21471432765 223668.74976802155 227970.45620951935 232354.89516652512 236823.65779111194 241378.36583716577 246020.6722489326 250752.26176088987 255574.851509148 260490.19165461758 265500.06601815677 270606.292727936 275810.7248792532 281115.25120703893 286521.7967712932 292032.32365571073 297648.831679734 303373.3591243099 309207.9834715975 315154.8221589057 321216.03334712994 327393.816703969 333690.414202201 340108.1109333206 346649.2359368132 353316.163045389 360111.3117464658 367037.14806022285 374096.1854345418 381290.98565716 388624.1597853634 396098.36909356766 403716.3260391123 411480.79524664115 419394.5945114064 427460.59582187206 435681.7264019847 444060.96977348975 452601.36683867464 461306.016983945 470178.0792046168 479220.77325134113 488437.3807985864 497831.24663558323 507405.7798801794 517164.4552160392 527110.8141536383 537248.4663155053 547581.0907461932 558112.4372474293 568846.3277389591 579786.6576455508 590937.397310681 602302.5934374076 613886.370556956 625692.9325255433 637726.5640500037 649991.6322427369 662492.5882065817 675233.9686501552 688220.3975342666 701456.5877499934 714947.3428290338 728697.558686945 742712.2253999248 756996.4290157435 771555.3533995264 786394.2821150183 801518.6003420382 816933.7968308085 832645.465893874 848659.3094363201 864981.139025058 881616.8779978799 898572.5636131034 915854.34924054 933468.506594609 951421.4280103993 969719.6287635069 988369.7494344781 1007378.5583187499 1026752.9538829089 1046499.9672682205 1066626.7648422846 1087140.6507997767 1108049.0698132054 1129359.6097346528 1151080.0043494646 1173200.0 1173218.1361829261 1195782.0393608822 1218779.9025254108 1242220.071806543 1266111.0538511528 1290461.5189100932 1315280.3039847119 1332500.0 1340576.4160338668 1366359.0352426502 1392637.518353939 1419421.4020640594 1446720.4064837273 1474544.4386655677 1502903.5961994706 1531808.1708770988 1561268.6524268724 1591295.7323207732 1621900.3076543976 1653093.4851015839 1684886.5849451467 1717291.145185095 1750318.9257258798 1783981.912644167 1818292.322538697 1853262.6069637812 1888905.4569481101 1925233.8076004095 1962260.8428037337 2000000.0</energy>
+      <y>2.5106107854779997e-10 2.4324978982672754e-10 2.3568153452141503e-10 2.2834875110862626e-10 2.2124411332756023e-10 2.1436052286011067e-10 2.0769110223885878e-10 2.0122918797572603e-10 1.949683239044113e-10 1.8890225472996948e-10 1.830249197790782e-10 1.7733044694475837e-10 1.7181314681948754e-10 1.6646750701085624e-10 1.6128818663407604e-10 1.5627001097584832e-10 1.5140796632425108e-10 1.4669719495948946e-10 1.4213299030049482e-10 1.377107922025321e-10 1.3342618240110942e-10 1.2927488009764584e-10 1.2516745662063865e-10 1.2115773828000113e-10 1.1727647058943918e-10 1.1351953865406446e-10 1.0988295939895098e-10 1.0636287734630625e-10 1.0295556052791726e-10 9.965739652854319e-11 9.646488865605509e-11 9.337465223426655e-11 9.010145922565502e-10 8.903672625137512e-10 8.798457527428208e-10 8.694485761235251e-10 8.591742634054476e-10 8.399374632625155e-10 8.155993957990368e-10 7.919665493237458e-10 7.690184893200984e-10 7.46735373383068e-10 7.250979340620854e-10 7.0408746220114e-10 6.836857907616022e-10 6.638752791138129e-10 6.446387977838241e-10 6.259597136421349e-10 6.078218755215837e-10 5.902096002519925e-10 5.731076590994567e-10 5.565012645985858e-10 5.403760577662788e-10 5.247180956860077e-10 5.095138394518471e-10 4.947501424618505e-10 4.804142390506237e-10 4.664937334512983e-10 4.5264517943847327e-10 4.385547001126777e-10 4.249028460427105e-10 4.116759631781596e-10 3.988608225081881e-10 3.86444606830395e-10 3.7441489793155305e-10 3.627596641673962e-10 3.5146724842903805e-10 3.40526356483989e-10 3.299260456801084e-10 3.1965571400118965e-10 3.0970508946323796e-10 3.0006421984083533e-10 2.907234627133135e-10 2.8157100851032846e-10 2.7237128530551957e-10 2.634721431423907e-10 2.548637611860538e-10 2.4653663947614154e-10 2.384815884429273e-10 2.3068971876598314e-10 2.231524315641848e-10 2.15861408906235e-10 2.0880860463123592e-10 2.0198623546917992e-10 1.9538677245156015e-10 1.888884220959913e-10 1.8250181648653086e-10 1.7633115175241956e-10 1.703691266033486e-10 1.6460868661676788e-10 1.590430158909131e-10 1.5366552898005166e-10 1.484698631024154e-10 1.4344987061158979e-10 1.385996117224623e-10 1.3377279137316042e-10 1.2910599395529408e-10 1.2460200242579863e-10 1.202551371386745e-10 1.160599165880434e-10 1.1201105049583493e-10 1.0810343314061114e-10 1.0433213691912623e-10 1.0069240613249355e-10 9.717965098913218e-11 9.378944181692338e-11 9.051750347728456e-11 8.735970997411126e-11 8.431207925079413e-11 8.137076816874464e-11 7.845901084857975e-11 7.563826409779877e-11 7.291892841689997e-11 7.029735789010145e-11 6.777003767904666e-11 6.533357931032731e-11 6.298471613242972e-11 6.072029893601243e-11 5.853729173164238e-11 5.6432767679329193e-11 5.4403905164400744e-11 5.2439544831542585e-11 5.049104391686724e-11 4.861494362707692e-11 4.680855376559835e-11 4.5069284095735635e-11 4.3394640626452844e-11 4.1782222036164246e-11 4.022971622940766e-11 3.873489702146173e-11 3.729562094615196e-11 3.5909824182270615e-11 3.457551959420147e-11 3.329079388250611e-11 3.2053804840387004e-11 3.086277871209096e-11 2.971600764946787e-11 2.8611847263036386e-11 2.754871426404352e-11 2.6525084194140053e-11 2.553948923941354e-11 2.4590516125645963e-11 2.3676804091777595e-11 2.2775192883009305e-11 2.1904039546508555e-11 2.1066207909613034e-11 2.026042341408121e-11 1.9485460253648e-11 1.8740139509256863e-11 1.8023327355619412e-11 1.7333933336374704e-11 1.667090870522315e-11 1.6033244830512845e-11 1.541997166085056e-11 1.483015624940275e-11 1.4262901334642782e-11 1.3717343975384456e-11 1.319265423802556e-11 1.2680208625336052e-11 1.2185063860245048e-11 1.170925381949812e-11 1.1252023508613333e-11 1.0812647414608162e-11 1.0390428354787593e-11 9.984696370485174e-12 9.59480766400201e-12 9.220143577056807e-12 8.86010960912624e-12 8.51413447411736e-12 8.181669193876064e-12 7.862186227092719e-12 7.55517863222261e-12 7.260159263093474e-12 6.976659995923302e-12 6.70423098652204e-12 6.4424399564987176e-12 6.19087150734089e-12 5.949126461278608e-12 5.716821227886721e-12 5.493522023975531e-12 5.278870883567413e-12 5.0726069147911614e-12 4.874402401484382e-12 4.683942432502677e-12 4.500924401382621e-12 4.325057525554853e-12 4.156062384343202e-12 3.993670475015611e-12 3.837623786181923e-12 3.687674387860381e-12 3.543584037561706e-12 3.405123801764895e-12 3.2720736921831536e-12 3.1442223162423115e-12 3.0225679489980918e-12 2.907703483283936e-12 2.797204128861377e-12 2.6909040015601564e-12 2.5886435211862476e-12 2.4902691719564693e-12 2.395633272036989e-12 2.3045937518399907e-12 2.217013940745576e-12 2.1327623619286343e-12 2.0517125349828415e-12 1.973742786045367e-12 1.902018120135237e-12 1.834656899462844e-12 1.7696813206528704e-12 1.7070068946322346e-12 1.646552124563881e-12 1.5882383998747292e-12 1.5319898940367701e-12 1.4777334659682778e-12 1.425398564926955e-12 1.3755774219013433e-12 1.3356848287914714e-12 1.2969491454706715e-12 1.2593368208419763e-12 1.222815276810897e-12 1.187352880067771e-12 1.1529189146884122e-12 1.1194835555293672e-12 1.0870178423947354e-12 1.0554936549521371e-12 1.0248836883761687e-12 9.951614296981894e-13 9.663011348420012e-13 9.38277806325474e-13 9.1106717160887e-13 8.846456620710656e-13 8.692966695310468e-13 8.545192218110105e-13 8.399929805763691e-13 8.257136754890021e-13 8.116771088036147e-13 7.978791541337017e-13 7.843157552385025e-13 7.709829248305705e-13 7.57876743403611e-13 7.449933580802556e-13 7.323289814794059e-13 7.232841559458708e-13 7.241470882939825e-13 7.250110501852288e-13 7.258760428479326e-13 7.267420675118814e-13 7.276091254083307e-13 7.284772177700041e-13 7.293463458310964e-13 7.302165108272747e-13 7.310877139956807e-13 7.31959956574932e-13 7.328332398051235e-13 7.337075649278301e-13 7.345829331861082e-13 7.354593458244962e-13 7.363368040890188e-13 7.372153092271862e-13 7.38094862487997e-13 7.38975465121941e-13 7.398571183809984e-13 7.407398235186447e-13 7.416235817898495e-13 7.525846939927205e-13 7.639948264470783e-13 7.755779508898012e-13 7.873366900974548e-13 7.992737066112061e-13 8.113917033397014e-13 8.236934241710882e-13 8.361816545943163e-13 8.488592223298603e-13 8.617289979699966e-13 8.747938956288039e-13 8.88056873601998e-13 9.015209350367893e-13 9.151891286118847e-13 9.290645492278013e-13 9.468038962240445e-13 9.65432830595065e-13 9.844283004199231e-13 1.0037975175034554e-12 1.0235478355470746e-12 1.0436867529406851e-12 1.0642219156095048e-12 1.0851611199169164e-12 1.1065123156244272e-12 1.1282836089098691e-12 1.1504832654449793e-12 1.1731197135335494e-12 1.1962015473112938e-12 1.219737530008707e-12 1.243736597278096e-12 1.2682078605860835e-12 1.293160610672863e-12 1.318604321079514e-12 1.3445486517447085e-12 1.3710034526722163e-12 1.3979787676705262e-12 1.4257973414550893e-12 1.4543937925525262e-12 1.4835637873027614e-12 1.513318828962634e-12 1.5436706515036277e-12 1.574631224239176e-12 1.6062127565448146e-12 1.6384277026729493e-12 1.6712887666642436e-12 1.7048089073574751e-12 1.7390013434998864e-12 1.7738795589600303e-12 1.8094573080451709e-12 1.8457486209253074e-12 1.8827678091660372e-12 1.9198565791176206e-12 1.9569489712744087e-12 1.994758003190062e-12 2.033297520629549e-12 2.0725816368635235e-12 2.1126247378366397e-12 2.1534414874357083e-12 2.1950468328596745e-12 2.237456010093308e-12 2.2806845494866457e-12 2.324748281442273e-12 2.369663342212442e-12 2.4139701427480576e-12 2.458660994585345e-12 2.5041792270942423e-12 2.5505401579236017e-12 2.597759388304415e-12 2.6458528082998552e-12 2.6948366021525787e-12 2.7447272537309765e-12 2.79554155207628e-12 2.8467115688070044e-12 2.8964522851299167e-12 2.947062123174682e-12 2.998556269143347e-12 3.0509501745871086e-12 3.1042595610428144e-12 3.158500424750412e-12 3.2136890414528523e-12 3.2698419712798574e-12 3.3269760637170292e-12 3.385108462661754e-12 3.444256611567515e-12 3.5044382586780004e-12 3.5656714623527575e-12 3.6279745964858376e-12 3.690924557299769e-12 3.7509038093084976e-12 3.8118577522424145e-12 3.8738022252853535e-12 3.9367533250153275e-12 4.000727409587255e-12 4.065741102983746e-12 4.131811299334905e-12 4.198955167308361e-12 4.267190154570629e-12 4.336533992320982e-12 4.407004699898957e-12 4.476836239218594e-12 4.544891355314295e-12 4.613981018706193e-12 4.6841209561782445e-12 4.755327133586837e-12 4.8276157594950685e-12 4.901003288862294e-12 4.975506426789705e-12 5.051080291615905e-12 5.051142132322954e-12 5.1279276223124476e-12 5.205880375332455e-12 5.285018135659694e-12 5.362648085982687e-12 5.440077830978348e-12 5.518625561960408e-12 5.572907759090822e-12 5.598307421209396e-12 5.679139784079644e-12 5.761139262364524e-12 5.8443227077103745e-12 5.928707215079634e-12 6.0143101262640294e-12 6.100873698665978e-12 6.186211743180334e-12 6.272743482598287e-12 6.360485614133012e-12 6.449455068555671e-12 6.539669013462297e-12 6.63114485658654e-12 6.7239002491586335e-12 6.8179530893113884e-12 6.9133215255338376e-12 7.010023960173177e-12 7.108079052985666e-12 7.207505724737278e-12 7.308323160854598e-12 7.410550815126917e-12 7.514208413459999e-12</y>
+      <interpolation>linear-linear</interpolation>
+    </filter>
+    <filter id="4" type="mesh">
+      <bins>2</bins>
+    </filter>
+    <tally id="1" name="dosis_si">
+      <filters>2 3 1</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="2" name="respuesta_en_piscina">
+      <filters>4 3 1</filters>
+      <scores>flux</scores>
+    </tally>
+  </tallies>
+</model>

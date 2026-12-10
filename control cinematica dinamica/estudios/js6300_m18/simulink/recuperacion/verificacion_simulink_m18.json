@@ -1,0 +1,89 @@
+{
+  "registro_ros": "control cinematica dinamica/estudios/js6300_m18/recuperacion/registro_ros_m17.csv",
+  "matlab": "2025b",
+  "solucionador": "FixedStepDiscrete",
+  "periodo_s": 0.2,
+  "primer_sello_ros_s": 0.4,
+  "ultimo_sello_ros_s": 93,
+  "muestras": 464,
+  "canales": [
+    "dosimetro",
+    "computadora",
+    "convertidor",
+    "lidar",
+    "camara",
+    "supervisor",
+    "logica_5V",
+    "adaptador_can",
+    "driver_pinza"
+  ],
+  "dosis_anterior_mision_Gy": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "final_simulink_Gy": [
+    2.0527809028379407,
+    2.0328416335516084,
+    2.026229913181361,
+    2.0494240617625477,
+    2.044660655281767,
+    1.9812060458397935,
+    2.0036607583773893,
+    2.039081044625966,
+    1.9823577296912271
+  ],
+  "final_ros_Gy": [
+    2.0527809028379407,
+    2.0328416335516084,
+    2.026229913181361,
+    2.0494240617625477,
+    2.044660655281767,
+    1.9812060458397935,
+    2.0036607583773893,
+    2.039081044625966,
+    1.9823577296912271
+  ],
+  "error_maximo_por_canal_Gy": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "error_maximo_Gy": 0,
+  "tolerancia_Gy": 1E-10,
+  "presupuesto_Gy": [
+    8,
+    8,
+    8,
+    8,
+    6,
+    8,
+    8,
+    8,
+    8
+  ],
+  "fraccion_final": [
+    0.25659761285474258,
+    0.25410520419395105,
+    0.25327873914767013,
+    0.25617800772031846,
+    0.34077677588029448,
+    0.24765075572997419,
+    0.25045759479717367,
+    0.25488513057824574,
+    0.24779471621140339
+  ],
+  "error_maximo_fraccion": 5.5511151231257827E-17
+}

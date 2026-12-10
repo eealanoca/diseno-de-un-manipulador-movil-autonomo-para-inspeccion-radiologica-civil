@@ -1,0 +1,1054 @@
+id,objeto,referencia,conjunto,subconjunto,material,proceso,masa_kg,representacion
+CH01,CH01,CH01 · Piso de casco con rebajes de motor,casco,Estructura,Al 6061-T6,"Corte, fresado y unión de copas",0.0,envolvente de cálculo
+CH02D,CH02D,CH02D · Copa inferior prolongada del motor,casco,Estructura,Al 6061-T6,Plegado y soldadura,0.0,envolvente de cálculo
+CH03D,CH03D,CH03D · Costado de casco prolongado con registro,casco,Estructura,Al 6061-T6,Corte y plegado,0.0,envolvente de cálculo
+CH03TD,CH03TD,CH03TD · Registro desmontable con pasos de eje y tirantes,casco,Estructura,Al 6061-T6,Registro atornillado y junta,0.0,envolvente de cálculo
+CH04D,CH04D,CH04D · Larguero de refuerzo 15×25×2,casco,Estructura,Al 6061-T6,Corte y montaje,0.0,envolvente de cálculo
+CH05D,CH05D,CH05D · Carril superior para tapa,casco,Estructura,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+CH02I,CH02I,CH02I · Copa inferior prolongada del motor,casco,Estructura,Al 6061-T6,Plegado y soldadura,0.0,envolvente de cálculo
+CH03I,CH03I,CH03I · Costado de casco prolongado con registro,casco,Estructura,Al 6061-T6,Corte y plegado,0.0,envolvente de cálculo
+CH03TI,CH03TI,CH03TI · Registro desmontable con pasos de eje y tirantes,casco,Estructura,Al 6061-T6,Registro atornillado y junta,0.0,envolvente de cálculo
+CH04I,CH04I,CH04I · Larguero de refuerzo 15×25×2,casco,Estructura,Al 6061-T6,Corte y montaje,0.0,envolvente de cálculo
+CH05I,CH05I,CH05I · Carril superior para tapa,casco,Estructura,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+CH06,CH06,CH06 · Mamparo anterior,termico,Interfaz de gabinete,Al 6061-T6,Corte con retornos,0.4457621702913752,envolvente de cálculo
+CH07,CH07,CH07 · Mamparo trasero y vano de batería,casco,Estructura,Al 6061-T6,Corte y plegado,0.0,envolvente de cálculo
+CH08,CH08,CH08 · Puerta extraíble de batería,casco,Estructura,Al 6061-T6,Corte y plegado,0.0,envolvente de cálculo
+CH091,CH091,CH091 · Cierre de puerta,casco,Estructura,Acero,Compra,0.0,envolvente de cálculo
+CH092,CH092,CH092 · Cierre de puerta,casco,Estructura,Acero,Compra,0.0,envolvente de cálculo
+CH10,CH10,CH10 · Travesaño inferior de mástil,casco,Estructura,Al 6061-T6,Corte y taladrado,0.0,envolvente de cálculo
+CH11,CH11,CH11 · Travesaño superior de mástil,casco,Estructura,Al 6061-T6,Corte y taladrado,0.0,envolvente de cálculo
+CH121,CH121,CH121 · Columna de ruta de carga,casco,Estructura,Al 6061-T6,Corte y fijación,0.0,envolvente de cálculo
+CH122,CH122,CH122 · Columna de ruta de carga,casco,Estructura,Al 6061-T6,Corte y fijación,0.0,envolvente de cálculo
+TA01,TA01,TA01 · Tapa trasera desmontable,casco,Estructura,Al 6061-T6,Corte CNC,0.0,envolvente de cálculo
+TA02,TA02,TA02 · Puente superior del pedestal,casco,Estructura,Al 6061-T6,"Corte, taladrado",0.0,envolvente de cálculo
+TA03,TA03,TA03 · Tapa delantera desmontable,casco,Estructura,Al 6061-T6,Corte CNC,0.0,envolvente de cálculo
+SU01,SU01,SU01 · Pie acanalado de torre,casco,Estructura,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+SU021,SU021,SU021 · Tornillo pasante de torre M6,casco,Estructura,Acero,Compra,0.0,envolvente de cálculo
+SU022,SU022,SU022 · Tornillo pasante de torre M6,casco,Estructura,Acero,Compra,0.0,envolvente de cálculo
+SU023,SU023,SU023 · Tornillo pasante de torre M6,casco,Estructura,Acero,Compra,0.0,envolvente de cálculo
+SU024,SU024,SU024 · Tornillo pasante de torre M6,casco,Estructura,Acero,Compra,0.0,envolvente de cálculo
+SU025,SU025,SU025 · Tornillo pasante de torre M6,casco,Estructura,Acero,Compra,0.0,envolvente de cálculo
+SU026,SU026,SU026 · Tornillo pasante de torre M6,casco,Estructura,Acero,Compra,0.0,envolvente de cálculo
+SU027,SU027,SU027 · Tornillo pasante de torre M6,casco,Estructura,Acero,Compra,0.0,envolvente de cálculo
+SU028,SU028,SU028 · Tornillo pasante de torre M6,casco,Estructura,Acero,Compra,0.0,envolvente de cálculo
+SU03,SU03,SU03 · Torre hueca 56×58×3,casco,Estructura,Al 6061-T6,Corte y soldadura,0.0,envolvente de cálculo
+SU04,SU04,SU04 · Plato superior de torre,casco,Estructura,Al 6061-T6,Torneado,0.0,envolvente de cálculo
+SU05,SU05,SU05 · AK70-10 · sólido para masa y colisión,casco,Estructura,Conjunto,Motor planetario. Arrastre por la cara de salida; el arnés va por bandeja lateral,0.621,superficie de STEP del proveedor
+SU07,SU07,SU07 · Conector de salida del pedestal,casco,Estructura,Conjunto,Reserva de acople blindado con sujetacable,0.021,envolvente de cálculo
+SU06,SU06,SU06 · Porta-rodamiento fijo del pedestal,casco,Estructura,Acero,Cartucho de giro,0.0,envolvente de cálculo
+CH131,CH131,CH131 · Parachoques y anclaje delantero,casco,Estructura,Poliuretano,"Moldeo, placa posterior",0.0,envolvente de cálculo
+CH132,CH132,CH132 · Parachoques y anclaje delantero,casco,Estructura,Poliuretano,"Moldeo, placa posterior",0.0,envolvente de cálculo
+EQ01R1,EQ01R1,EQ01R1 · Corredera de bandeja de batería,potencia,Celdas y bandeja,Al 6061-T6,Corte y atornillado,0.0,envolvente de cálculo
+EQ01R2,EQ01R2,EQ01R2 · Corredera de bandeja de batería,potencia,Celdas y bandeja,Al 6061-T6,Corte y atornillado,0.0,envolvente de cálculo
+EQ09,EQ09,EQ09 · Detector gamma y front-end,sensores,Soportes y sensores,Conjunto,Reserva de instrumento con bandeja,0.53,envolvente de cálculo
+EQ10,EQ10,"EQ10 · Hokuyo UST-10LX, cuerpo del STEP publicado",sensores,Soportes y sensores,Conjunto,Geometría comercial con cables recortados a la salida del prensaestopa.,0.13,envolvente de cálculo
+EQ111,EQ111,"EQ111 · Luxonis OAK-D Lite DM9095, carcasa STEP comercial",sensores,Soportes y sensores,Conjunto,"STEP del fabricante, con masa publicada de la cámara completa.",0.061,envolvente de cálculo
+EQ121,EQ121,EQ121 · Cuerpo de pasamuros trasero,control,Interfaces y procesadores,Conjunto,"Conector M12, referencia de montaje",0.024,envolvente de cálculo
+EQ122,EQ122,EQ122 · Cuerpo de pasamuros trasero,control,Interfaces y procesadores,Conjunto,"Conector M12, referencia de montaje",0.024,envolvente de cálculo
+EQ13,EQ13,EQ13 · Parada de emergencia exterior,control,Interfaces y procesadores,Conjunto,"Parada de emergencia, envolvente y fijación",0.12,envolvente de cálculo
+EQ14,EQ14,EQ14 · Antena flexible y pasamuros,control,Interfaces y procesadores,Conjunto,Reserva RF y cable posterior,0.036,envolvente de cálculo
+BS011,BS011,BS011 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BS012,BS012,BS012 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BS021,BS021,BS021 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BS022,BS022,BS022 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BT03,BT03,BT03 · Bandeja desmontable de soporte,potencia,Celdas y bandeja,Al 6061-T6,Chapa plegada y roscada,0.0,envolvente de cálculo
+BS031,BS031,BS031 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BS032,BS032,BS032 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BT04,BT04,BT04 · Bandeja desmontable de soporte,potencia,Celdas y bandeja,Al 6061-T6,Chapa plegada y roscada,0.0,envolvente de cálculo
+BS041,BS041,BS041 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BS042,BS042,BS042 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BT05,BT05,BT05 · Bandeja desmontable de soporte,potencia,Celdas y bandeja,Al 6061-T6,Chapa plegada y roscada,0.0,envolvente de cálculo
+BS051,BS051,BS051 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BS052,BS052,BS052 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BT06,BT06,BT06 · Bandeja desmontable de soporte,potencia,Celdas y bandeja,Al 6061-T6,Chapa plegada y roscada,0.0,envolvente de cálculo
+BS061,BS061,BS061 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BS062,BS062,BS062 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BT07,BT07,BT07 · Bandeja desmontable de soporte,potencia,Celdas y bandeja,Al 6061-T6,Chapa plegada y roscada,0.0,envolvente de cálculo
+BS071,BS071,BS071 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BS072,BS072,BS072 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BT08,BT08,BT08 · Bandeja desmontable de soporte,potencia,Celdas y bandeja,Al 6061-T6,Chapa plegada y roscada,0.0,envolvente de cálculo
+BS081,BS081,BS081 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BS082,BS082,BS082 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BT09,BT09,BT09 · Bandeja desmontable de soporte,potencia,Celdas y bandeja,Al 6061-T6,Chapa plegada y roscada,0.0,envolvente de cálculo
+BS091,BS091,BS091 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+BS092,BS092,BS092 · Separador de bandeja hacia bastidor,potencia,Celdas y bandeja,Al 6061-T6,Separador roscado,0.0,envolvente de cálculo
+CA01,CA01,CA01 · Bandeja pasacables de potencia,control,Interfaces y procesadores,PA66,Bandeja con radio de curvatura reservado,0.072,envolvente de cálculo
+CA02,CA02,CA02 · Canal separado de datos,control,Interfaces y procesadores,PA66,Bandeja de baja potencia,0.058,envolvente de cálculo
+TG01I,TG01I,TG01I · AK70-10 · sólido para masa y colisión,orugas,Tracción I,Conjunto,"24 V, 10:1; cuerpo según fabricante",0.621,superficie de STEP del proveedor
+TG16I,TG16I,TG16I · Conector trasero de motorreductor,orugas,Tracción I,Conjunto,Envolvente de conector CAN y potencia,0.021,envolvente de cálculo
+TG02I,TG02I,TG02I · Eje de tracción escalonado con salida Ø10 para cubo de freno,orugas,Tracción I,Acero,"42CrMo4+QT. Ajuste del cubo Ø10 H7 y chaveta DIN 6885. Ranura DIN 471 de Ø9,6 × 1,10.",0.0,envolvente de cálculo
+TG03I1,TG03I1,TG03I1 · Disco dentado motriz 20T,orugas,Tracción I,Acero,Corte y fresado,0.0,envolvente de cálculo
+TG04I1,TG04I1,TG04I1 · Rueda guía delantera con pestaña,orugas,Tracción I,Al 6061-T6,Torneado,0.0,envolvente de cálculo
+TG03I2,TG03I2,TG03I2 · Disco dentado motriz 20T,orugas,Tracción I,Acero,Corte y fresado,0.0,envolvente de cálculo
+TG04I2,TG04I2,TG04I2 · Rueda guía delantera con pestaña,orugas,Tracción I,Al 6061-T6,Torneado,0.0,envolvente de cálculo
+TG05I,TG05I,TG05I · Eje de rueda guía,orugas,Tracción I,Acero,Torneado,0.0,envolvente de cálculo
+TG06I1,TG06I1,TG06I1 · Larguero portaejes prolongado con ventana de tensado,orugas,Tracción I,Al 6061-T6,Corte CNC y fresado de guía,0.0,envolvente de cálculo
+TG07I1,TG07I1,TG07I1 · Patín del eje tensor,orugas,Tracción I,Acero,Fresado,0.0,envolvente de cálculo
+TG08I1,TG08I1,TG08I1 · Tornillo micrométrico de tensado,orugas,Tracción I,Acero,M5 con contratuerca,0.0,envolvente de cálculo
+TG15I1,TG15I1,TG15I1 · Anclaje exterior del tornillo tensor,orugas,Tracción I,Acero,Mecanizado y soldadura de soporte,0.0,envolvente de cálculo
+TG06I2,TG06I2,TG06I2 · Larguero externo con refuerzo posterior y cuatro asientos M6 de freno,orugas,Tracción I,Al 6061-T6,Corte CNC y fresado de guía,0.0,envolvente de cálculo
+TG07I2,TG07I2,TG07I2 · Patín del eje tensor,orugas,Tracción I,Acero,Fresado,0.0,envolvente de cálculo
+TG08I2,TG08I2,TG08I2 · Tornillo micrométrico de tensado,orugas,Tracción I,Acero,M5 con contratuerca,0.0,envolvente de cálculo
+TG15I2,TG15I2,TG15I2 · Anclaje exterior del tornillo tensor,orugas,Tracción I,Acero,Mecanizado y soldadura de soporte,0.0,envolvente de cálculo
+TG09I1,TG09I1,TG09I1 · Eje de rodillo de apoyo,orugas,Tracción I,Acero,Eje con casquillos,0.0,envolvente de cálculo
+TG10I11,TG10I11,TG10I11 · Rodillo de apoyo con banda,orugas,Tracción I,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG10I12,TG10I12,TG10I12 · Rodillo de apoyo con banda,orugas,Tracción I,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG11I11,TG11I11,TG11I11 · Soporte corto de rodillo,orugas,Tracción I,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG11I12,TG11I12,TG11I12 · Soporte corto de rodillo,orugas,Tracción I,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG09I2,TG09I2,TG09I2 · Eje de rodillo de apoyo,orugas,Tracción I,Acero,Eje con casquillos,0.0,envolvente de cálculo
+TG10I21,TG10I21,TG10I21 · Rodillo de apoyo con banda,orugas,Tracción I,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG10I22,TG10I22,TG10I22 · Rodillo de apoyo con banda,orugas,Tracción I,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG11I21,TG11I21,TG11I21 · Soporte corto de rodillo,orugas,Tracción I,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG11I22,TG11I22,TG11I22 · Soporte corto de rodillo,orugas,Tracción I,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG09I3,TG09I3,TG09I3 · Eje de rodillo de apoyo,orugas,Tracción I,Acero,Eje con casquillos,0.0,envolvente de cálculo
+TG10I31,TG10I31,TG10I31 · Rodillo de apoyo con banda,orugas,Tracción I,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG10I32,TG10I32,TG10I32 · Rodillo de apoyo con banda,orugas,Tracción I,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG11I31,TG11I31,TG11I31 · Soporte corto de rodillo,orugas,Tracción I,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG11I32,TG11I32,TG11I32 · Soporte corto de rodillo,orugas,Tracción I,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG09I4,TG09I4,TG09I4 · Eje de rodillo de apoyo,orugas,Tracción I,Acero,Eje con casquillos,0.0,envolvente de cálculo
+TG10I41,TG10I41,TG10I41 · Rodillo de apoyo con banda,orugas,Tracción I,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG10I42,TG10I42,TG10I42 · Rodillo de apoyo con banda,orugas,Tracción I,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG11I41,TG11I41,TG11I41 · Soporte corto de rodillo,orugas,Tracción I,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG11I42,TG11I42,TG11I42 · Soporte corto de rodillo,orugas,Tracción I,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG12I,TG12I,TG12I · Guardabarros prolongado desmontable,orugas,Tracción I,Al 6061-T6,"Chapa plegada, acceso a piñón y tensor",0.0,envolvente de cálculo
+TG13I1,TG13I1,TG13I1 · Brida superior de guardabarros,orugas,Tracción I,Al 6061-T6,Soporte desmontable,0.0,envolvente de cálculo
+TG14I1,TG14I1,TG14I1 · Distanciador de la placa portaejes,orugas,Tracción I,Al 6061-T6,Junta estructural atornillada,0.0,envolvente de cálculo
+TG13I2,TG13I2,TG13I2 · Brida superior de guardabarros,orugas,Tracción I,Al 6061-T6,Soporte desmontable,0.0,envolvente de cálculo
+TG14I2,TG14I2,TG14I2 · Distanciador de la placa portaejes,orugas,Tracción I,Al 6061-T6,Junta estructural atornillada,0.0,envolvente de cálculo
+ELI01,ELI01,ELI01 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI01,PAI01,PAI01 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI01,PEI01,PEI01 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI02,ELI02,ELI02 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI02,PAI02,PAI02 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI02,PEI02,PEI02 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI03,ELI03,ELI03 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI03,PAI03,PAI03 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI03,PEI03,PEI03 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI04,ELI04,ELI04 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI04,PAI04,PAI04 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI04,PEI04,PEI04 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI05,ELI05,ELI05 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI05,PAI05,PAI05 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI05,PEI05,PEI05 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI06,ELI06,ELI06 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI06,PAI06,PAI06 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI06,PEI06,PEI06 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI07,ELI07,ELI07 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI07,PAI07,PAI07 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI07,PEI07,PEI07 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI08,ELI08,ELI08 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI08,PAI08,PAI08 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI08,PEI08,PEI08 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI09,ELI09,ELI09 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI09,PAI09,PAI09 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI09,PEI09,PEI09 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI10,ELI10,ELI10 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI10,PAI10,PAI10 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI10,PEI10,PEI10 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI11,ELI11,ELI11 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI11,PAI11,PAI11 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI11,PEI11,PEI11 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI12,ELI12,ELI12 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI12,PAI12,PAI12 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI12,PEI12,PEI12 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI13,ELI13,ELI13 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI13,PAI13,PAI13 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI13,PEI13,PEI13 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI14,ELI14,ELI14 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI14,PAI14,PAI14 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI14,PEI14,PEI14 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI15,ELI15,ELI15 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI15,PAI15,PAI15 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI15,PEI15,PEI15 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI16,ELI16,ELI16 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI16,PAI16,PAI16 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI16,PEI16,PEI16 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI17,ELI17,ELI17 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI17,PAI17,PAI17 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI17,PEI17,PEI17 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI18,ELI18,ELI18 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI18,PAI18,PAI18 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI18,PEI18,PEI18 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI19,ELI19,ELI19 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI19,PAI19,PAI19 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI19,PEI19,PEI19 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI20,ELI20,ELI20 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI20,PAI20,PAI20 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI20,PEI20,PEI20 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI21,ELI21,ELI21 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI21,PAI21,PAI21 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI21,PEI21,PEI21 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI22,ELI22,ELI22 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI22,PAI22,PAI22 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI22,PEI22,PEI22 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI23,ELI23,ELI23 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI23,PAI23,PAI23 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI23,PEI23,PEI23 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI24,ELI24,ELI24 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI24,PAI24,PAI24 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI24,PEI24,PEI24 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI25,ELI25,ELI25 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI25,PAI25,PAI25 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI25,PEI25,PEI25 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI26,ELI26,ELI26 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI26,PAI26,PAI26 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI26,PEI26,PEI26 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI27,ELI27,ELI27 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI27,PAI27,PAI27 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI27,PEI27,PEI27 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI28,ELI28,ELI28 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI28,PAI28,PAI28 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI28,PEI28,PEI28 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI29,ELI29,ELI29 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI29,PAI29,PAI29 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI29,PEI29,PEI29 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI30,ELI30,ELI30 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI30,PAI30,PAI30 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI30,PEI30,PEI30 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI31,ELI31,ELI31 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI31,PAI31,PAI31 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI31,PEI31,PEI31 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI32,ELI32,ELI32 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI32,PAI32,PAI32 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI32,PEI32,PEI32 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI33,ELI33,ELI33 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI33,PAI33,PAI33 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI33,PEI33,PEI33 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI34,ELI34,ELI34 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI34,PAI34,PAI34 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI34,PEI34,PEI34 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI35,ELI35,ELI35 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI35,PAI35,PAI35 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI35,PEI35,PEI35 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI36,ELI36,ELI36 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI36,PAI36,PAI36 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI36,PEI36,PEI36 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI37,ELI37,ELI37 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI37,PAI37,PAI37 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI37,PEI37,PEI37 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI38,ELI38,ELI38 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI38,PAI38,PAI38 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI38,PEI38,PEI38 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI39,ELI39,ELI39 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI39,PAI39,PAI39 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI39,PEI39,PEI39 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI40,ELI40,ELI40 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI40,PAI40,PAI40 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI40,PEI40,PEI40 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI41,ELI41,ELI41 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI41,PAI41,PAI41 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI41,PEI41,PEI41 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI42,ELI42,ELI42 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI42,PAI42,PAI42 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI42,PEI42,PEI42 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI43,ELI43,ELI43 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI43,PAI43,PAI43 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI43,PEI43,PEI43 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI44,ELI44,ELI44 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI44,PAI44,PAI44 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI44,PEI44,PEI44 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI45,ELI45,ELI45 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI45,PAI45,PAI45 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI45,PEI45,PEI45 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI46,ELI46,ELI46 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI46,PAI46,PAI46 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI46,PEI46,PEI46 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI47,ELI47,ELI47 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI47,PAI47,PAI47 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI47,PEI47,PEI47 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI48,ELI48,ELI48 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI48,PAI48,PAI48 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI48,PEI48,PEI48 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI49,ELI49,ELI49 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI49,PAI49,PAI49 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI49,PEI49,PEI49 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI50,ELI50,ELI50 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI50,PAI50,PAI50 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI50,PEI50,PEI50 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI51,ELI51,ELI51 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI51,PAI51,PAI51 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI51,PEI51,PEI51 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELI52,ELI52,ELI52 · Zapata articulada con orejetas,orugas,Tracción I,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAI52,PAI52,PAI52 · Almohadilla de tracción ranurada,orugas,Tracción I,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PEI52,PEI52,PEI52 · Pasador del eslabón,orugas,Tracción I,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+TG01D,TG01D,TG01D · AK70-10 · sólido para masa y colisión,orugas,Tracción D,Conjunto,"24 V, 10:1; cuerpo según fabricante",0.621,superficie de STEP del proveedor
+TG16D,TG16D,TG16D · Conector trasero de motorreductor,orugas,Tracción D,Conjunto,Envolvente de conector CAN y potencia,0.021,envolvente de cálculo
+TG02D,TG02D,TG02D · Eje de tracción escalonado con salida Ø10 para cubo de freno,orugas,Tracción D,Acero,"42CrMo4+QT. Ajuste del cubo Ø10 H7 y chaveta DIN 6885. Ranura DIN 471 de Ø9,6 × 1,10.",0.0,envolvente de cálculo
+TG03D1,TG03D1,TG03D1 · Disco dentado motriz 20T,orugas,Tracción D,Acero,Corte y fresado,0.0,envolvente de cálculo
+TG04D1,TG04D1,TG04D1 · Rueda guía delantera con pestaña,orugas,Tracción D,Al 6061-T6,Torneado,0.0,envolvente de cálculo
+TG03D2,TG03D2,TG03D2 · Disco dentado motriz 20T,orugas,Tracción D,Acero,Corte y fresado,0.0,envolvente de cálculo
+TG04D2,TG04D2,TG04D2 · Rueda guía delantera con pestaña,orugas,Tracción D,Al 6061-T6,Torneado,0.0,envolvente de cálculo
+TG05D,TG05D,TG05D · Eje de rueda guía,orugas,Tracción D,Acero,Torneado,0.0,envolvente de cálculo
+TG06D1,TG06D1,TG06D1 · Larguero portaejes prolongado con ventana de tensado,orugas,Tracción D,Al 6061-T6,Corte CNC y fresado de guía,0.0,envolvente de cálculo
+TG07D1,TG07D1,TG07D1 · Patín del eje tensor,orugas,Tracción D,Acero,Fresado,0.0,envolvente de cálculo
+TG08D1,TG08D1,TG08D1 · Tornillo micrométrico de tensado,orugas,Tracción D,Acero,M5 con contratuerca,0.0,envolvente de cálculo
+TG15D1,TG15D1,TG15D1 · Anclaje exterior del tornillo tensor,orugas,Tracción D,Acero,Mecanizado y soldadura de soporte,0.0,envolvente de cálculo
+TG06D2,TG06D2,TG06D2 · Larguero externo con refuerzo posterior y cuatro asientos M6 de freno,orugas,Tracción D,Al 6061-T6,Corte CNC y fresado de guía,0.0,envolvente de cálculo
+TG07D2,TG07D2,TG07D2 · Patín del eje tensor,orugas,Tracción D,Acero,Fresado,0.0,envolvente de cálculo
+TG08D2,TG08D2,TG08D2 · Tornillo micrométrico de tensado,orugas,Tracción D,Acero,M5 con contratuerca,0.0,envolvente de cálculo
+TG15D2,TG15D2,TG15D2 · Anclaje exterior del tornillo tensor,orugas,Tracción D,Acero,Mecanizado y soldadura de soporte,0.0,envolvente de cálculo
+TG09D1,TG09D1,TG09D1 · Eje de rodillo de apoyo,orugas,Tracción D,Acero,Eje con casquillos,0.0,envolvente de cálculo
+TG10D11,TG10D11,TG10D11 · Rodillo de apoyo con banda,orugas,Tracción D,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG10D12,TG10D12,TG10D12 · Rodillo de apoyo con banda,orugas,Tracción D,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG11D11,TG11D11,TG11D11 · Soporte corto de rodillo,orugas,Tracción D,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG11D12,TG11D12,TG11D12 · Soporte corto de rodillo,orugas,Tracción D,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG09D2,TG09D2,TG09D2 · Eje de rodillo de apoyo,orugas,Tracción D,Acero,Eje con casquillos,0.0,envolvente de cálculo
+TG10D21,TG10D21,TG10D21 · Rodillo de apoyo con banda,orugas,Tracción D,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG10D22,TG10D22,TG10D22 · Rodillo de apoyo con banda,orugas,Tracción D,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG11D21,TG11D21,TG11D21 · Soporte corto de rodillo,orugas,Tracción D,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG11D22,TG11D22,TG11D22 · Soporte corto de rodillo,orugas,Tracción D,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG09D3,TG09D3,TG09D3 · Eje de rodillo de apoyo,orugas,Tracción D,Acero,Eje con casquillos,0.0,envolvente de cálculo
+TG10D31,TG10D31,TG10D31 · Rodillo de apoyo con banda,orugas,Tracción D,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG10D32,TG10D32,TG10D32 · Rodillo de apoyo con banda,orugas,Tracción D,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG11D31,TG11D31,TG11D31 · Soporte corto de rodillo,orugas,Tracción D,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG11D32,TG11D32,TG11D32 · Soporte corto de rodillo,orugas,Tracción D,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG09D4,TG09D4,TG09D4 · Eje de rodillo de apoyo,orugas,Tracción D,Acero,Eje con casquillos,0.0,envolvente de cálculo
+TG10D41,TG10D41,TG10D41 · Rodillo de apoyo con banda,orugas,Tracción D,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG10D42,TG10D42,TG10D42 · Rodillo de apoyo con banda,orugas,Tracción D,Al 6061-T6,Torneado con aro elastomérico,0.0,envolvente de cálculo
+TG11D41,TG11D41,TG11D41 · Soporte corto de rodillo,orugas,Tracción D,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG11D42,TG11D42,TG11D42 · Soporte corto de rodillo,orugas,Tracción D,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+TG12D,TG12D,TG12D · Guardabarros prolongado desmontable,orugas,Tracción D,Al 6061-T6,"Chapa plegada, acceso a piñón y tensor",0.0,envolvente de cálculo
+TG13D1,TG13D1,TG13D1 · Brida superior de guardabarros,orugas,Tracción D,Al 6061-T6,Soporte desmontable,0.0,envolvente de cálculo
+TG14D1,TG14D1,TG14D1 · Distanciador de la placa portaejes,orugas,Tracción D,Al 6061-T6,Junta estructural atornillada,0.0,envolvente de cálculo
+TG13D2,TG13D2,TG13D2 · Brida superior de guardabarros,orugas,Tracción D,Al 6061-T6,Soporte desmontable,0.0,envolvente de cálculo
+TG14D2,TG14D2,TG14D2 · Distanciador de la placa portaejes,orugas,Tracción D,Al 6061-T6,Junta estructural atornillada,0.0,envolvente de cálculo
+ELD01,ELD01,ELD01 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD01,PAD01,PAD01 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED01,PED01,PED01 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD02,ELD02,ELD02 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD02,PAD02,PAD02 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED02,PED02,PED02 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD03,ELD03,ELD03 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD03,PAD03,PAD03 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED03,PED03,PED03 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD04,ELD04,ELD04 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD04,PAD04,PAD04 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED04,PED04,PED04 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD05,ELD05,ELD05 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD05,PAD05,PAD05 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED05,PED05,PED05 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD06,ELD06,ELD06 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD06,PAD06,PAD06 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED06,PED06,PED06 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD07,ELD07,ELD07 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD07,PAD07,PAD07 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED07,PED07,PED07 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD08,ELD08,ELD08 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD08,PAD08,PAD08 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED08,PED08,PED08 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD09,ELD09,ELD09 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD09,PAD09,PAD09 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED09,PED09,PED09 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD10,ELD10,ELD10 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD10,PAD10,PAD10 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED10,PED10,PED10 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD11,ELD11,ELD11 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD11,PAD11,PAD11 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED11,PED11,PED11 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD12,ELD12,ELD12 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD12,PAD12,PAD12 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED12,PED12,PED12 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD13,ELD13,ELD13 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD13,PAD13,PAD13 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED13,PED13,PED13 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD14,ELD14,ELD14 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD14,PAD14,PAD14 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED14,PED14,PED14 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD15,ELD15,ELD15 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD15,PAD15,PAD15 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED15,PED15,PED15 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD16,ELD16,ELD16 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD16,PAD16,PAD16 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED16,PED16,PED16 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD17,ELD17,ELD17 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD17,PAD17,PAD17 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED17,PED17,PED17 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD18,ELD18,ELD18 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD18,PAD18,PAD18 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED18,PED18,PED18 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD19,ELD19,ELD19 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD19,PAD19,PAD19 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED19,PED19,PED19 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD20,ELD20,ELD20 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD20,PAD20,PAD20 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED20,PED20,PED20 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD21,ELD21,ELD21 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD21,PAD21,PAD21 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED21,PED21,PED21 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD22,ELD22,ELD22 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD22,PAD22,PAD22 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED22,PED22,PED22 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD23,ELD23,ELD23 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD23,PAD23,PAD23 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED23,PED23,PED23 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD24,ELD24,ELD24 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD24,PAD24,PAD24 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED24,PED24,PED24 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD25,ELD25,ELD25 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD25,PAD25,PAD25 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED25,PED25,PED25 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD26,ELD26,ELD26 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD26,PAD26,PAD26 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED26,PED26,PED26 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD27,ELD27,ELD27 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD27,PAD27,PAD27 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED27,PED27,PED27 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD28,ELD28,ELD28 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD28,PAD28,PAD28 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED28,PED28,PED28 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD29,ELD29,ELD29 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD29,PAD29,PAD29 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED29,PED29,PED29 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD30,ELD30,ELD30 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD30,PAD30,PAD30 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED30,PED30,PED30 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD31,ELD31,ELD31 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD31,PAD31,PAD31 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED31,PED31,PED31 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD32,ELD32,ELD32 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD32,PAD32,PAD32 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED32,PED32,PED32 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD33,ELD33,ELD33 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD33,PAD33,PAD33 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED33,PED33,PED33 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD34,ELD34,ELD34 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD34,PAD34,PAD34 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED34,PED34,PED34 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD35,ELD35,ELD35 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD35,PAD35,PAD35 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED35,PED35,PED35 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD36,ELD36,ELD36 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD36,PAD36,PAD36 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED36,PED36,PED36 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD37,ELD37,ELD37 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD37,PAD37,PAD37 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED37,PED37,PED37 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD38,ELD38,ELD38 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD38,PAD38,PAD38 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED38,PED38,PED38 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD39,ELD39,ELD39 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD39,PAD39,PAD39 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED39,PED39,PED39 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD40,ELD40,ELD40 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD40,PAD40,PAD40 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED40,PED40,PED40 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD41,ELD41,ELD41 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD41,PAD41,PAD41 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED41,PED41,PED41 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD42,ELD42,ELD42 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD42,PAD42,PAD42 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED42,PED42,PED42 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD43,ELD43,ELD43 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD43,PAD43,PAD43 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED43,PED43,PED43 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD44,ELD44,ELD44 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD44,PAD44,PAD44 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED44,PED44,PED44 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD45,ELD45,ELD45 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD45,PAD45,PAD45 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED45,PED45,PED45 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD46,ELD46,ELD46 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD46,PAD46,PAD46 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED46,PED46,PED46 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD47,ELD47,ELD47 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD47,PAD47,PAD47 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED47,PED47,PED47 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD48,ELD48,ELD48 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD48,PAD48,PAD48 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED48,PED48,PED48 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD49,ELD49,ELD49 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD49,PAD49,PAD49 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED49,PED49,PED49 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD50,ELD50,ELD50 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD50,PAD50,PAD50 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED50,PED50,PED50 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD51,ELD51,ELD51 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD51,PAD51,PAD51 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED51,PED51,PED51 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+ELD52,ELD52,ELD52 · Zapata articulada con orejetas,orugas,Tracción D,Al 6061-T6,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PAD52,PAD52,PAD52 · Almohadilla de tracción ranurada,orugas,Tracción D,Poliuretano,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+PED52,PED52,PED52 · Pasador del eslabón,orugas,Tracción D,Acero,Mecanizado o moldeo según pieza,0.0,envolvente de cálculo
+AR01,AR01,AR01 · Cubo de salida y registro del aro interior,brazo,J1,Acero,Brida de salida y paso de cables,0.0,envolvente de cálculo
+AR02,AR02,AR02 · Plato móvil de la horquilla,brazo,J1,Al 6061-T6,Fresado y torneado,0.0,envolvente de cálculo
+AR031,AR031,AR031 · Placa motriz registrada del hombro con ocho asientos para M3,brazo,J1,Al 6061-T6,Fresado y cajeado en corona Ø89 de acuerdo con el plano del AK80-64,0.0,envolvente de cálculo
+AR032,AR032,AR032 · Horquilla contralateral de hombro reforzada con brida de freno,brazo,J1,Al 6061-T6,Alojamiento mandrinado Ø47 y casquillo solidario; hombro de 12 mm; transición mecanizada al soporte de reacción del freno,0.0,envolvente de cálculo
+AR04,AR04,AR04 · Travesaño bajo la horquilla,brazo,J1,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+AR05,AR05,AR05 · Módulo planetario AK80-64 de hombro,brazo,J1,Conjunto,"STEP del proveedor, carcasa y rotor separados mediante corte de integración",0.8373313564996998,envolvente de cálculo
+AR26,AR26,AR26 · Conector lateral de hombro,brazo,J1,Conjunto,"Potencia, bus y retención de cable",0.022,envolvente de cálculo
+AR06,AR06,AR06 · Aro exterior 6005-2Z de apoyo del hombro,brazo,J1,Acero,"SKF 6005-2Z, 25 × 47 × 12 mm, escudos metálicos",0.0,envolvente de cálculo
+AR07,AR07,AR07 · Eje de hombro Ø25 con brida de salida y toma de freno,brazo,J2,Acero,"Tornear en 42CrMo4+QT, pilotar el rotor y mecanizar el asiento Ø25; prolongación torneada con chavetero de seguridad",0.0,envolvente de cálculo
+AR08,AR08,AR08 · Cubo de primer eslabón,brazo,J2,Al 6061-T6,Torneado y chaveta; mandrinar Ø29 para la toma del freno,0.0,envolvente de cálculo
+AR09,AR09,AR09 · Terminal triangulado proximal,brazo,J2,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+AR10,AR10,AR10 · Brazo con conducto interior 44×56×3,brazo,J2,Al 6061-T6,Corte y desbarbado,0.0,envolvente de cálculo
+CA03,CA03,CA03 · Paso interior de arnés del brazo,brazo,J2,Conjunto,Arnés flexible en canal inferior,0.055,envolvente de cálculo
+AR11,AR11,AR11 · Puente del codo con corona registrada del AK80-64,brazo,J2,Al 6061-T6,Fresado y centrado en corona Ø89; ocho asientos para tornillo M3,0.0,envolvente de cálculo
+AR12,AR12,AR12 · Módulo planetario de codo AK80-64,brazo,J2,Conjunto,"STEP del proveedor, carcasa y rotor separados mediante corte de integración",0.8373313564996998,envolvente de cálculo
+AR27,AR27,AR27 · Conector del codo con salida lateral,brazo,J2,Conjunto,Arnés CAN y potencia,0.022,envolvente de cálculo
+AR13,AR13,AR13 · Eje de codo Ø25 con brida a piloto OEM y toma de freno,brazo,J3,Acero,Tornear en 42CrMo4+QT; seis tornillos M4 sobre círculo Ø28; prolongación torneada con chavetero de seguridad,0.0,envolvente de cálculo
+AR14,AR14,AR14 · Tambor y cubo de segundo eslabón,brazo,J3,Al 6061-T6,Torneado; mandrinar Ø29 para la toma del freno,0.0,envolvente de cálculo
+AR15,AR15,AR15 · Adaptador de eslabón desplazado,brazo,J3,Al 6061-T6,Fresado,0.0,envolvente de cálculo
+AR16,AR16,AR16 · Antebrazo con conducto interior 40×48×3,brazo,J3,Al 6061-T6,Corte y montaje,0.0,envolvente de cálculo
+CA04,CA04,CA04 · Paso interior de arnés del antebrazo,brazo,J3,Conjunto,Arnés flexible en canal inferior,0.047,envolvente de cálculo
+AR17,AR17,AR17 · Adaptador de salida con desplazamiento lateral,brazo,J3,Al 6061-T6,Fresado con paso para cable,0.0,envolvente de cálculo
+AR18,AR18,AR18 · Módulo planetario longitudinal J4,brazo,J3,Conjunto,"AK45-10, 24 V; Ø53 × 43",0.26,superficie de STEP del proveedor
+AR28,AR28,AR28 · Conector axial y guía del antebrazo,brazo,J3,Conjunto,Acople axial en pasante Ø16,0.016,envolvente de cálculo
+AR19,AR19,AR19 · Adaptador de giro J4 con alojamiento de fijaciones y paso eléctrico,brazo,J4,Al 6061-T6,Torneado y cajeado desde la cara de horquilla,0.0,envolvente de cálculo
+AR20,AR20,AR20 · Horquilla abierta de inclinación J5 con brida de freno,brazo,J4,Al 6061-T6,Fresado; transición mecanizada al soporte de reacción del freno,0.0,envolvente de cálculo
+AR21,AR21,AR21 · Módulo transversal de muñeca J5,brazo,J4,Conjunto,AK45-10; envolvente y salida,0.26,superficie de STEP del proveedor
+AR29,AR29,AR29 · Conector de motor transversal de muñeca,brazo,J4,Conjunto,Salida hacia lazo flexible,0.014,envolvente de cálculo
+AR22,AR22,AR22 · Eje transversal de muñeca y toma de freno,brazo,J5,Acero,Torneado; prolongación torneada con chavetero de seguridad,0.0,envolvente de cálculo
+AR23,AR23,AR23 · Cubo de unión a actuar J6,brazo,J5,Al 6061-T6,Torneado pasante,0.0,envolvente de cálculo
+AR24,AR24,AR24 · Núcleo de adaptación de muñeca,brazo,J5,Al 6061-T6,Fresado con vano,0.0,envolvente de cálculo
+AR25,AR25,AR25 · Módulo de brida J6,brazo,J5,Conjunto,"AK40-10; 24 V, salida de herramienta",0.185,superficie de STEP del proveedor
+AR30,AR30,AR30 · Acople eléctrico interior de J6,brazo,J5,Conjunto,Conector integrado en la adaptación,0.01,envolvente de cálculo
+PI01,PI01,PI01 · Brida 7075-T651 con marco de reacción de cuatro puntos,pinza,Mordazas,Al 7075-T651,"Fabricar marco de una pieza. Controlar piloto Ø15,1, asentamiento y tornillos del reductor. Cuatro tubos con rosca ciega M6 × 1.",0.2379346479031557,envolvente de cálculo
+PI01T1,PI01T1,"PI01T1 · Fijación axial M2,5 de la brida",pinza,Mordazas,Acero,"ISO 4762, rosca representada por diámetro menor",0.0,envolvente de cálculo
+PI01T2,PI01T2,"PI01T2 · Fijación axial M2,5 de la brida",pinza,Mordazas,Acero,"ISO 4762, rosca representada por diámetro menor",0.0,envolvente de cálculo
+PI01T3,PI01T3,"PI01T3 · Fijación axial M2,5 de la brida",pinza,Mordazas,Acero,"ISO 4762, rosca representada por diámetro menor",0.0,envolvente de cálculo
+PI09T1,PI09T1,PI09T1 · Tornillo M3 de travesaño a lengüeta de brida,pinza,Mordazas,Acero,Rosca por diámetro menor y apriete desde +Z,0.0,envolvente de cálculo
+PI09T2,PI09T2,PI09T2 · Tornillo M3 de travesaño a lengüeta de brida,pinza,Mordazas,Acero,Rosca por diámetro menor y apriete desde +Z,0.0,envolvente de cálculo
+PI09,PI09,PI09 · Travesaño rigidizador y placa de soportes,pinza,Mordazas,Al 6061-T6,Liberar los dos pasos de los apoyos intermedios de las guías. Mantener las fijaciones de ambos cartuchos.,0.0,envolvente de cálculo
+PI03,PI03,PI03 · Motorreductor Pololu 5703 · STEP original con eje D,pinza,Mordazas,Conjunto,"20,4:1, 24 V. Archivo oficial, reorientado sin modificar su geometría",0.084,envolvente de cálculo
+PI02T1,PI02T1,PI02T1 · Tornillo M2 de placa tensora a brida,pinza,Mordazas,Acero,"Rosca ciega en la placa, acceso desde +Z",0.0,envolvente de cálculo
+PI02T2,PI02T2,PI02T2 · Tornillo M2 de placa tensora a brida,pinza,Mordazas,Acero,"Rosca ciega en la placa, acceso desde +Z",0.0,envolvente de cálculo
+PI12,PI12,"PI12 · Soporte tensor · correderas del motor ±1,25 mm",pinza,Mordazas,Al 6061-T6,Ranurar tornillos M3 y eje para puesta en tensión,0.0,envolvente de cálculo
+PI12T1,PI12T1,PI12T1 · Tornillo M3 × 7 de ajuste del motor,pinza,Mordazas,Acero,Cabeza baja alojada en ranura. Rosca por diámetro menor en CAD,0.0,envolvente de cálculo
+PI12T2,PI12T2,PI12T2 · Tornillo M3 × 7 de ajuste del motor,pinza,Mordazas,Acero,Cabeza baja alojada en ranura. Rosca por diámetro menor en CAD,0.0,envolvente de cálculo
+PI13P,PI13P,PI13P · Prisionero radial M2 en plano de eje,pinza,Mordazas,Acero,"Prisionero enrasado, accesible tras liberar la correa",0.0,envolvente de cálculo
+PI14P,PI14P,PI14P · Prisionero radial M2 en plano de eje,pinza,Mordazas,Acero,"Prisionero enrasado, accesible tras liberar la correa",0.0,envolvente de cálculo
+PI13,PI13,PI13 · Polea motriz de 16 dientes,pinza,Mordazas,Al 6061-T6,"2 mm de paso y ancho útil 6 mm, agujero Ø4,12",0.0,envolvente de cálculo
+PI14,PI14,PI14 · Polea de husillo de 24 dientes,pinza,Mordazas,Al 6061-T6,"2 mm de paso y ancho útil 6 mm, agujero Ø8,14",0.0,envolvente de cálculo
+PI15,PI15,PI15 · Correa síncrona cerrada de 45 dientes,pinza,Mordazas,Poliuretano,"2 mm de paso y ancho útil 6 mm, longitud primitiva 90 mm",0.0,envolvente de cálculo
+PI2411,PI2411,PI2411 · Retén axial roscado de guía,pinza,Mordazas,Acero,Tapón y tope metálico desmontable,0.0,envolvente de cálculo
+PI2412,PI2412,PI2412 · Retén axial roscado de guía,pinza,Mordazas,Acero,Tapón y tope metálico desmontable,0.0,envolvente de cálculo
+PI051,PI051,PI051 · MISUMI SSFJW10-172-M3-N3 · guía bilateral Ø10 g6,pinza,Mordazas,Acero inoxidable 440C,Acero inoxidable 440C o equivalente del catálogo. M3 en ambos extremos; CAD por cotas publicadas.,0.1035910041661758,envolvente de cálculo
+PI2421,PI2421,PI2421 · Retén axial roscado de guía,pinza,Mordazas,Acero,Tapón y tope metálico desmontable,0.0,envolvente de cálculo
+PI2422,PI2422,PI2422 · Retén axial roscado de guía,pinza,Mordazas,Acero,Tapón y tope metálico desmontable,0.0,envolvente de cálculo
+PI052,PI052,PI052 · MISUMI SSFJW10-172-M3-N3 · guía bilateral Ø10 g6,pinza,Mordazas,Acero inoxidable 440C,Acero inoxidable 440C o equivalente del catálogo. M3 en ambos extremos; CAD por cotas publicadas.,0.1035910041661758,envolvente de cálculo
+PI053,PI053,"PI053 · Husillo TR8×1,5 bilateral · mano derecha e izquierda",pinza,Mordazas,Acero,"Tornear dos roscas opuestas, plano de polea y tope axial. Roscas por diámetro mayor",0.0,envolvente de cálculo
+PI041,PI041,PI041 · Cartucho con dos apoyos de guía reforzados,pinza,Mordazas,Al 7075-T651,Escariar los dos apoyos Ø10 H7. Conservar la cajera del rodamiento del husillo.,0.0102629030246262,envolvente de cálculo
+PI161,PI161,"PI161 · Rodamiento 688-2Z Ø8/16 × 5, lado fijo",pinza,Mordazas,Acero,Lado fijo con retención axial; lado flotante con recorrido de dilatación,0.0,envolvente de cálculo
+PI17,PI17,PI17 · Anillo de retención axial del extremo fijo,pinza,Mordazas,Acero,Collar de eje contra aro interior del rodamiento fijo,0.0,envolvente de cálculo
+PI17A,PI17A,PI17A · Anillo de retención del aro exterior fijo,pinza,Mordazas,Acero,"Circlip en ranura, junto al hombro del alojamiento fijo",0.0,envolvente de cálculo
+PI1811,PI1811,PI1811 · Tornillo M3 de cartucho a travesaño,pinza,Mordazas,Acero,Montaje desde +Z con herramienta hexagonal,0.0,envolvente de cálculo
+PI1812,PI1812,PI1812 · Tornillo M3 de cartucho a travesaño,pinza,Mordazas,Acero,Montaje desde +Z con herramienta hexagonal,0.0,envolvente de cálculo
+PI042,PI042,PI042 · Cartucho con dos apoyos de guía reforzados,pinza,Mordazas,Al 7075-T651,Escariar los dos apoyos Ø10 H7. Conservar la cajera del rodamiento del husillo.,0.0100356735000875,envolvente de cálculo
+PI162,PI162,"PI162 · Rodamiento 688-2Z Ø8/16 × 5, lado flotante",pinza,Mordazas,Acero,Lado fijo con retención axial; lado flotante con recorrido de dilatación,0.0,envolvente de cálculo
+PI1821,PI1821,PI1821 · Tornillo M3 de cartucho a travesaño,pinza,Mordazas,Acero,Montaje desde +Z con herramienta hexagonal,0.0,envolvente de cálculo
+PI1822,PI1822,PI1822 · Tornillo M3 de cartucho a travesaño,pinza,Mordazas,Acero,Montaje desde +Z con herramienta hexagonal,0.0,envolvente de cálculo
+PI19,PI19,PI19 · Guarda de las poleas y de la correa,pinza,Mordazas,Al 6061-T6,Tapa desmontable hacia +Y retirando sus dos tornillos,0.0,envolvente de cálculo
+PI19T1,PI19T1,PI19T1 · Tornillo M2 de guarda a travesaño,pinza,Mordazas,Acero,Retirable desde +Z,0.0,envolvente de cálculo
+PI19T2,PI19T2,PI19T2 · Tornillo M2 de guarda a travesaño,pinza,Mordazas,Acero,Retirable desde +Z,0.0,envolvente de cálculo
+PI201,PI201,PI201 · Tuerca trapezoidal izquierda,pinza,Mordazas,Bronce CuSn12,Tuerca cuadrada de sustitución; cavidad de rosca simplificada,0.0115660359662604,envolvente de cálculo
+PI2111,PI2111,PI2111 · Casquillo de bronce Ø10/12.4 × 16,pinza,Mordazas,Bronce de aluminio AMPCO 18 extruido,Tornear de barra extruida y comprobar Rₚ ≥270 MPa y juego diametral a la recepción.,0.0048550584417214,envolvente de cálculo
+PI2112,PI2112,PI2112 · Casquillo de bronce Ø10/12.4 × 16,pinza,Mordazas,Bronce de aluminio AMPCO 18 extruido,Tornear de barra extruida y comprobar Rₚ ≥270 MPa y juego diametral a la recepción.,0.0048550584417214,envolvente de cálculo
+PI071,PI071,PI071 · Dedo y corredera integrales de 17-4PH con llave positiva,pinza,Mordazas,Acero inoxidable 17-4PH H1150,"Fresar de bloque. Escariar asientos de bronce, controlar transición, rectificar lengua 22 × 19 de salida nominal 4 mm.",0.1698540552232637,envolvente de cálculo
+PI202,PI202,PI202 · Tuerca trapezoidal derecha,pinza,Mordazas,Bronce CuSn12,Tuerca cuadrada de sustitución; cavidad de rosca simplificada,0.0115660359662604,envolvente de cálculo
+PI2121,PI2121,PI2121 · Casquillo de bronce Ø10/12.4 × 16,pinza,Mordazas,Bronce de aluminio AMPCO 18 extruido,Tornear de barra extruida y comprobar Rₚ ≥270 MPa y juego diametral a la recepción.,0.0048550584417214,envolvente de cálculo
+PI2122,PI2122,PI2122 · Casquillo de bronce Ø10/12.4 × 16,pinza,Mordazas,Bronce de aluminio AMPCO 18 extruido,Tornear de barra extruida y comprobar Rₚ ≥270 MPa y juego diametral a la recepción.,0.0048550584417214,envolvente de cálculo
+PI072,PI072,PI072 · Dedo y corredera integrales de 17-4PH con llave positiva,pinza,Mordazas,Acero inoxidable 17-4PH H1150,"Fresar de bloque. Escariar asientos de bronce, controlar transición, rectificar lengua 22 × 19 de salida nominal 4 mm.",0.1698540552232638,envolvente de cálculo
+Pieza,Pieza,Pieza · Carcasa 17-4PH con alojamientos de las llaves R07,pinza,Lastre,Acero inoxidable 17-4PH H1150,"Mecanizar cajeras de 22.8 × 19.7 y paso de llave 5,5 mm. Recalcular lastre tras fabricación.",0.9292933731983332,envolvente de cálculo
+PC01,PC01,PC01 · Tapa 316L con dos vigas integrales de reparto axial,pinza,Lastre,Acero inoxidable 316L,Rectificar la cara hacia el asiento. Vigas de 16 mm y respaldo de 6 mm en dos filas.,0.2780019819482804,envolvente de cálculo
+PC021,PC021,PC021 · Tornillo M3 enrasado de la tapa,pinza,Lastre,Acero inoxidable 316L,"Rosca por diámetro de núcleo, acceso exterior",0.0004510466756823,envolvente de cálculo
+PC022,PC022,PC022 · Tornillo M3 enrasado de la tapa,pinza,Lastre,Acero inoxidable 316L,"Rosca por diámetro de núcleo, acceso exterior",0.0004510466756823,envolvente de cálculo
+PC023,PC023,PC023 · Tornillo M3 enrasado de la tapa,pinza,Lastre,Acero inoxidable 316L,"Rosca por diámetro de núcleo, acceso exterior",0.0004510466756823,envolvente de cálculo
+PC024,PC024,PC024 · Tornillo M3 enrasado de la tapa,pinza,Lastre,Acero inoxidable 316L,"Rosca por diámetro de núcleo, acceso exterior",0.0004510466756823,envolvente de cálculo
+PC03,PC03,PC03 · Lastre inerte de ajuste de masa,pinza,Lastre,Acero inoxidable 316L,Dimensiones del lastre recalculadas para la masa total de misión,0.7722487139729365,envolvente de cálculo
+PC041,PC041,PC041 · Separador axial del lastre,pinza,Lastre,Acero inoxidable 316L,Ajuste de largo para retener el lastre entre piso y tapa,0.0093258720888605,envolvente de cálculo
+PC042,PC042,PC042 · Separador axial del lastre,pinza,Lastre,Acero inoxidable 316L,Ajuste de largo para retener el lastre entre piso y tapa,0.0093258720888605,envolvente de cálculo
+BC04T,BC04T,BC04T · Travesaño bajo el vano de batería,casco,Estructura,Al 6061-T6,"Perfil cerrado de 13 × 9 × 2, anclado al fondo de casco",0.0,envolvente de cálculo
+TG09I5,TG09I5,TG09I5 · Eje de rodillos de apoyo del extremo,orugas,Tracción I,Acero,Eje rectificado Ø12 con apoyo a ambos lados,0.0,envolvente de cálculo
+TG10I51,TG10I51,TG10I51 · Rodillo soporte de ramal inferior,orugas,Tracción I,Al 6061-T6,"Rodillo Ø23, torneado y banda reemplazable",0.0,envolvente de cálculo
+TG10I52,TG10I52,TG10I52 · Rodillo soporte de ramal inferior,orugas,Tracción I,Al 6061-T6,"Rodillo Ø23, torneado y banda reemplazable",0.0,envolvente de cálculo
+TG11I51,TG11I51,TG11I51 · Soporte lateral del rodillo extremo,orugas,Tracción I,Al 6061-T6,Alojamiento de eje y apoyo contra larguero,0.0,envolvente de cálculo
+TG11I52,TG11I52,TG11I52 · Soporte lateral del rodillo extremo,orugas,Tracción I,Al 6061-T6,Alojamiento de eje y apoyo contra larguero,0.0,envolvente de cálculo
+TG09I6,TG09I6,TG09I6 · Eje de rodillos de apoyo del extremo,orugas,Tracción I,Acero,Eje rectificado Ø12 con apoyo a ambos lados,0.0,envolvente de cálculo
+TG10I61,TG10I61,TG10I61 · Rodillo soporte de ramal inferior,orugas,Tracción I,Al 6061-T6,"Rodillo Ø23, torneado y banda reemplazable",0.0,envolvente de cálculo
+TG10I62,TG10I62,TG10I62 · Rodillo soporte de ramal inferior,orugas,Tracción I,Al 6061-T6,"Rodillo Ø23, torneado y banda reemplazable",0.0,envolvente de cálculo
+TG11I61,TG11I61,TG11I61 · Soporte lateral del rodillo extremo,orugas,Tracción I,Al 6061-T6,Alojamiento de eje y apoyo contra larguero,0.0,envolvente de cálculo
+TG11I62,TG11I62,TG11I62 · Soporte lateral del rodillo extremo,orugas,Tracción I,Al 6061-T6,Alojamiento de eje y apoyo contra larguero,0.0,envolvente de cálculo
+TRI01,TRI01,TRI01 · Adaptador de salida · piloto y seis pasos M3,orugas,Tracción I,Acero,Torneado. Cara frontal AK70: PCD 25 mm,0.0,envolvente de cálculo
+TRI021,TRI021,TRI021 · Chaveta de flanco 3 × 5,orugas,Tracción I,Acero,Chaveta de montaje,0.0,envolvente de cálculo
+TRI022,TRI022,TRI022 · Chaveta de flanco 3 × 5,orugas,Tracción I,Acero,Chaveta de montaje,0.0,envolvente de cálculo
+TRI03,TRI03,TRI03 · Casquillo separador de los piñones dobles,orugas,Tracción I,Acero,Torneado y rectificado de caras,0.0,envolvente de cálculo
+TRI041,TRI041,TRI041 · Cartucho revisable para rodamiento,orugas,Tracción I,Acero,Torneado. Alojamiento nominal Ø42,0.0,envolvente de cálculo
+TRI051,TRI051,TRI051 · Aro exterior del 6004,orugas,Tracción I,Acero,"Rodamiento de referencia 6004-2Z, 20 × 42 × 12",0.0,envolvente de cálculo
+TRI061,TRI061,TRI061 · Aro interior del 6004,orugas,Tracción I,Acero,Apoyo independiente del actuador,0.0,envolvente de cálculo
+TRI071,TRI071,TRI071 · Blindaje metálico del rodamiento,orugas,Tracción I,Acero,Escudo de referencia. Mantener holgura axial,0.0,envolvente de cálculo
+TRI042,TRI042,TRI042 · Cartucho revisable para rodamiento,orugas,Tracción I,Acero,Torneado. Alojamiento nominal Ø42,0.0,envolvente de cálculo
+TRI052,TRI052,TRI052 · Aro exterior del 6004,orugas,Tracción I,Acero,"Rodamiento de referencia 6004-2Z, 20 × 42 × 12",0.0,envolvente de cálculo
+TRI062,TRI062,TRI062 · Aro interior del 6004,orugas,Tracción I,Acero,Apoyo independiente del actuador,0.0,envolvente de cálculo
+TRI072,TRI072,TRI072 · Blindaje metálico del rodamiento,orugas,Tracción I,Acero,Escudo de referencia. Mantener holgura axial,0.0,envolvente de cálculo
+TRI08,TRI08,TRI08 · Anillo de apoyo de salida,orugas,Tracción I,Acero,Asiento axial desmontable,0.0,envolvente de cálculo
+TRI09,TRI09,TRI09 · Anillo terminal de retención con paso Ø10,orugas,Tracción I,Acero,Tapa de retención atornillada,0.0,envolvente de cálculo
+TRI10,TRI10,"TRI10 · Placa de apoyo, salida de arnés y cuatro tirantes",orugas,Tracción I,Al 6061-T6,Fresado. Reserva de adaptación al patrón de estator,0.0,envolvente de cálculo
+TRI111,TRI111,TRI111 · Tirante de unión M4,orugas,Tracción I,Acero,Espárrago roscado en extremos,0.0,envolvente de cálculo
+TRI121,TRI121,TRI121 · Tuerca exterior M4 del registro,orugas,Tracción I,Acero,Tuerca hexagonal; bloqueo mecánico,0.0,envolvente de cálculo
+TRI112,TRI112,TRI112 · Tirante de unión M4,orugas,Tracción I,Acero,Espárrago roscado en extremos,0.0,envolvente de cálculo
+TRI122,TRI122,TRI122 · Tuerca exterior M4 del registro,orugas,Tracción I,Acero,Tuerca hexagonal; bloqueo mecánico,0.0,envolvente de cálculo
+TRI113,TRI113,TRI113 · Tirante de unión M4,orugas,Tracción I,Acero,Espárrago roscado en extremos,0.0,envolvente de cálculo
+TRI123,TRI123,TRI123 · Tuerca exterior M4 del registro,orugas,Tracción I,Acero,Tuerca hexagonal; bloqueo mecánico,0.0,envolvente de cálculo
+TRI114,TRI114,TRI114 · Tirante de unión M4,orugas,Tracción I,Acero,Espárrago roscado en extremos,0.0,envolvente de cálculo
+TRI124,TRI124,TRI124 · Tuerca exterior M4 del registro,orugas,Tracción I,Acero,Tuerca hexagonal; bloqueo mecánico,0.0,envolvente de cálculo
+TRI131,TRI131,TRI131 · Tornillo M3 en el rotor,orugas,Tracción I,Acero,ISO 4762. Longitud efectiva por cerrar con proveedor,0.0,envolvente de cálculo
+TRI132,TRI132,TRI132 · Tornillo M3 en el rotor,orugas,Tracción I,Acero,ISO 4762. Longitud efectiva por cerrar con proveedor,0.0,envolvente de cálculo
+TRI133,TRI133,TRI133 · Tornillo M3 en el rotor,orugas,Tracción I,Acero,ISO 4762. Longitud efectiva por cerrar con proveedor,0.0,envolvente de cálculo
+TRI134,TRI134,TRI134 · Tornillo M3 en el rotor,orugas,Tracción I,Acero,ISO 4762. Longitud efectiva por cerrar con proveedor,0.0,envolvente de cálculo
+TRI135,TRI135,TRI135 · Tornillo M3 en el rotor,orugas,Tracción I,Acero,ISO 4762. Longitud efectiva por cerrar con proveedor,0.0,envolvente de cálculo
+TRI136,TRI136,TRI136 · Tornillo M3 en el rotor,orugas,Tracción I,Acero,ISO 4762. Longitud efectiva por cerrar con proveedor,0.0,envolvente de cálculo
+BC04IP1,BC04IP1,BC04IP1 · Tornillo pasante M5 de montaje de oruga,orugas,Tracción I,Acero,"ISO 4762, 5 × 16, montaje exterior con par por calificar",0.0,envolvente de cálculo
+BC04IN1,BC04IN1,BC04IN1 · Tuerca hexagonal interior M5 de anclaje,casco,Estructura,Acero,Retención mecánica y acceso con tapas de casco abiertas,0.0,envolvente de cálculo
+BC04IP2,BC04IP2,BC04IP2 · Tornillo pasante M5 de montaje de oruga,orugas,Tracción I,Acero,"ISO 4762, 5 × 16, montaje exterior con par por calificar",0.0,envolvente de cálculo
+BC04IN2,BC04IN2,BC04IN2 · Tuerca hexagonal interior M5 de anclaje,casco,Estructura,Acero,Retención mecánica y acceso con tapas de casco abiertas,0.0,envolvente de cálculo
+TG14I3,TG14I3,TG14I3 · Suplemento de anclaje central del módulo,orugas,Tracción I,Al 6061-T6,"Chapa calibrada con paso Ø5,3",0.0,envolvente de cálculo
+BC04IP3,BC04IP3,BC04IP3 · Tornillo pasante M5 de montaje de oruga,orugas,Tracción I,Acero,"ISO 4762, 5 × 16, montaje exterior con par por calificar",0.0,envolvente de cálculo
+BC04IN3,BC04IN3,BC04IN3 · Tuerca hexagonal interior M5 de anclaje,casco,Estructura,Acero,Retención mecánica y acceso con tapas de casco abiertas,0.0,envolvente de cálculo
+TG09D5,TG09D5,TG09D5 · Eje de rodillos de apoyo del extremo,orugas,Tracción D,Acero,Eje rectificado Ø12 con apoyo a ambos lados,0.0,envolvente de cálculo
+TG10D51,TG10D51,TG10D51 · Rodillo soporte de ramal inferior,orugas,Tracción D,Al 6061-T6,"Rodillo Ø23, torneado y banda reemplazable",0.0,envolvente de cálculo
+TG10D52,TG10D52,TG10D52 · Rodillo soporte de ramal inferior,orugas,Tracción D,Al 6061-T6,"Rodillo Ø23, torneado y banda reemplazable",0.0,envolvente de cálculo
+TG11D51,TG11D51,TG11D51 · Soporte lateral del rodillo extremo,orugas,Tracción D,Al 6061-T6,Alojamiento de eje y apoyo contra larguero,0.0,envolvente de cálculo
+TG11D52,TG11D52,TG11D52 · Soporte lateral del rodillo extremo,orugas,Tracción D,Al 6061-T6,Alojamiento de eje y apoyo contra larguero,0.0,envolvente de cálculo
+TG09D6,TG09D6,TG09D6 · Eje de rodillos de apoyo del extremo,orugas,Tracción D,Acero,Eje rectificado Ø12 con apoyo a ambos lados,0.0,envolvente de cálculo
+TG10D61,TG10D61,TG10D61 · Rodillo soporte de ramal inferior,orugas,Tracción D,Al 6061-T6,"Rodillo Ø23, torneado y banda reemplazable",0.0,envolvente de cálculo
+TG10D62,TG10D62,TG10D62 · Rodillo soporte de ramal inferior,orugas,Tracción D,Al 6061-T6,"Rodillo Ø23, torneado y banda reemplazable",0.0,envolvente de cálculo
+TG11D61,TG11D61,TG11D61 · Soporte lateral del rodillo extremo,orugas,Tracción D,Al 6061-T6,Alojamiento de eje y apoyo contra larguero,0.0,envolvente de cálculo
+TG11D62,TG11D62,TG11D62 · Soporte lateral del rodillo extremo,orugas,Tracción D,Al 6061-T6,Alojamiento de eje y apoyo contra larguero,0.0,envolvente de cálculo
+TRD01,TRD01,TRD01 · Adaptador de salida · piloto y seis pasos M3,orugas,Tracción D,Acero,Torneado. Cara frontal AK70: PCD 25 mm,0.0,envolvente de cálculo
+TRD021,TRD021,TRD021 · Chaveta de flanco 3 × 5,orugas,Tracción D,Acero,Chaveta de montaje,0.0,envolvente de cálculo
+TRD022,TRD022,TRD022 · Chaveta de flanco 3 × 5,orugas,Tracción D,Acero,Chaveta de montaje,0.0,envolvente de cálculo
+TRD03,TRD03,TRD03 · Casquillo separador de los piñones dobles,orugas,Tracción D,Acero,Torneado y rectificado de caras,0.0,envolvente de cálculo
+TRD041,TRD041,TRD041 · Cartucho revisable para rodamiento,orugas,Tracción D,Acero,Torneado. Alojamiento nominal Ø42,0.0,envolvente de cálculo
+TRD051,TRD051,TRD051 · Aro exterior del 6004,orugas,Tracción D,Acero,"Rodamiento de referencia 6004-2Z, 20 × 42 × 12",0.0,envolvente de cálculo
+TRD061,TRD061,TRD061 · Aro interior del 6004,orugas,Tracción D,Acero,Apoyo independiente del actuador,0.0,envolvente de cálculo
+TRD071,TRD071,TRD071 · Blindaje metálico del rodamiento,orugas,Tracción D,Acero,Escudo de referencia. Mantener holgura axial,0.0,envolvente de cálculo
+TRD042,TRD042,TRD042 · Cartucho revisable para rodamiento,orugas,Tracción D,Acero,Torneado. Alojamiento nominal Ø42,0.0,envolvente de cálculo
+TRD052,TRD052,TRD052 · Aro exterior del 6004,orugas,Tracción D,Acero,"Rodamiento de referencia 6004-2Z, 20 × 42 × 12",0.0,envolvente de cálculo
+TRD062,TRD062,TRD062 · Aro interior del 6004,orugas,Tracción D,Acero,Apoyo independiente del actuador,0.0,envolvente de cálculo
+TRD072,TRD072,TRD072 · Blindaje metálico del rodamiento,orugas,Tracción D,Acero,Escudo de referencia. Mantener holgura axial,0.0,envolvente de cálculo
+TRD08,TRD08,TRD08 · Anillo de apoyo de salida,orugas,Tracción D,Acero,Asiento axial desmontable,0.0,envolvente de cálculo
+TRD09,TRD09,TRD09 · Anillo terminal de retención con paso Ø10,orugas,Tracción D,Acero,Tapa de retención atornillada,0.0,envolvente de cálculo
+TRD10,TRD10,"TRD10 · Placa de apoyo, salida de arnés y cuatro tirantes",orugas,Tracción D,Al 6061-T6,Fresado. Reserva de adaptación al patrón de estator,0.0,envolvente de cálculo
+TRD111,TRD111,TRD111 · Tirante de unión M4,orugas,Tracción D,Acero,Espárrago roscado en extremos,0.0,envolvente de cálculo
+TRD121,TRD121,TRD121 · Tuerca exterior M4 del registro,orugas,Tracción D,Acero,Tuerca hexagonal; bloqueo mecánico,0.0,envolvente de cálculo
+TRD112,TRD112,TRD112 · Tirante de unión M4,orugas,Tracción D,Acero,Espárrago roscado en extremos,0.0,envolvente de cálculo
+TRD122,TRD122,TRD122 · Tuerca exterior M4 del registro,orugas,Tracción D,Acero,Tuerca hexagonal; bloqueo mecánico,0.0,envolvente de cálculo
+TRD113,TRD113,TRD113 · Tirante de unión M4,orugas,Tracción D,Acero,Espárrago roscado en extremos,0.0,envolvente de cálculo
+TRD123,TRD123,TRD123 · Tuerca exterior M4 del registro,orugas,Tracción D,Acero,Tuerca hexagonal; bloqueo mecánico,0.0,envolvente de cálculo
+TRD114,TRD114,TRD114 · Tirante de unión M4,orugas,Tracción D,Acero,Espárrago roscado en extremos,0.0,envolvente de cálculo
+TRD124,TRD124,TRD124 · Tuerca exterior M4 del registro,orugas,Tracción D,Acero,Tuerca hexagonal; bloqueo mecánico,0.0,envolvente de cálculo
+TRD131,TRD131,TRD131 · Tornillo M3 en el rotor,orugas,Tracción D,Acero,ISO 4762. Longitud efectiva por cerrar con proveedor,0.0,envolvente de cálculo
+TRD132,TRD132,TRD132 · Tornillo M3 en el rotor,orugas,Tracción D,Acero,ISO 4762. Longitud efectiva por cerrar con proveedor,0.0,envolvente de cálculo
+TRD133,TRD133,TRD133 · Tornillo M3 en el rotor,orugas,Tracción D,Acero,ISO 4762. Longitud efectiva por cerrar con proveedor,0.0,envolvente de cálculo
+TRD134,TRD134,TRD134 · Tornillo M3 en el rotor,orugas,Tracción D,Acero,ISO 4762. Longitud efectiva por cerrar con proveedor,0.0,envolvente de cálculo
+TRD135,TRD135,TRD135 · Tornillo M3 en el rotor,orugas,Tracción D,Acero,ISO 4762. Longitud efectiva por cerrar con proveedor,0.0,envolvente de cálculo
+TRD136,TRD136,TRD136 · Tornillo M3 en el rotor,orugas,Tracción D,Acero,ISO 4762. Longitud efectiva por cerrar con proveedor,0.0,envolvente de cálculo
+BC04DP1,BC04DP1,BC04DP1 · Tornillo pasante M5 de montaje de oruga,orugas,Tracción D,Acero,"ISO 4762, 5 × 16, montaje exterior con par por calificar",0.0,envolvente de cálculo
+BC04DN1,BC04DN1,BC04DN1 · Tuerca hexagonal interior M5 de anclaje,casco,Estructura,Acero,Retención mecánica y acceso con tapas de casco abiertas,0.0,envolvente de cálculo
+BC04DP2,BC04DP2,BC04DP2 · Tornillo pasante M5 de montaje de oruga,orugas,Tracción D,Acero,"ISO 4762, 5 × 16, montaje exterior con par por calificar",0.0,envolvente de cálculo
+BC04DN2,BC04DN2,BC04DN2 · Tuerca hexagonal interior M5 de anclaje,casco,Estructura,Acero,Retención mecánica y acceso con tapas de casco abiertas,0.0,envolvente de cálculo
+TG14D3,TG14D3,TG14D3 · Suplemento de anclaje central del módulo,orugas,Tracción D,Al 6061-T6,"Chapa calibrada con paso Ø5,3",0.0,envolvente de cálculo
+BC04DP3,BC04DP3,BC04DP3 · Tornillo pasante M5 de montaje de oruga,orugas,Tracción D,Acero,"ISO 4762, 5 × 16, montaje exterior con par por calificar",0.0,envolvente de cálculo
+BC04DN3,BC04DN3,BC04DN3 · Tuerca hexagonal interior M5 de anclaje,casco,Estructura,Acero,Retención mecánica y acceso con tapas de casco abiertas,0.0,envolvente de cálculo
+JF01,JF01,JF01 · Aro exterior RA 7008,casco,Estructura,Acero,"Rodamiento de rodillos cruzados, Ø70/86 × 8",0.0,envolvente de cálculo
+JG01,JG01,JG01 · Aro interior RA 7008,brazo,J1,Acero,"Aro solidario a la salida, cota de montaje",0.0,envolvente de cálculo
+JG0200,JG0200,JG0200 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0201,JG0201,JG0201 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0202,JG0202,JG0202 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0203,JG0203,JG0203 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0204,JG0204,JG0204 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0205,JG0205,JG0205 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0206,JG0206,JG0206 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0207,JG0207,JG0207 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0208,JG0208,JG0208 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0209,JG0209,JG0209 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0210,JG0210,JG0210 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0211,JG0211,JG0211 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0212,JG0212,JG0212 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0213,JG0213,JG0213 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0214,JG0214,JG0214 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JG0215,JG0215,JG0215 · Rodillo del cojinete de giro,brazo,J1,Acero,Representación de espacio entre aros,0.0,envolvente de cálculo
+JF03,JF03,JF03 · Aro inferior de soporte del cojinete,casco,Estructura,Acero,Torneado con hombro de apoyo,0.0,envolvente de cálculo
+JF041,JF041,JF041 · Pilar exterior de reacción del pedestal,casco,Estructura,Acero,Pilar y anclaje fijados en el plato,0.0,envolvente de cálculo
+JF042,JF042,JF042 · Pilar exterior de reacción del pedestal,casco,Estructura,Acero,Pilar y anclaje fijados en el plato,0.0,envolvente de cálculo
+JF043,JF043,JF043 · Pilar exterior de reacción del pedestal,casco,Estructura,Acero,Pilar y anclaje fijados en el plato,0.0,envolvente de cálculo
+JF044,JF044,JF044 · Pilar exterior de reacción del pedestal,casco,Estructura,Acero,Pilar y anclaje fijados en el plato,0.0,envolvente de cálculo
+JF05,JF05,JF05 · Retén superior del aro fijo,casco,Estructura,Acero,Retención axial desmontable,0.0,envolvente de cálculo
+JG031,JG031,JG031 · Tornillo M3 de salida del pedestal,brazo,J1,Acero,Salida AK70 nominal PCD 25,0.0,envolvente de cálculo
+JG032,JG032,JG032 · Tornillo M3 de salida del pedestal,brazo,J1,Acero,Salida AK70 nominal PCD 25,0.0,envolvente de cálculo
+JG033,JG033,JG033 · Tornillo M3 de salida del pedestal,brazo,J1,Acero,Salida AK70 nominal PCD 25,0.0,envolvente de cálculo
+JG034,JG034,JG034 · Tornillo M3 de salida del pedestal,brazo,J1,Acero,Salida AK70 nominal PCD 25,0.0,envolvente de cálculo
+JG035,JG035,JG035 · Tornillo M3 de salida del pedestal,brazo,J1,Acero,Salida AK70 nominal PCD 25,0.0,envolvente de cálculo
+JG036,JG036,JG036 · Tornillo M3 de salida del pedestal,brazo,J1,Acero,Salida AK70 nominal PCD 25,0.0,envolvente de cálculo
+JF06,JF06,JF06 · Bandeja lateral del lazo de J1,casco,Estructura,Al 6061-T6,Alivio de giro y retención de arnés. Ajustar curvatura en prototipo,0.0,envolvente de cálculo
+AB2F01,AB2F01,AB2F01 · Tornillo de unión M3,brazo,J1,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2F02,AB2F02,AB2F02 · Tornillo de unión M3,brazo,J1,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2F03,AB2F03,AB2F03 · Tornillo de unión M3,brazo,J1,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2F04,AB2F04,AB2F04 · Tornillo de unión M3,brazo,J1,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2F05,AB2F05,AB2F05 · Tornillo de unión M3,brazo,J1,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2F06,AB2F06,AB2F06 · Tornillo de unión M3,brazo,J1,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2F07,AB2F07,AB2F07 · Tornillo de unión M3,brazo,J1,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2F08,AB2F08,AB2F08 · Tornillo de unión M3,brazo,J1,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2I,AB2I,AB2I · Aro interior 6005-2Z del hombro,brazo,J2,Acero,Aro endurecido,0.0,envolvente de cálculo
+AB2B01,AB2B01,AB2B01 · Bola del rodamiento J2,brazo,J1,Acero,Disposición interna representativa,0.0,envolvente de cálculo
+AB2B02,AB2B02,AB2B02 · Bola del rodamiento J2,brazo,J1,Acero,Disposición interna representativa,0.0,envolvente de cálculo
+AB2B03,AB2B03,AB2B03 · Bola del rodamiento J2,brazo,J1,Acero,Disposición interna representativa,0.0,envolvente de cálculo
+AB2B04,AB2B04,AB2B04 · Bola del rodamiento J2,brazo,J1,Acero,Disposición interna representativa,0.0,envolvente de cálculo
+AB2B05,AB2B05,AB2B05 · Bola del rodamiento J2,brazo,J1,Acero,Disposición interna representativa,0.0,envolvente de cálculo
+AB2B06,AB2B06,AB2B06 · Bola del rodamiento J2,brazo,J1,Acero,Disposición interna representativa,0.0,envolvente de cálculo
+AB2B07,AB2B07,AB2B07 · Bola del rodamiento J2,brazo,J1,Acero,Disposición interna representativa,0.0,envolvente de cálculo
+AB2B08,AB2B08,AB2B08 · Bola del rodamiento J2,brazo,J1,Acero,Disposición interna representativa,0.0,envolvente de cálculo
+AB2Z1,AB2Z1,AB2Z1 · Escudo metálico del apoyo libre J2,brazo,J1,Acero,Protector sin contacto con el aro móvil,0.0,envolvente de cálculo
+AB2Z2,AB2Z2,AB2Z2 · Escudo metálico del apoyo libre J2,brazo,J1,Acero,Protector sin contacto con el aro móvil,0.0,envolvente de cálculo
+AB2U01,AB2U01,AB2U01 · Tornillo de unión M4,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2U02,AB2U02,AB2U02 · Tornillo de unión M4,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2U03,AB2U03,AB2U03 · Tornillo de unión M4,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2U04,AB2U04,AB2U04 · Tornillo de unión M4,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2U05,AB2U05,AB2U05 · Tornillo de unión M4,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2U06,AB2U06,AB2U06 · Tornillo de unión M4,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB2OEM,AB2OEM,AB2OEM · Cara giratoria y piloto del accionamiento de catálogo,brazo,J2,Conjunto,STEP de fabricante; porción frontal separada para movimiento,0.0126686435003001,envolvente de cálculo
+AB2R,AB2R,AB2R · Arandela axial de apoyo J2,brazo,J2,Acero,Arandela de bloqueo y regulación axial,0.0,envolvente de cálculo
+AB2N,AB2N,"AB2N · Tuerca ranurada de retención M25×1,5 del hombro",brazo,J2,Acero,"Rosca nominal omitida en CAD, bloqueo mecánico con arandela",0.0,envolvente de cálculo
+AB2K,AB2K,AB2K · Chaveta paralela de transmisión,brazo,J2,Acero,Chaveta 8×7 de acero con asientos mecanizados en árbol y cubo,0.0,envolvente de cálculo
+AB3F01,AB3F01,AB3F01 · Tornillo de unión M3,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3F02,AB3F02,AB3F02 · Tornillo de unión M3,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3F03,AB3F03,AB3F03 · Tornillo de unión M3,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3F04,AB3F04,AB3F04 · Tornillo de unión M3,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3F05,AB3F05,AB3F05 · Tornillo de unión M3,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3F06,AB3F06,AB3F06 · Tornillo de unión M3,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3F07,AB3F07,AB3F07 · Tornillo de unión M3,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3F08,AB3F08,AB3F08 · Tornillo de unión M3,brazo,J2,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3P,AB3P,AB3P · Horquilla reforzada y portarrodamientos del codo con brida de freno,brazo,J2,Al 6061-T6,Cartucho 6005-2Z Ø25 × Ø47 × 12 mm; puente de doble apoyo; transición mecanizada al soporte de reacción del freno,0.0,envolvente de cálculo
+AB3CE,AB3CE,AB3CE · Aro exterior del rodamiento,brazo,J2,Acero,Aro endurecido con dimensiones nominales de alojamiento,0.0,envolvente de cálculo
+AB3CI,AB3CI,AB3CI · Aro interior del rodamiento,brazo,J3,Acero,Aro endurecido con dimensiones nominales de alojamiento,0.0,envolvente de cálculo
+AB3CB01,AB3CB01,AB3CB01 · Elemento rodante del cartucho,brazo,J2,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB3CB02,AB3CB02,AB3CB02 · Elemento rodante del cartucho,brazo,J2,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB3CB03,AB3CB03,AB3CB03 · Elemento rodante del cartucho,brazo,J2,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB3CB04,AB3CB04,AB3CB04 · Elemento rodante del cartucho,brazo,J2,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB3CB05,AB3CB05,AB3CB05 · Elemento rodante del cartucho,brazo,J2,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB3CB06,AB3CB06,AB3CB06 · Elemento rodante del cartucho,brazo,J2,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB3CB07,AB3CB07,AB3CB07 · Elemento rodante del cartucho,brazo,J2,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB3CB08,AB3CB08,AB3CB08 · Elemento rodante del cartucho,brazo,J2,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB3CZ1,AB3CZ1,AB3CZ1 · Blindaje metálico del rodamiento,brazo,J2,Acero,Escudo metálico con holgura frente al aro móvil,0.0,envolvente de cálculo
+AB3CZ2,AB3CZ2,AB3CZ2 · Blindaje metálico del rodamiento,brazo,J2,Acero,Escudo metálico con holgura frente al aro móvil,0.0,envolvente de cálculo
+AB3U01,AB3U01,AB3U01 · Tornillo de unión M4,brazo,J3,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3U02,AB3U02,AB3U02 · Tornillo de unión M4,brazo,J3,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3U03,AB3U03,AB3U03 · Tornillo de unión M4,brazo,J3,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3U04,AB3U04,AB3U04 · Tornillo de unión M4,brazo,J3,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3U05,AB3U05,AB3U05 · Tornillo de unión M4,brazo,J3,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3U06,AB3U06,AB3U06 · Tornillo de unión M4,brazo,J3,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB3OEM,AB3OEM,AB3OEM · Cara giratoria y piloto del accionamiento de catálogo,brazo,J3,Conjunto,STEP de fabricante; porción frontal separada para movimiento,0.0126686435003001,envolvente de cálculo
+AB3K,AB3K,AB3K · Chaveta paralela de transmisión,brazo,J3,Acero,Chaveta 8×7 de acero con asientos mecanizados en árbol y cubo,0.0,envolvente de cálculo
+AB3R,AB3R,AB3R · Arandela axial del codo,brazo,J3,Acero,Arandela de bloqueo y regulación axial,0.0,envolvente de cálculo
+AB3N,AB3N,"AB3N · Tuerca ranurada de retención M25×1,5 del codo",brazo,J3,Acero,Rosca nominal omitida en CAD; bloqueo con arandela,0.0,envolvente de cálculo
+AB4F01,AB4F01,AB4F01 · Tornillo de unión M2.5,brazo,J3,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB4F02,AB4F02,AB4F02 · Tornillo de unión M2.5,brazo,J3,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB4F03,AB4F03,AB4F03 · Tornillo de unión M2.5,brazo,J3,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB4F04,AB4F04,AB4F04 · Tornillo de unión M2.5,brazo,J3,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB4R,AB4R,AB4R · Disco de salida registrado J4,brazo,J4,Acero,Piloto ajustado con paso para el conector y roscas M3,0.0,envolvente de cálculo
+AB4U01,AB4U01,AB4U01 · Tornillo de unión M3,brazo,J4,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB4U02,AB4U02,AB4U02 · Tornillo de unión M3,brazo,J4,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB4U03,AB4U03,AB4U03 · Tornillo de unión M3,brazo,J4,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB4U04,AB4U04,AB4U04 · Tornillo de unión M3,brazo,J4,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB5F01,AB5F01,AB5F01 · Tornillo de unión M2.5,brazo,J4,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB5F02,AB5F02,AB5F02 · Tornillo de unión M2.5,brazo,J4,Acero,"Cabeza cilíndrica, rosca nominal y caras de asiento",0.0,envolvente de cálculo
+AB5CE,AB5CE,AB5CE · Aro exterior del rodamiento,brazo,J4,Acero,Aro endurecido con dimensiones nominales de alojamiento,0.0,envolvente de cálculo
+AB5CI,AB5CI,AB5CI · Aro interior del rodamiento,brazo,J5,Acero,Aro endurecido con dimensiones nominales de alojamiento,0.0,envolvente de cálculo
+AB5CB01,AB5CB01,AB5CB01 · Elemento rodante del cartucho,brazo,J4,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB5CB02,AB5CB02,AB5CB02 · Elemento rodante del cartucho,brazo,J4,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB5CB03,AB5CB03,AB5CB03 · Elemento rodante del cartucho,brazo,J4,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB5CB04,AB5CB04,AB5CB04 · Elemento rodante del cartucho,brazo,J4,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB5CB05,AB5CB05,AB5CB05 · Elemento rodante del cartucho,brazo,J4,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB5CB06,AB5CB06,AB5CB06 · Elemento rodante del cartucho,brazo,J4,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB5CB07,AB5CB07,AB5CB07 · Elemento rodante del cartucho,brazo,J4,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB5CB08,AB5CB08,AB5CB08 · Elemento rodante del cartucho,brazo,J4,Acero,"Bola endurecida, geometría representativa",0.0,envolvente de cálculo
+AB5CZ1,AB5CZ1,AB5CZ1 · Blindaje metálico del rodamiento,brazo,J4,Acero,Escudo metálico con holgura frente al aro móvil,0.0,envolvente de cálculo
+AB5CZ2,AB5CZ2,AB5CZ2 · Blindaje metálico del rodamiento,brazo,J4,Acero,Escudo metálico con holgura frente al aro móvil,0.0,envolvente de cálculo
+AB5R,AB5R,AB5R · Arandela exterior de la muñeca,brazo,J5,Acero,Regulación axial nominal,0.0,envolvente de cálculo
+AB5N,AB5N,AB5N · Tuerca del eje transversal de muñeca,brazo,J5,Acero,Retención con rosca nominal M15×1 omitida en CAD,0.0,envolvente de cálculo
+AB6R,AB6R,AB6R · Salida registrada del motor de brida,brazo,J6,Acero,Acoplamiento de giro directo; piloto de la brida de herramienta,0.0,envolvente de cálculo
+CU04IA,CU04IA,CU04IA · Placa desmontable de cuna secundaria,casco,Estructura,Al 6061-T6,Mecanizado. Acceso exterior por frente,0.0,envolvente de cálculo
+CU04IB,CU04IB,CU04IB · Larguero voladizo de cuna secundaria,casco,Estructura,Al 6061-T6,Perfil hueco de 14 × 16 × 2 soldado a la placa,0.0,envolvente de cálculo
+CU04IC,CU04IC,CU04IC · Pie lateral de cuna secundaria,casco,Estructura,Al 6061-T6,Perfil cerrado. Montaje fuera de las cámaras delanteras,0.0,envolvente de cálculo
+CU04ID,CU04ID,CU04ID · Asiento secundario del portacarga,casco,Estructura,Al 6061-T6,Dos apoyos libres de contacto en traslación nominal,0.0,envolvente de cálculo
+CU04IP1,CU04IP1,CU04IP1 · Tornillo de montaje M5 de cuna secundaria,casco,Estructura,Acero,Montaje desmontable y acceso exterior,0.0,envolvente de cálculo
+CU04IN1,CU04IN1,CU04IN1 · Tuerca interior M5 de cuna secundaria,casco,Estructura,Acero,Retención interior por la tapa delantera,0.0,envolvente de cálculo
+CU04IP2,CU04IP2,CU04IP2 · Tornillo de montaje M5 de cuna secundaria,casco,Estructura,Acero,Montaje desmontable y acceso exterior,0.0,envolvente de cálculo
+CU04IN2,CU04IN2,CU04IN2 · Tuerca interior M5 de cuna secundaria,casco,Estructura,Acero,Retención interior por la tapa delantera,0.0,envolvente de cálculo
+CU04DA,CU04DA,CU04DA · Placa desmontable de cuna secundaria,casco,Estructura,Al 6061-T6,Mecanizado. Acceso exterior por frente,0.0,envolvente de cálculo
+CU04DB,CU04DB,CU04DB · Larguero voladizo de cuna secundaria,casco,Estructura,Al 6061-T6,Perfil hueco de 14 × 16 × 2 soldado a la placa,0.0,envolvente de cálculo
+CU04DC,CU04DC,CU04DC · Pie lateral de cuna secundaria,casco,Estructura,Al 6061-T6,Perfil cerrado. Montaje fuera de las cámaras delanteras,0.0,envolvente de cálculo
+CU04DD,CU04DD,CU04DD · Asiento secundario del portacarga,casco,Estructura,Al 6061-T6,Dos apoyos libres de contacto en traslación nominal,0.0,envolvente de cálculo
+CU04DP1,CU04DP1,CU04DP1 · Tornillo de montaje M5 de cuna secundaria,casco,Estructura,Acero,Montaje desmontable y acceso exterior,0.0,envolvente de cálculo
+CU04DN1,CU04DN1,CU04DN1 · Tuerca interior M5 de cuna secundaria,casco,Estructura,Acero,Retención interior por la tapa delantera,0.0,envolvente de cálculo
+CU04DP2,CU04DP2,CU04DP2 · Tornillo de montaje M5 de cuna secundaria,casco,Estructura,Acero,Montaje desmontable y acceso exterior,0.0,envolvente de cálculo
+CU04DN2,CU04DN2,CU04DN2 · Tuerca interior M5 de cuna secundaria,casco,Estructura,Acero,Retención interior por la tapa delantera,0.0,envolvente de cálculo
+AF2C,AF2C,AF2C · Cubo estriado de arrastre del freno,brazo,J2,Acero,"Cubo chaveteado, seis guías axiales y retén cerca del árbol",0.0,envolvente de cálculo
+AF2K,AF2K,AF2K · Chaveta de seguridad del cubo,brazo,J2,Acero,Chaveta longitudinal ajustada de acero para servicio de emergencia,0.0,envolvente de cálculo
+AF2F,AF2F,AF2F · Plato fijo de reacción de discos,brazo,J1,Acero,Superficie rectificada y unión desmontable a la brida,0.0,envolvente de cálculo
+AF2D1,AF2D1,AF2D1 · Portaforro móvil estriado,brazo,J2,Acero,"Disco rectificado, guiado al cubo y libre para moverse axialmente",0.0,envolvente de cálculo
+AF2Z11,AF2Z11,AF2Z11 · Forro seco de fricción,brazo,J2,Conjunto,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",0.0052272174764917,envolvente de cálculo
+AF2Z12,AF2Z12,AF2Z12 · Forro seco de fricción,brazo,J2,Conjunto,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",0.0052272174764917,envolvente de cálculo
+AF2D2,AF2D2,AF2D2 · Portaforro móvil estriado,brazo,J2,Acero,"Disco rectificado, guiado al cubo y libre para moverse axialmente",0.0,envolvente de cálculo
+AF2Z21,AF2Z21,AF2Z21 · Forro seco de fricción,brazo,J2,Conjunto,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",0.0052272174764917,envolvente de cálculo
+AF2Z22,AF2Z22,AF2Z22 · Forro seco de fricción,brazo,J2,Conjunto,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",0.0052272174764917,envolvente de cálculo
+AF2E,AF2E,AF2E · Disco intermedio solidario a los pasadores,brazo,J1,Acero,Plato plano guiado axialmente; no gira con el árbol,0.0,envolvente de cálculo
+AF2A,AF2A,AF2A · Armadura axial móvil por muelles,brazo,J1,Acero,"Se aproxima al núcleo con 24 V; carrera útil de liberación 0,25 mm",0.0,envolvente de cálculo
+AF2N,AF2N,AF2N · Núcleo anular de electroimán 24 V,brazo,J1,Acero,"Acero magnético, polos axiales y fondo de flujo; especificación de diseño",0.0,envolvente de cálculo
+AF2B,AF2B,AF2B · Bobina anular de liberación,brazo,J1,Conjunto,Bobinado sobre carrete aislante con factor de llenado representativo,0.091350176411998,envolvente de cálculo
+AF2M1,AF2M1,AF2M1 · Paquete precargado de muelles de platillo,brazo,J1,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.000649709449114,envolvente de cálculo
+AF2M2,AF2M2,AF2M2 · Paquete precargado de muelles de platillo,brazo,J1,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.000649709449114,envolvente de cálculo
+AF2M3,AF2M3,AF2M3 · Paquete precargado de muelles de platillo,brazo,J1,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.000649709449114,envolvente de cálculo
+AF2M4,AF2M4,AF2M4 · Paquete precargado de muelles de platillo,brazo,J1,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.000649709449114,envolvente de cálculo
+AF2M5,AF2M5,AF2M5 · Paquete precargado de muelles de platillo,brazo,J1,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.000649709449114,envolvente de cálculo
+AF2M6,AF2M6,AF2M6 · Paquete precargado de muelles de platillo,brazo,J1,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.000649709449114,envolvente de cálculo
+AF2G1,AF2G1,AF2G1 · Pasador guía axial templado,brazo,J1,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF2G2,AF2G2,AF2G2 · Pasador guía axial templado,brazo,J1,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF2G3,AF2G3,AF2G3 · Pasador guía axial templado,brazo,J1,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF2G4,AF2G4,AF2G4 · Pasador guía axial templado,brazo,J1,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF2G5,AF2G5,AF2G5 · Pasador guía axial templado,brazo,J1,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF2G6,AF2G6,AF2G6 · Pasador guía axial templado,brazo,J1,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF2T,AF2T,AF2T · Guarda de polvo y tapa de revisión,brazo,J1,Al 6061-T6,Envolvente seca con tapa; estanqueidad por calificar,0.0,envolvente de cálculo
+AF2U1,AF2U1,AF2U1 · Espárrago M3 de plato fijo,brazo,J1,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF2U2,AF2U2,AF2U2 · Espárrago M3 de plato fijo,brazo,J1,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF2U3,AF2U3,AF2U3 · Espárrago M3 de plato fijo,brazo,J1,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF2U4,AF2U4,AF2U4 · Espárrago M3 de plato fijo,brazo,J1,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF2U5,AF2U5,AF2U5 · Espárrago M3 de plato fijo,brazo,J1,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF2U6,AF2U6,AF2U6 · Espárrago M3 de plato fijo,brazo,J1,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF2X,AF2X,AF2X · Pasacables para bobina y sensor de freno,brazo,J1,Conjunto,Empalme protegido y reserva de testigo de aplicación,0.008,envolvente de cálculo
+AF3C,AF3C,AF3C · Cubo estriado de arrastre del freno,brazo,J3,Acero,"Cubo chaveteado, seis guías axiales y retén cerca del árbol",0.0,envolvente de cálculo
+AF3K,AF3K,AF3K · Chaveta de seguridad del cubo,brazo,J3,Acero,Chaveta longitudinal ajustada de acero para servicio de emergencia,0.0,envolvente de cálculo
+AF3F,AF3F,AF3F · Plato fijo de reacción de discos,brazo,J2,Acero,Superficie rectificada y unión desmontable a la brida,0.0,envolvente de cálculo
+AF3D1,AF3D1,AF3D1 · Portaforro móvil estriado,brazo,J3,Acero,"Disco rectificado, guiado al cubo y libre para moverse axialmente",0.0,envolvente de cálculo
+AF3Z11,AF3Z11,AF3Z11 · Forro seco de fricción,brazo,J3,Conjunto,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",0.0039760782021996,envolvente de cálculo
+AF3Z12,AF3Z12,AF3Z12 · Forro seco de fricción,brazo,J3,Conjunto,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",0.0039760782021996,envolvente de cálculo
+AF3D2,AF3D2,AF3D2 · Portaforro móvil estriado,brazo,J3,Acero,"Disco rectificado, guiado al cubo y libre para moverse axialmente",0.0,envolvente de cálculo
+AF3Z21,AF3Z21,AF3Z21 · Forro seco de fricción,brazo,J3,Conjunto,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",0.0039760782021996,envolvente de cálculo
+AF3Z22,AF3Z22,AF3Z22 · Forro seco de fricción,brazo,J3,Conjunto,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",0.0039760782021996,envolvente de cálculo
+AF3E,AF3E,AF3E · Disco intermedio solidario a los pasadores,brazo,J2,Acero,Plato plano guiado axialmente; no gira con el árbol,0.0,envolvente de cálculo
+AF3A,AF3A,AF3A · Armadura axial móvil por muelles,brazo,J2,Acero,"Se aproxima al núcleo con 24 V; carrera útil de liberación 0,25 mm",0.0,envolvente de cálculo
+AF3N,AF3N,AF3N · Núcleo anular de electroimán 24 V,brazo,J2,Acero,"Acero magnético, polos axiales y fondo de flujo; especificación de diseño",0.0,envolvente de cálculo
+AF3B,AF3B,AF3B · Bobina anular de liberación,brazo,J2,Conjunto,Bobinado sobre carrete aislante con factor de llenado representativo,0.0818592489925696,envolvente de cálculo
+AF3M1,AF3M1,AF3M1 · Paquete precargado de muelles de platillo,brazo,J2,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.000649709449114,envolvente de cálculo
+AF3M2,AF3M2,AF3M2 · Paquete precargado de muelles de platillo,brazo,J2,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.000649709449114,envolvente de cálculo
+AF3M3,AF3M3,AF3M3 · Paquete precargado de muelles de platillo,brazo,J2,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.000649709449114,envolvente de cálculo
+AF3M4,AF3M4,AF3M4 · Paquete precargado de muelles de platillo,brazo,J2,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.000649709449114,envolvente de cálculo
+AF3M5,AF3M5,AF3M5 · Paquete precargado de muelles de platillo,brazo,J2,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.000649709449114,envolvente de cálculo
+AF3M6,AF3M6,AF3M6 · Paquete precargado de muelles de platillo,brazo,J2,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.000649709449114,envolvente de cálculo
+AF3G1,AF3G1,AF3G1 · Pasador guía axial templado,brazo,J2,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF3G2,AF3G2,AF3G2 · Pasador guía axial templado,brazo,J2,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF3G3,AF3G3,AF3G3 · Pasador guía axial templado,brazo,J2,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF3G4,AF3G4,AF3G4 · Pasador guía axial templado,brazo,J2,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF3G5,AF3G5,AF3G5 · Pasador guía axial templado,brazo,J2,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF3G6,AF3G6,AF3G6 · Pasador guía axial templado,brazo,J2,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF3T,AF3T,AF3T · Guarda de polvo y tapa de revisión,brazo,J2,Al 6061-T6,Envolvente seca con tapa; estanqueidad por calificar,0.0,envolvente de cálculo
+AF3U1,AF3U1,AF3U1 · Espárrago M3 de plato fijo,brazo,J2,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF3U2,AF3U2,AF3U2 · Espárrago M3 de plato fijo,brazo,J2,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF3U3,AF3U3,AF3U3 · Espárrago M3 de plato fijo,brazo,J2,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF3U4,AF3U4,AF3U4 · Espárrago M3 de plato fijo,brazo,J2,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF3U5,AF3U5,AF3U5 · Espárrago M3 de plato fijo,brazo,J2,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF3U6,AF3U6,AF3U6 · Espárrago M3 de plato fijo,brazo,J2,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF3X,AF3X,AF3X · Pasacables para bobina y sensor de freno,brazo,J2,Conjunto,Empalme protegido y reserva de testigo de aplicación,0.008,envolvente de cálculo
+AF5C,AF5C,AF5C · Cubo estriado de arrastre del freno,brazo,J5,Acero,"Cubo chaveteado, seis guías axiales y retén cerca del árbol",0.0,envolvente de cálculo
+AF5K,AF5K,AF5K · Chaveta de seguridad del cubo,brazo,J5,Acero,Chaveta longitudinal ajustada de acero para servicio de emergencia,0.0,envolvente de cálculo
+AF5F,AF5F,AF5F · Plato fijo de reacción de discos,brazo,J4,Acero,Superficie rectificada y unión desmontable a la brida,0.0,envolvente de cálculo
+AF5D1,AF5D1,AF5D1 · Portaforro móvil estriado,brazo,J5,Acero,"Disco rectificado, guiado al cubo y libre para moverse axialmente",0.0,envolvente de cálculo
+AF5Z11,AF5Z11,AF5Z11 · Forro seco de fricción,brazo,J5,Conjunto,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",0.0012405363990863,envolvente de cálculo
+AF5Z12,AF5Z12,AF5Z12 · Forro seco de fricción,brazo,J5,Conjunto,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",0.0012405363990863,envolvente de cálculo
+AF5D2,AF5D2,AF5D2 · Portaforro móvil estriado,brazo,J5,Acero,"Disco rectificado, guiado al cubo y libre para moverse axialmente",0.0,envolvente de cálculo
+AF5Z21,AF5Z21,AF5Z21 · Forro seco de fricción,brazo,J5,Conjunto,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",0.0012405363990863,envolvente de cálculo
+AF5Z22,AF5Z22,AF5Z22 · Forro seco de fricción,brazo,J5,Conjunto,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",0.0012405363990863,envolvente de cálculo
+AF5E,AF5E,AF5E · Disco intermedio solidario a los pasadores,brazo,J4,Acero,Plato plano guiado axialmente; no gira con el árbol,0.0,envolvente de cálculo
+AF5A,AF5A,AF5A · Armadura axial móvil por muelles,brazo,J4,Acero,"Se aproxima al núcleo con 24 V; carrera útil de liberación 0,25 mm",0.0,envolvente de cálculo
+AF5N,AF5N,AF5N · Núcleo anular de electroimán 24 V,brazo,J4,Acero,"Acero magnético, polos axiales y fondo de flujo; especificación de diseño",0.0,envolvente de cálculo
+AF5B,AF5B,AF5B · Bobina anular de liberación,brazo,J4,Conjunto,Bobinado sobre carrete aislante con factor de llenado representativo,0.0199671603436997,envolvente de cálculo
+AF5M1,AF5M1,AF5M1 · Paquete precargado de muelles de platillo,brazo,J4,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.0001597954374268,envolvente de cálculo
+AF5M2,AF5M2,AF5M2 · Paquete precargado de muelles de platillo,brazo,J4,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.0001597954374268,envolvente de cálculo
+AF5M3,AF5M3,AF5M3 · Paquete precargado de muelles de platillo,brazo,J4,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.0001597954374268,envolvente de cálculo
+AF5M4,AF5M4,AF5M4 · Paquete precargado de muelles de platillo,brazo,J4,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.0001597954374268,envolvente de cálculo
+AF5M5,AF5M5,AF5M5 · Paquete precargado de muelles de platillo,brazo,J4,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.0001597954374268,envolvente de cálculo
+AF5M6,AF5M6,AF5M6 · Paquete precargado de muelles de platillo,brazo,J4,Acero,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",0.0001597954374268,envolvente de cálculo
+AF5G1,AF5G1,AF5G1 · Pasador guía axial templado,brazo,J4,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF5G2,AF5G2,AF5G2 · Pasador guía axial templado,brazo,J4,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF5G3,AF5G3,AF5G3 · Pasador guía axial templado,brazo,J4,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF5G4,AF5G4,AF5G4 · Pasador guía axial templado,brazo,J4,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF5G5,AF5G5,AF5G5 · Pasador guía axial templado,brazo,J4,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF5G6,AF5G6,AF5G6 · Pasador guía axial templado,brazo,J4,Acero,Ajuste en el plato fijo y holgura deslizante en armadura,0.0,envolvente de cálculo
+AF5T,AF5T,AF5T · Guarda de polvo y tapa de revisión,brazo,J4,Al 6061-T6,Envolvente seca con tapa; estanqueidad por calificar,0.0,envolvente de cálculo
+AF5U1,AF5U1,AF5U1 · Espárrago M3 de plato fijo,brazo,J4,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF5U2,AF5U2,AF5U2 · Espárrago M3 de plato fijo,brazo,J4,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF5U3,AF5U3,AF5U3 · Espárrago M3 de plato fijo,brazo,J4,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF5U4,AF5U4,AF5U4 · Espárrago M3 de plato fijo,brazo,J4,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF5U5,AF5U5,AF5U5 · Espárrago M3 de plato fijo,brazo,J4,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF5U6,AF5U6,AF5U6 · Espárrago M3 de plato fijo,brazo,J4,Acero,Con precarga y control de aflojamiento; diámetro nominal,0.0,envolvente de cálculo
+AF5X,AF5X,AF5X · Pasacables para bobina y sensor de freno,brazo,J4,Conjunto,Empalme protegido y reserva de testigo de aplicación,0.008,envolvente de cálculo
+FA1L,FA1L,FA1L · Forro de fricción de J1,casco,Estructura,Forro de freno seco,Cara seca protegida; la dispersión de fricción requiere ensayo,0.0001438088090612,envolvente de cálculo
+FA1R,FA1R,FA1R · Forro de fricción de J1,casco,Estructura,Forro de freno seco,Cara seca protegida; la dispersión de fricción requiere ensayo,0.0001438088090612,envolvente de cálculo
+FA1E,FA1E,FA1E · Bobina de liberación 24 V y armadura J1,casco,Estructura,Conjunto,"Envolvente de electroliberación, precarga 120 N",0.025,envolvente de cálculo
+FA1C,FA1C,FA1C · Soporte y puente fijo del freno J1,casco,Estructura,Acero,Ménsula desmontable con reacción al estator,0.0,envolvente de cálculo
+FA4L,FA4L,FA4L · Forro de fricción de J4,brazo,J3,Forro de freno seco,Cara seca protegida; la dispersión de fricción requiere ensayo,7.83877716926e-05,envolvente de cálculo
+FA4R,FA4R,FA4R · Forro de fricción de J4,brazo,J3,Forro de freno seco,Cara seca protegida; la dispersión de fricción requiere ensayo,7.83877716926e-05,envolvente de cálculo
+FA4E,FA4E,FA4E · Bobina de liberación 24 V y armadura J4,brazo,J3,Conjunto,"Envolvente de electroliberación, precarga 278 N",0.025,envolvente de cálculo
+FA4C,FA4C,FA4C · Soporte y puente fijo del freno J4,brazo,J3,Acero,Ménsula desmontable con reacción al estator,0.0,envolvente de cálculo
+FA6L,FA6L,FA6L · Forro de fricción de J6,brazo,J5,Forro de freno seco,Cara seca protegida; la dispersión de fricción requiere ensayo,7.08034905421e-05,envolvente de cálculo
+FA6R,FA6R,FA6R · Forro de fricción de J6,brazo,J5,Forro de freno seco,Cara seca protegida; la dispersión de fricción requiere ensayo,7.08034905421e-05,envolvente de cálculo
+FA6E,FA6E,FA6E · Bobina de liberación 24 V y armadura J6,brazo,J5,Conjunto,"Envolvente de electroliberación, precarga 145 N",0.025,envolvente de cálculo
+FA6C,FA6C,FA6C · Soporte y puente fijo del freno J6,brazo,J5,Acero,Ménsula desmontable con reacción al estator,0.0,envolvente de cálculo
+PS01,PS01,PS01 · Disco de 12 índices con cubo pasante,pinza,Fijación,Acero inoxidable 17-4PH H1025,"Escariar 12 alojamientos Ø2,75 sobre círculo primitivo Ø14,5 y pasador de cubo Ø2,4",0.0070834251687688,envolvente de cálculo
+PS02,PS02,PS02 · Pasador de arrastre de cubo y husillo,pinza,Fijación,Acero inoxidable 17-4PH H1025,"Asegurar axialmente dentro del diámetro del cubo, orificio en el tramo liso",0.0003987359661419,envolvente de cálculo
+PS041,PS041,"PS041 · Tornillo pasante M2,5 de la ménsula",pinza,Fijación,Acero,"Fijación a travesaño PI09, rosca nominal omitida",0.0,envolvente de cálculo
+PS042,PS042,"PS042 · Tornillo pasante M2,5 de la ménsula",pinza,Fijación,Acero,"Fijación a travesaño PI09, rosca nominal omitida",0.0,envolvente de cálculo
+PS05,PS05,PS05 · Casquillo guía del pestillo axial,pinza,Fijación,Bronce CuSn12,"Montaje en la ménsula, escariar Ø2,66",0.0006514601053901,envolvente de cálculo
+PS121,PS121,PS121 · Tornillo M2 de la abrazadera,pinza,Fijación,Acero,Montaje lateral de abrazadera a la ménsula,0.0,envolvente de cálculo
+PS122,PS122,PS122 · Tornillo M2 de la abrazadera,pinza,Fijación,Acero,Montaje lateral de abrazadera a la ménsula,0.0,envolvente de cálculo
+PS03,PS03,PS03 · Ménsula y apoyo del casquillo del pasador,pinza,Fijación,Al 6061-T6,Fresar de bloque o chapa plegada con escuadra atornillada,0.0,envolvente de cálculo
+PS06,PS06,"PS06 · Kendrion H1686-R, envolvente 24 V y resorte de retorno",pinza,Fijación,Conjunto,"Liberación eléctrica 4 mm nominal, representar cuerpo por ficha",0.048,envolvente de cálculo
+PS07,PS07,PS07 · Abrazadera desmontable del solenoide,pinza,Fijación,Al 6061-T6,"Fleje de aluminio con ajuste desde el lateral, fijación solidaria a PS03",0.0,envolvente de cálculo
+PS08,PS08,PS08 · Pestillo axial y cruceta de accionamiento,pinza,Fijación,Acero inoxidable 17-4PH H1025,"Ø2,5 rectificado, 2,35 mm de entrada nominal. Retirar 3,1 mm antes de mover las mordazas",0.002243247484307,envolvente de cálculo
+PS09,PS09,PS09 · Émbolo del solenoide con retorno integrado,pinza,Fijación,Conjunto,Movimiento de tracción en +Y. Sin energía presiona el pestillo hacia el disco,0.014,envolvente de cálculo
+PS10,PS10,PS10 · Detector de posición insertada,pinza,Fijación,Conjunto,Reserva de sensor sin contacto. Inhibir el permiso de elevación sin confirmación,0.003,envolvente de cálculo
+PS11,PS11,PS11 · Detector de posición retirada,pinza,Fijación,Conjunto,Reserva de sensor sin contacto. Liberar solo con apoyo confirmado,0.003,envolvente de cálculo
+NV02,NV02,NV02 · Bandeja extraíble y disipadora frontal,sensores,Soportes y sensores,Al 6061-T6,Puente térmico al mamparo y ranura para Ethernet y alimentación.,0.0,envolvente de cálculo
+NV031,NV031,NV031 · Tornillo M4 del registro de sensores,sensores,Soportes y sensores,Acero,Extraíble desde delante tras desconectar las dos señales,0.0,envolvente de cálculo
+NV041,NV041,NV041 · Nervio vertical portabandeja,sensores,Soportes y sensores,Al 6061-T6,Apoyo local de chapa plegada,0.0,envolvente de cálculo
+NV032,NV032,NV032 · Tornillo M4 del registro de sensores,sensores,Soportes y sensores,Acero,Extraíble desde delante tras desconectar las dos señales,0.0,envolvente de cálculo
+NV042,NV042,NV042 · Nervio vertical portabandeja,sensores,Soportes y sensores,Al 6061-T6,Apoyo local de chapa plegada,0.0,envolvente de cálculo
+NV03,NV03,NV03 · Pestaña de fijación del soporte frontal,sensores,Soportes y sensores,Al 6061-T6,Montaje al frente del casco con dos M4.,0.0,envolvente de cálculo
+NV051,NV051,NV051 · Bloque de apriete de cámara inclinada,sensores,Soportes y sensores,Al 6061-T6,Montura lateral separada del campo óptico.,0.0,envolvente de cálculo
+NV052,NV052,NV052 · Bloque de apriete de cámara inclinada,sensores,Soportes y sensores,Al 6061-T6,Montura lateral separada del campo óptico.,0.0,envolvente de cálculo
+NV06,NV06,"NV06 · Reserva USB-C, flexión de cable y prensaestopa",sensores,Soportes y sensores,Conjunto,Alojamiento posterior removible. Verificar curva de cable comprado.,0.012,envolvente de cálculo
+ETIS1,ETIS1,ETIS1 · Perno M6 de anclaje de apoyo,casco,Estructura,Acero,"Clase 8.8, refuerzo posterior del mamparo a comprobar.",0.0,envolvente de cálculo
+ETIS2,ETIS2,ETIS2 · Perno M6 de anclaje de apoyo,casco,Estructura,Acero,"Clase 8.8, refuerzo posterior del mamparo a comprobar.",0.0,envolvente de cálculo
+ETIB,ETIB,ETIB · Camisa fija y alas de la horquilla,casco,Estructura,Acero,Placa soldada con dos alas; asiento de eje Ø8.,0.0,envolvente de cálculo
+ETIE,ETIE,ETIE · Pasador fijo Ø8 de bisagra,casco,Estructura,Acero,Eje con retención axial en ambos extremos.,0.0,envolvente de cálculo
+ETIC,ETIC,ETIC · Brazo plegable de estabilización,apoyos,I,Acero,"42CrMo4+QT, perfil 14 × 16 × 2 mm y buje integrado.",0.0,envolvente de cálculo
+ETIT,ETIT,ETIT · Guía de husillo de nivelación y pie,apoyos,I,Acero,Casquillo ajustable; verificar arrastre y bloqueo axial.,0.0,envolvente de cálculo
+ETIP,ETIP,ETIP · Husillo y zapata antideslizante,apoyos,I,Acero,Rosca trapezoidal nominal y articulación de zapata por detallar.,0.0,envolvente de cálculo
+ETIF,ETIF,ETIF · Pasador Ø8 de bloqueo de posición desplegada,casco,Estructura,Acero,Inserción tras desplegar. Confirmar posición y contacto antes de liberar el manipulador.,0.0,envolvente de cálculo
+ETDS1,ETDS1,ETDS1 · Perno M6 de anclaje de apoyo,casco,Estructura,Acero,"Clase 8.8, refuerzo posterior del mamparo a comprobar.",0.0,envolvente de cálculo
+ETDS2,ETDS2,ETDS2 · Perno M6 de anclaje de apoyo,casco,Estructura,Acero,"Clase 8.8, refuerzo posterior del mamparo a comprobar.",0.0,envolvente de cálculo
+ETDB,ETDB,ETDB · Camisa fija y alas de la horquilla,casco,Estructura,Acero,Placa soldada con dos alas; asiento de eje Ø8.,0.0,envolvente de cálculo
+ETDE,ETDE,ETDE · Pasador fijo Ø8 de bisagra,casco,Estructura,Acero,Eje con retención axial en ambos extremos.,0.0,envolvente de cálculo
+ETDC,ETDC,ETDC · Brazo plegable de estabilización,apoyos,D,Acero,"42CrMo4+QT, perfil 14 × 16 × 2 mm y buje integrado.",0.0,envolvente de cálculo
+ETDT,ETDT,ETDT · Guía de husillo de nivelación y pie,apoyos,D,Acero,Casquillo ajustable; verificar arrastre y bloqueo axial.,0.0,envolvente de cálculo
+ETDP,ETDP,ETDP · Husillo y zapata antideslizante,apoyos,D,Acero,Rosca trapezoidal nominal y articulación de zapata por detallar.,0.0,envolvente de cálculo
+ETDF,ETDF,ETDF · Pasador Ø8 de bloqueo de posición desplegada,casco,Estructura,Acero,Inserción tras desplegar. Confirmar posición y contacto antes de liberar el manipulador.,0.0,envolvente de cálculo
+NV071,NV071,NV071 · Tornillo de fijación M3 del LiDAR,sensores,Soportes y sensores,Acero,Dos roscas diagonales del cuerpo Hokuyo.,0.0,envolvente de cálculo
+NV072,NV072,NV072 · Tornillo de fijación M3 del LiDAR,sensores,Soportes y sensores,Acero,Dos roscas diagonales del cuerpo Hokuyo.,0.0,envolvente de cálculo
+FOIP1,FOIP1,FOIP1 · Separador de acero de apoyo del contraplato,orugas,Freno I,Acero,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",0.0,envolvente de cálculo
+FOIT1,FOIT1,FOIT1 · DamenCNC 2798 · tornillo de cabeza baja M6 × 30,orugas,Freno I,Acero,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",0.0,envolvente de cálculo
+FOIP2,FOIP2,FOIP2 · Separador de acero de apoyo del contraplato,orugas,Freno I,Acero,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",0.0,envolvente de cálculo
+FOIT2,FOIT2,FOIT2 · DamenCNC 2798 · tornillo de cabeza baja M6 × 30,orugas,Freno I,Acero,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",0.0,envolvente de cálculo
+FOIP3,FOIP3,FOIP3 · Separador de acero de apoyo del contraplato,orugas,Freno I,Acero,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",0.0,envolvente de cálculo
+FOIT3,FOIT3,FOIT3 · DamenCNC 2798 · tornillo de cabeza baja M6 × 30,orugas,Freno I,Acero,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",0.0,envolvente de cálculo
+FOIP4,FOIP4,FOIP4 · Separador de acero de apoyo del contraplato,orugas,Freno I,Acero,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",0.0,envolvente de cálculo
+FOIT4,FOIT4,FOIT4 · DamenCNC 2798 · tornillo de cabeza baja M6 × 30,orugas,Freno I,Acero,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",0.0,envolvente de cálculo
+FOIA,FOIA,FOIA · Contraplato fijo y superficie de fricción del freno,orugas,Freno I,Acero,"S235JR, Rz6, planitud <0,06 mm, batimiento axial ≤0,03 mm. Taladros M4 PCD 72 mm.",0.0,envolvente de cálculo
+FOIC,FOIC,FOIC · Chaveta comercial 3 × 3 × 18 del cubo,orugas,Freno I,Acero,"DIN 6885 A, ancho nominal 3 mm, fijación axial separada.",0.0,envolvente de cálculo
+FOIR,FOIR,FOIR · American Ring DIN471-010 para eje Ø10,orugas,Freno I,Acero,"Acero de resorte, geometría de integración a partir de ficha comercial.",0.0,envolvente de cálculo
+FOID,FOID,FOID · Kendrion BFK458-06N · Rotor y placa de armadura,orugas,Freno I,Conjunto,"STEP original Kendrion, 24 V DC, módulo normal, talla 06.",0.145,envolvente de cálculo
+FOIE,FOIE,"FOIE · Kendrion BFK458-06N · Estator, tornillería suministrada y cable",orugas,Freno I,Conjunto,"STEP original Kendrion, 24 V DC, módulo normal, talla 06.",0.555,envolvente de cálculo
+FOIH,FOIH,FOIH · Kendrion BFK458-06N · Cubo de freno Ø10 H7,orugas,Freno I,Conjunto,"STEP original Kendrion, 24 V DC, módulo normal, talla 06.",0.05,envolvente de cálculo
+FODP1,FODP1,FODP1 · Separador de acero de apoyo del contraplato,orugas,Freno D,Acero,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",0.0,envolvente de cálculo
+FODT1,FODT1,FODT1 · DamenCNC 2798 · tornillo de cabeza baja M6 × 30,orugas,Freno D,Acero,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",0.0,envolvente de cálculo
+FODP2,FODP2,FODP2 · Separador de acero de apoyo del contraplato,orugas,Freno D,Acero,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",0.0,envolvente de cálculo
+FODT2,FODT2,FODT2 · DamenCNC 2798 · tornillo de cabeza baja M6 × 30,orugas,Freno D,Acero,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",0.0,envolvente de cálculo
+FODP3,FODP3,FODP3 · Separador de acero de apoyo del contraplato,orugas,Freno D,Acero,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",0.0,envolvente de cálculo
+FODT3,FODT3,FODT3 · DamenCNC 2798 · tornillo de cabeza baja M6 × 30,orugas,Freno D,Acero,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",0.0,envolvente de cálculo
+FODP4,FODP4,FODP4 · Separador de acero de apoyo del contraplato,orugas,Freno D,Acero,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",0.0,envolvente de cálculo
+FODT4,FODT4,FODT4 · DamenCNC 2798 · tornillo de cabeza baja M6 × 30,orugas,Freno D,Acero,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",0.0,envolvente de cálculo
+FODA,FODA,FODA · Contraplato fijo y superficie de fricción del freno,orugas,Freno D,Acero,"S235JR, Rz6, planitud <0,06 mm, batimiento axial ≤0,03 mm. Taladros M4 PCD 72 mm.",0.0,envolvente de cálculo
+FODC,FODC,FODC · Chaveta comercial 3 × 3 × 18 del cubo,orugas,Freno D,Acero,"DIN 6885 A, ancho nominal 3 mm, fijación axial separada.",0.0,envolvente de cálculo
+FODR,FODR,FODR · American Ring DIN471-010 para eje Ø10,orugas,Freno D,Acero,"Acero de resorte, geometría de integración a partir de ficha comercial.",0.0,envolvente de cálculo
+FODD,FODD,FODD · Kendrion BFK458-06N · Rotor y placa de armadura,orugas,Freno D,Conjunto,"STEP original Kendrion, 24 V DC, módulo normal, talla 06.",0.145,envolvente de cálculo
+FODE,FODE,"FODE · Kendrion BFK458-06N · Estator, tornillería suministrada y cable",orugas,Freno D,Conjunto,"STEP original Kendrion, 24 V DC, módulo normal, talla 06.",0.555,envolvente de cálculo
+FODH,FODH,FODH · Kendrion BFK458-06N · Cubo de freno Ø10 H7,orugas,Freno D,Conjunto,"STEP original Kendrion, 24 V DC, módulo normal, talla 06.",0.05,envolvente de cálculo
+R7TDA,R7TDA,R7TDA · DamenCNC 2798 M6 × 30 de retención del asiento,brazo,J6,Acero,ISO 7380-1 clase 10.9. Original STEP sin modificar.,0.0,envolvente de cálculo
+R7ADA,R7ADA,R7ADA · Aro plano de asiento axial del portacarga,brazo,J6,Acero inoxidable 17-4PH H1150,"Rectificar cara portante y ajustar coplanaridad ≤0,05 mm. Ø15/10,8 × 3,6.",0.0023897693191998,envolvente de cálculo
+R7TDB,R7TDB,R7TDB · DamenCNC 2798 M6 × 30 de retención del asiento,brazo,J6,Acero,ISO 7380-1 clase 10.9. Original STEP sin modificar.,0.0,envolvente de cálculo
+R7ADB,R7ADB,R7ADB · Aro plano de asiento axial del portacarga,brazo,J6,Acero inoxidable 17-4PH H1150,"Rectificar cara portante y ajustar coplanaridad ≤0,05 mm. Ø15/10,8 × 3,6.",0.0023897693191998,envolvente de cálculo
+R7TIA,R7TIA,R7TIA · DamenCNC 2798 M6 × 30 de retención del asiento,brazo,J6,Acero,ISO 7380-1 clase 10.9. Original STEP sin modificar.,0.0,envolvente de cálculo
+R7AIA,R7AIA,R7AIA · Aro plano de asiento axial del portacarga,brazo,J6,Acero inoxidable 17-4PH H1150,"Rectificar cara portante y ajustar coplanaridad ≤0,05 mm. Ø15/10,8 × 3,6.",0.0023897693191998,envolvente de cálculo
+R7TIB,R7TIB,R7TIB · DamenCNC 2798 M6 × 30 de retención del asiento,brazo,J6,Acero,ISO 7380-1 clase 10.9. Original STEP sin modificar.,0.0,envolvente de cálculo
+R7AIB,R7AIB,R7AIB · Aro plano de asiento axial del portacarga,brazo,J6,Acero inoxidable 17-4PH H1150,"Rectificar cara portante y ajustar coplanaridad ≤0,05 mm. Ø15/10,8 × 3,6.",0.0023897693191998,envolvente de cálculo
+CL11,CL11,CL11 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL12,CL12,CL12 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL13,CL13,CL13 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL14,CL14,CL14 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL21,CL21,CL21 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL22,CL22,CL22 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL23,CL23,CL23 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL24,CL24,CL24 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL31,CL31,CL31 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL32,CL32,CL32 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL33,CL33,CL33 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL34,CL34,CL34 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL41,CL41,CL41 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL42,CL42,CL42 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL43,CL43,CL43 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+CL44,CL44,CL44 · Lithium Werks ANR26650M1B 300832-001,potencia,Celdas y bandeja,Conjunto,https://lithiumwerks.com/products/lithium-ion-26650-cells/,0.076,envolvente de cálculo
+EQ01,EQ01,EQ01 · Bandeja aislada de batería 8S2P,potencia,Celdas y bandeja,Conjunto,Carcasa propuesta y patines R07,0.142,envolvente de cálculo
+BT90,BT90,BT90 · Cubierta aislante desmontable,potencia,Celdas y bandeja,Conjunto,Cubierta propuesta,0.07,envolvente de cálculo
+BP11,BP11,BP11 · Pletina de pareja en paralelo,potencia,Celdas y bandeja,Conjunto,Resguardo de terminales a cualificar,0.003,envolvente de cálculo
+BP12,BP12,BP12 · Pletina de pareja en paralelo,potencia,Celdas y bandeja,Conjunto,Resguardo de terminales a cualificar,0.003,envolvente de cálculo
+BP21,BP21,BP21 · Pletina de pareja en paralelo,potencia,Celdas y bandeja,Conjunto,Resguardo de terminales a cualificar,0.003,envolvente de cálculo
+BP22,BP22,BP22 · Pletina de pareja en paralelo,potencia,Celdas y bandeja,Conjunto,Resguardo de terminales a cualificar,0.003,envolvente de cálculo
+BP31,BP31,BP31 · Pletina de pareja en paralelo,potencia,Celdas y bandeja,Conjunto,Resguardo de terminales a cualificar,0.003,envolvente de cálculo
+BP32,BP32,BP32 · Pletina de pareja en paralelo,potencia,Celdas y bandeja,Conjunto,Resguardo de terminales a cualificar,0.003,envolvente de cálculo
+BP41,BP41,BP41 · Pletina de pareja en paralelo,potencia,Celdas y bandeja,Conjunto,Resguardo de terminales a cualificar,0.003,envolvente de cálculo
+BP42,BP42,BP42 · Pletina de pareja en paralelo,potencia,Celdas y bandeja,Conjunto,Resguardo de terminales a cualificar,0.003,envolvente de cálculo
+BM01,BM01,"BM01 · JBD SP14S004 40 A, LFP 8S",potencia,BMS y protecciones,Conjunto,https://www.jbd-bms.com/products/sp14s004,0.068,envolvente de cálculo
+BM02,BM02,BM02 · Guía aislante del BMS,potencia,BMS y protecciones,Conjunto,Montaje de la tarjeta,0.006,envolvente de cálculo
+FU03,FU03,FU03 · Apoyo aislante del fusible,potencia,BMS y protecciones,Conjunto,Aislamiento del borne y bandeja,0.008,envolvente de cálculo
+EQ02,EQ02,"EQ02 · Blue Sea 5191, terminal M8 y cubierta",potencia,BMS y protecciones,Conjunto,https://www.bluesea.com/products/5191/MRBF_Terminal_Fuse_Block,0.043,envolvente de cálculo
+FU01,FU01,FU01 · Blue Sea 5175 MRBF 30 A,potencia,BMS y protecciones,Conjunto,https://www.bluesea.com/products/5175/MRBF_Terminal_Fuse_-_30A,0.03,envolvente de cálculo
+FU02,FU02,FU02 · Capuchón aislante 5191,potencia,BMS y protecciones,Conjunto,https://www.bluesea.com/products/5191/MRBF_Terminal_Fuse_Block,0.012,envolvente de cálculo
+EQ03,EQ03,EQ03 · Omron G9KB-1A DC24,potencia,BMS y protecciones,Conjunto,https://components.omron.com/us-en/ds_related_pdf/K340-E1.pdf,0.13,envolvente de cálculo
+KP02,KP02,KP02 · Soporte de relé CC,potencia,BMS y protecciones,Conjunto,Reserva de soporte y terminales independientes,0.019,envolvente de cálculo
+RP01,RP01,RP01 · Vishay Dale RH025 47 ohm 1 %,potencia,BMS y protecciones,Conjunto,https://www.vishay.com/docs/30201/rhnh.pdf,0.016,envolvente de cálculo
+RP02,RP02,RP02 · Placa de disipación de precarga,potencia,BMS y protecciones,Conjunto,Soporte de aluminio a verificar térmicamente,0.004,envolvente de cálculo
+FR01,FR01,FR01 · Littelfuse MINI 997 y FHM 0FHM0001SXJ · 15 A,potencia,BMS y protecciones,Conjunto,https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/997,0.025,envolvente de cálculo
+FR02,FR02,FR02 · Littelfuse MINI 997 y FHM 0FHM0001SXJ · 5 A,potencia,BMS y protecciones,Conjunto,https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/997,0.025,envolvente de cálculo
+U1,U1,U1 · Cincon CHB500W-24S24N,termico,Conversión,Conjunto,https://www.cincon.com/productdownload/Datasheet-CHB500W-series.pdf,0.12,envolvente de cálculo
+U3,U3,U3 · Raspberry Pi 5 8 GB y Active Cooler,control,Interfaces y procesadores,Conjunto,https://www.raspberrypi.com/products/raspberry-pi-5/,0.09,envolvente de cálculo
+U4,U4,U4 · PJRC Teensy 4.1,control,Interfaces y procesadores,Conjunto,https://www.pjrc.com/store/teensy41.html,0.015,envolvente de cálculo
+U5,U5,U5 · PEAK PCAN-USB opto IPEH-002022,control,Interfaces y procesadores,Conjunto,https://www.peak-system.com/produktcd/Pdf/English/PCAN-USB_UserMan_eng.pdf,0.084,envolvente de cálculo
+K0,K0,K0 · Pilz PNOZ s3 750103,potencia,BMS y protecciones,Conjunto,https://www.pilz.com/en-INT/eshop/product/750103,0.18,envolvente de cálculo
+U2,U2,U2 · Mean Well DDR-30G-5,control,Interfaces y procesadores,Conjunto,https://www.meanwell.com/Upload/PDF/DDR-30/DDR-30-SPEC.PDF,0.19,envolvente de cálculo
+K2,K2,K2 · Omron G9KB-1A DC24,potencia,BMS y protecciones,Conjunto,https://components.omron.com/us-en/ds_related_pdf/K340-E1.pdf,0.13,envolvente de cálculo
+U6,U6,U6 · Pololu G2 24v13 2992,control,Interfaces y procesadores,Conjunto,https://www.pololu.com/product/2992,0.01,envolvente de cálculo
+U7,U7,U7 · Pololu G2 24v13 2992 × 5,control,Interfaces y procesadores,Conjunto,https://www.pololu.com/product/2992,0.057,envolvente de cálculo
+X1,X1,X1 · Anderson SB50 992G1 gris con contactos por calibre,potencia,BMS y protecciones,Conjunto,https://www.andersonpower.com/content/dam/app/ecommerce/product-pdfs/SB50/111923s1.pdf,0.033,envolvente de cálculo
+F4,F4,F4 · Littelfuse MINI 997 3 A con FHM 0FHM0001SXJ,potencia,BMS y protecciones,Conjunto,https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/997,0.025,envolvente de cálculo
+X2,X2,X2 · WAGO 221-415 × 2 por ramal con portador 221-500,control,Interfaces y procesadores,Conjunto,https://www.wago.com/global/installation-terminal-blocks-and-connectors/compact-splicing-connector/p/221-415,0.034,envolvente de cálculo
+X3,X3,X3 · Blue Sea Systems 2300 Common BusBar 150 A,potencia,BMS y protecciones,Conjunto,https://www.bluesea.com/products/2300/Common_150A_BusBar_-_10_Gang,0.14,envolvente de cálculo
+QF3,QF3,QF3 · E-T-A ESX10-TB-101-DC24V-4A,potencia,BMS y protecciones,Conjunto,https://www.e-t-a.com/fileadmin/user_upload/Ordnerstruktur/pdf-Data/Products/Elek_Ueberstromschutz/DC/2_en/D_ESX10-T_DC24V_en.pdf,0.065,envolvente de cálculo
+PC01,PC043,PC01 · Portadora PC01 E03 con taladros de KiCad,control,Portadora,Conjunto,Portadora E02 según notas de aplicación de Cincon,0.035,envolvente de cálculo
+W01,W01,W01 · eje de servicio del arnés 6 mm²,control,Arnés,Ruta de servicio,Tendido CAD,,eje del arnés
+W02,W02,W02 · eje de servicio del arnés 4 mm²,control,Arnés,Ruta de servicio,Tendido CAD,,eje del arnés
+W03,W03,W03 · eje de servicio del arnés 2.5 mm²,control,Arnés,Ruta de servicio,Tendido CAD,,eje del arnés
+W04,W04,W04 · eje de servicio del arnés 1 mm²,control,Arnés,Ruta de servicio,Tendido CAD,,eje del arnés
+W05,W05,W05 · eje de servicio del arnés 1.5 mm²,control,Arnés,Ruta de servicio,Tendido CAD,,eje del arnés
+W06,W06,W06 · eje de servicio del arnés 0.75 mm²,control,Arnés,Ruta de servicio,Tendido CAD,,eje del arnés
+TH04,TH04,TH04 · Cartucho frontal con rebaje y placa conductora,termico,Interfaz de gabinete,Al 6061-T6,"Fresado en dos caras, placa residual 4 mm",0.1465556656993762,envolvente de cálculo
+TH05,TH05,TH05 · Junta de contorno en ranura,termico,Interfaz de gabinete,"Fluorosilicona, cualificación pendiente","Corte de junta, ranura de 0,65 mm",0.002,envolvente de cálculo
+TH51,TH51,TH51 · Tornillo M4 del cartucho,termico,Interfaz de gabinete,Acero inox.,Compra,0.003,envolvente de cálculo
+TH52,TH52,TH52 · Tornillo M4 del cartucho,termico,Interfaz de gabinete,Acero inox.,Compra,0.003,envolvente de cálculo
+TH53,TH53,TH53 · Tornillo M4 del cartucho,termico,Interfaz de gabinete,Acero inox.,Compra,0.003,envolvente de cálculo
+TH54,TH54,TH54 · Tornillo M4 del cartucho,termico,Interfaz de gabinete,Acero inox.,Compra,0.003,envolvente de cálculo
+TH01,TH01,TH01 · Interfaz térmica Cincon PH01,termico,Interfaz de gabinete,Interfaz PH01,https://www.cincon.com/_i/assets/upload/files/Datasheet-HS-LBQBHBFB.pdf#page=13,0.0019,envolvente de cálculo
+TH02,TH02,TH02 · Interfaz térmica Cincon PH01,termico,Interfaz de gabinete,Interfaz PH01,https://www.cincon.com/_i/assets/upload/files/Datasheet-HS-LBQBHBFB.pdf#page=13,0.0019,envolvente de cálculo
+HS01,HS01,"HS01 · Cincon HBL210 (M-C308), G6620400201",termico,Disipador,Aluminio 6063 anodizado,https://www.cincon.com/_i/assets/upload/files/Datasheet-HS-LBQBHBFB.pdf#page=13,0.0729,envolvente de cálculo
+TH11,TH11,TH11 · M3×12 y arandela de sellado,termico,Interfaz de gabinete,Acero inox. y junta integrada,"Compra, propuesta de montaje",0.002,envolvente de cálculo
+TH12,TH12,TH12 · M3×12 y arandela de sellado,termico,Interfaz de gabinete,Acero inox. y junta integrada,"Compra, propuesta de montaje",0.002,envolvente de cálculo
+TH13,TH13,TH13 · M3×12 y arandela de sellado,termico,Interfaz de gabinete,Acero inox. y junta integrada,"Compra, propuesta de montaje",0.002,envolvente de cálculo
+TH14,TH14,TH14 · M3×12 y arandela de sellado,termico,Interfaz de gabinete,Acero inox. y junta integrada,"Compra, propuesta de montaje",0.002,envolvente de cálculo
+TH06,TH06,TH06 · Conducto longitudinal exterior,termico,Ventilación,Al 5052-H32,"Ducto de 1,50 mm, secciones plegadas y uniones continuas",0.0511140375,envolvente de cálculo
+FV01,FV01,FV01 · Sanyo Denki San Ace 40 9GA0424P3G001,termico,Ventilación,"Termoplástico y motor, envolvente",https://lv.mouser.com/datasheet/2/471/Sanyo_Denki_9GA0424P3G001_revD-3473252.pdf,0.053,envolvente de cálculo
+TH07,TH07,TH07 · Brida de ventilador 32 × 32,termico,Ventilación,Al 5052-H32,Taladrado y corte,0.0022507065456174,envolvente de cálculo
+TH08,TH08,TH08 · Protección de entrada Ø38,termico,Ventilación,Alambre inox.,Protección abierta representada por alambres,0.003,envolvente de cálculo
+TH09,TH09,TH09 · Rejilla de salida 58 × 19,termico,Ventilación,Alambre inox.,"Paso nominal 6 mm, marco adosado",0.01,envolvente de cálculo
+TH10,TH10,TH10 · Soporte inferior exterior,termico,Ventilación,Al 6061-T6,Plegado y fijado al frente,0.00672435,envolvente de cálculo
+TH21,TH21,TH21 · Tornillo M3 del ventilador,termico,Ventilación,Acero inox.,Compra,0.002,envolvente de cálculo
+TH22,TH22,TH22 · Tornillo M3 del ventilador,termico,Ventilación,Acero inox.,Compra,0.002,envolvente de cálculo
+TH23,TH23,TH23 · Tornillo M3 del ventilador,termico,Ventilación,Acero inox.,Compra,0.002,envolvente de cálculo
+TH24,TH24,TH24 · Tornillo M3 del ventilador,termico,Ventilación,Acero inox.,Compra,0.002,envolvente de cálculo

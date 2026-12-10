@@ -1,0 +1,24 @@
+La arquitectura es $15$--$48$--$48$--$6$, con ReLU en las capas
+ocultas y 3414 parámetros entrenables. Se entrenaron tres redes de
+900 episodios. Se eligió la de semilla 13 por sus 39 éxitos en
+40 casos de validación. El criterio convencional prioriza el
+avance al hito y comparte la misma máscara de acciones.
+
+\begin{table}[H]
+\centering
+\caption{Evaluación pareada de la política en 120 episodios reservados.}
+\label{tab:m26-evaluacion}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Método & Éxitos totales & Con interferencia & Acciones por éxito & Vetos de avance \\
+\midrule
+Double DQN & 117/120 & 52/55 & 55,06 & 115 \\
+Convencional & 119/120 & 54/55 & 54,97 & 291 \\
+\bottomrule
+\end{tabular}
+\notaFuente{Elaboración propia. Los vetos cuentan candidatos de avance bloqueados en los estados visitados.}
+\end{table}
+
+Las tres fallas de la política ocurrieron durante el traslado con
+interferencia. La diferencia de éxito fue de $-1{,}67$ puntos
+porcentuales frente al convencional.

@@ -1,0 +1,144 @@
+{
+  "revision": "AETHER-M07-R07-E04",
+  "centro_mm": [
+    174,
+    0,
+    99
+  ],
+  "mamparo_mm": 4,
+  "pad_mm": 0.25,
+  "hs": {
+    "modelo": "Cincon HBL210 (M-C308), G6620400201",
+    "longitud_mm": 60.7,
+    "ancho_mm": 58,
+    "altura_mm": 21,
+    "base_mm": 3,
+    "espesor_aleta_mm": 2,
+    "centros_aleta_mm": [
+      -28,
+      -19.5,
+      -11.7,
+      -3.9,
+      3.9,
+      11.7,
+      19.5,
+      28
+    ],
+    "patron_mm": [
+      50.8,
+      48.2
+    ],
+    "taladro_mm": 3.3,
+    "masa_kg": 0.0729,
+    "catalogo": "https://www.cincon.com/_i/assets/upload/files/Datasheet-HS-LBQBHBFB.pdf#page=13",
+    "curva": "https://www.cincon.com/productdownload/CHB500W-series-application-note.pdf#page=14"
+  },
+  "fan": {
+    "modelo": "Sanyo Denki San Ace 40 9GA0424P3G001",
+    "ancho_mm": 40,
+    "longitud_mm": 28,
+    "patron_mm": 32,
+    "taladro_mm": 3.5,
+    "diametro_aire_mm": 37.8,
+    "centro_normal_respecto_base_mm": 20.25,
+    "descarga_mm": -52,
+    "potencia_W": 5.28,
+    "tension_V": 24,
+    "corriente_A": 0.22,
+    "masa_kg": 0.053,
+    "velocidad_rpm": 16500,
+    "tolerancia_rpm": 2000,
+    "fuente": "https://products.sanyodenki.com/en/sanace/dc/dc-fan/9GA0424P3G001/",
+    "plano": "https://lv.mouser.com/datasheet/2/471/Sanyo_Denki_9GA0424P3G001_revD-3473252.pdf",
+    "curva_m3_min_Pa": [
+      [
+        0,
+        450
+      ],
+      [
+        0.1,
+        365
+      ],
+      [
+        0.2,
+        239
+      ],
+      [
+        0.25,
+        211
+      ],
+      [
+        0.3,
+        204
+      ],
+      [
+        0.35,
+        210
+      ],
+      [
+        0.4,
+        200
+      ],
+      [
+        0.45,
+        172
+      ],
+      [
+        0.5,
+        125
+      ],
+      [
+        0.55,
+        67
+      ],
+      [
+        0.6,
+        12
+      ],
+      [
+        0.61,
+        0
+      ]
+    ],
+    "fuente_curva": "https://publish.sanyodenki.com/library/books/San_Ace_J/book/pdf/0049.pdf",
+    "densidad_referencia_kg_m3": 1.184
+  },
+  "ducto": {
+    "estaciones_mm": [
+      -52,
+      -33.35,
+      -30.35,
+      30.35,
+      49
+    ],
+    "abertura_entrada_mm": 38,
+    "altura_libre_mm": 19,
+    "pared_mm": 1.5,
+    "factor_perdida_rejillas_entrada_y_salida": 1.4
+  },
+  "ensayo": {
+    "temperatura_ambiente_C": 40,
+    "presion_ambiente_Pa": 101325,
+    "potencia_salida_W": 402,
+    "rendimiento": 0.9,
+    "rendimiento_sensibilidad": 0.89,
+    "limite_carcasa_C": 95,
+    "conductividad_interfaz_W_mK": 1.5,
+    "conductividad_aluminio_W_mK": 167,
+    "h_panel_exterior_W_m2K": 6,
+    "h_panel_interior_W_m2K": 2.0,
+    "h_resto_gabinete_W_m2K": 4.5,
+    "area_resto_gabinete_m2": 0.21,
+    "perdidas_accesorias_internas_W": 8
+  },
+  "receso": {
+    "saliente_mm": 13,
+    "placa_mm": 4,
+    "ancho_mm": 90,
+    "alto_mm": 78,
+    "ventana_mm": [
+      64,
+      62
+    ]
+  }
+}

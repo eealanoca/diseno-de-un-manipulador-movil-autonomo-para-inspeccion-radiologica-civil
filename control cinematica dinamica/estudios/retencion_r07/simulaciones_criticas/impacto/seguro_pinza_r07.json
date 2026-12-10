@@ -1,0 +1,28 @@
+{
+  "principio": "Pasador axial en disco conectado al husillo por pasador transversal. Bloqueado y confirmado antes de elevar.",
+  "indices": 12,
+  "masa_objeto_kg": 2.0,
+  "par_comprobacion_Nm": 1.2,
+  "par_motor_detenido_extrapolado_husillo_Nm": 1.162088025,
+  "par_retroceso_sin_friccion_Nm": 0.03580986219567645,
+  "fuerza_tangencial_pasador_N": 165.51724137931035,
+  "fluencia_adoptada_MPa": 725.0,
+  "tensiones_MPa": {
+    "pasador_en_flexion_y_corte": 191.8523177654128,
+    "pista_en_seccion_neta": 68.06240195547375,
+    "pasador_cubo_doble_cortante": 76.57345769747111
+  },
+  "factor_fluencia_minimo": 3.7789483517550875,
+  "apertura_por_juego_enclavado_mm": 0.016464304457782276,
+  "paso_indice_luz_total_mm": 0.25,
+  "insercion_nominal_mm": 2.3500000000000014,
+  "carrera_retirada_mm": 3.1,
+  "condicion_liberacion": "Base detenida, herramienta en descarga apoyada, dos estados observados y autorización explícita. Alimentación y confirmación de retirada habilitan abrir.",
+  "retardo_enganche_s": null,
+  "nota_retardo": "El caso cargado inicia con pestillo mecánicamente insertado. La distancia de un paso no garantiza captura de un disco en giro.",
+  "fuentes": {
+    "solenoide": "https://www.kendrion.com/en/productfinder/group/product/linear-solenoids/h1686-r-f-24v-dc-100-ed",
+    "acero": "https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Custom%20630%20%2817-4%20PH%29.pdf#page=6",
+    "motor": "https://www.pololu.com/product/5703/specs"
+  }
+}

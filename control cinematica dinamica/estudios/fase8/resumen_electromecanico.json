@@ -1,0 +1,324 @@
+{
+  "revision": "AETHER-M07-R07",
+  "sha256_cad": "6ea93ee7afc2805cb5ac1a451ff03394d874a8914dc64a250adb5edc2bd2254e",
+  "sha256_urdf": "58b82bdb7dd2de9d363f4cf32599b76f1c4f05aaca4bfaaea8ddd67a8cb1937f",
+  "bus_V": 24.0,
+  "frenos": {
+    "J2": {
+      "I_frio_A": 3.453841609950703,
+      "I_caliente_A": 2.763073287960562,
+      "I_min_A": 2.2521925909230474,
+      "W_mantenimiento": 5.9682383019948135,
+      "pulso_s": 0.15,
+      "retardo_s": 0.04,
+      "rampa_s": 0.04
+    },
+    "J3": {
+      "I_frio_A": 3.854287014002959,
+      "I_caliente_A": 3.083429611202367,
+      "I_min_A": 2.2521925909230474,
+      "W_mantenimiento": 6.660207960197113,
+      "pulso_s": 0.15,
+      "retardo_s": 0.04,
+      "rampa_s": 0.04
+    },
+    "J5": {
+      "I_frio_A": 4.040595356472055,
+      "I_caliente_A": 3.2324762851776447,
+      "I_min_A": 2.436045047324929,
+      "W_mantenimiento": 6.982148775983712,
+      "pulso_s": 0.15,
+      "retardo_s": 0.03,
+      "rampa_s": 0.035
+    }
+  },
+  "envolventes_W": {
+    "reposo": 48.15555555555555,
+    "liberacion_brazo_frio": 320.5249310857728,
+    "liberacion_brazo_caliente": 266.0510559797293,
+    "pinza_bloqueo_y_desbloqueo": 136.1661505937312,
+    "arranque_auxiliares": 39.355555555555554,
+    "transito_envolvente": 324.90880454845524,
+    "brazo_mayor_traza": 84.90392236815649
+  },
+  "casos": {
+    "nominal": {
+      "duracion_s": 10.5935153816014,
+      "pico_bus_W": 84.90392236815649,
+      "energia_bus_Wh": 0.22308359548187043,
+      "regen_actuadores_pico_W": 1.7344415810497193,
+      "disipacion_bus_pico_W": 0.0,
+      "tension_bateria_min_V": 22.014324193549236,
+      "control_diagonal": {
+        "pd": {
+          "rms_deg": [
+            0.0035303701462851477,
+            4.7217507249069035,
+            13.28295375028092,
+            0.25013384875903166,
+            0.695844137920271,
+            0.002503886835436986
+          ],
+          "max_deg": [
+            0.009102621876120293,
+            7.771454038308711,
+            14.37577954327254,
+            0.2707969268258112,
+            1.5972098029183166,
+            0.005715037628753437
+          ],
+          "pasos_saturados": 0
+        },
+        "pd_ff": {
+          "rms_deg": [
+            0.0,
+            0.0006491526743877204,
+            0.0008960696445397602,
+            0.0,
+            0.0006434487441807848,
+            0.0
+          ],
+          "max_deg": [
+            0.0,
+            0.001850379823824357,
+            0.0019295744098233021,
+            0.0,
+            0.001506494885378169,
+            0.0
+          ],
+          "pasos_saturados": 0
+        },
+        "pd_ff_inercia": {
+          "rms_deg": [
+            0.0,
+            0.038457528737677486,
+            0.05120840567471088,
+            0.0,
+            0.037849141472202565,
+            0.0
+          ],
+          "max_deg": [
+            0.0,
+            0.09574225635973184,
+            0.08199691952499817,
+            0.0,
+            0.07465125273021032,
+            0.0
+          ],
+          "pasos_saturados": 0
+        }
+      }
+    },
+    "par_externo_j2": {
+      "duracion_s": 10.5935153816014,
+      "pico_bus_W": 84.90392236815649,
+      "energia_bus_Wh": 0.22311080453526838,
+      "regen_actuadores_pico_W": 1.548199173980625,
+      "disipacion_bus_pico_W": 0.0,
+      "tension_bateria_min_V": 22.014324193549236,
+      "control_diagonal": {
+        "pd": {
+          "rms_deg": [
+            0.0035303701462851477,
+            4.742334307812279,
+            13.28295375028092,
+            0.25013384875903166,
+            0.695844137920271,
+            0.002503886835436986
+          ],
+          "max_deg": [
+            0.009102621876120293,
+            7.771490921541637,
+            14.37577954327254,
+            0.2707969268258112,
+            1.5972098029183166,
+            0.005715037628753437
+          ],
+          "pasos_saturados": 0
+        },
+        "pd_ff": {
+          "rms_deg": [
+            0.0,
+            0.15083004158922603,
+            0.0008960696445397602,
+            0.0,
+            0.0006434487441807848,
+            0.0
+          ],
+          "max_deg": [
+            0.0,
+            0.5315542790516948,
+            0.0019295744098233021,
+            0.0,
+            0.001506494885378169,
+            0.0
+          ],
+          "pasos_saturados": 0
+        },
+        "pd_ff_inercia": {
+          "rms_deg": [
+            0.0,
+            0.13741370918907167,
+            0.05120840567471088,
+            0.0,
+            0.037849141472202565,
+            0.0
+          ],
+          "max_deg": [
+            0.0,
+            0.49436516791822693,
+            0.08199691952499817,
+            0.0,
+            0.07465125273021032,
+            0.0
+          ],
+          "pasos_saturados": 0
+        }
+      }
+    },
+    "orientacion": {
+      "duracion_s": 6.0,
+      "pico_bus_W": 77.45949459217282,
+      "energia_bus_Wh": 0.12253960630565669,
+      "regen_actuadores_pico_W": 0.0,
+      "disipacion_bus_pico_W": 0.0,
+      "tension_bateria_min_V": 22.048688885795496,
+      "control_diagonal": {
+        "pd": {
+          "rms_deg": [
+            0.12312017497357079,
+            5.862509562198868,
+            12.574874153560856,
+            8.777459915214656,
+            12.140070198157495,
+            0.3180748623736546
+          ],
+          "max_deg": [
+            0.18324239694243313,
+            6.227572410505503,
+            14.28532140981148,
+            12.49894690982205,
+            17.770278919138644,
+            0.6009880728245443
+          ],
+          "pasos_saturados": 0
+        },
+        "pd_ff": {
+          "rms_deg": [
+            0.0003532482779290247,
+            0.0001180029092195337,
+            0.0001491454752055441,
+            0.00047382453991827943,
+            0.00020932431860046197,
+            0.000353243367322779
+          ],
+          "max_deg": [
+            0.0005490614922319739,
+            0.00018301996781331742,
+            0.00022877411236510187,
+            0.000732082022235366,
+            0.00032028584263800284,
+            0.0005490571985785706
+          ],
+          "pasos_saturados": 0
+        },
+        "pd_ff_inercia": {
+          "rms_deg": [
+            0.035853196752028076,
+            0.011938002146619997,
+            0.014780004573044164,
+            0.04760163417203391,
+            0.02064420417623506,
+            0.03586655158918761
+          ],
+          "max_deg": [
+            0.05082841381263905,
+            0.01694305440148969,
+            0.021184566494381444,
+            0.06777632151434616,
+            0.02966187108664572,
+            0.05082820382768343
+          ],
+          "pasos_saturados": 0
+        }
+      }
+    }
+  },
+  "dimensionamiento": {
+    "potencia_bus_diseno_W": 389.8905654581463,
+    "corriente_bus_diseno_A": 16.245440227422762,
+    "corriente_bateria_diseno_A": 21.134445015549886,
+    "tension_bateria_diseno_V": 20.49789994860051,
+    "resistencia_limite_fuente_ohm": 0.11080032149338423,
+    "margen_ampere_espiras_caliente_min": 1.2268370383139096,
+    "bateria_ejemplo_Wh_utiles": 122.88000000000002,
+    "transito_cota_autonomia_min": 20.422715257660595,
+    "precarga_s": 0.6617572592280764,
+    "precarga_I_inicial_A": 0.5106382978723404,
+    "precarga_energia_final_J": 1.3536000000000001,
+    "precarga_R_pico_W": 12.25531914893617,
+    "ocupacion_CAN_fraccion": 0.532
+  },
+  "verificaciones": {
+    "tension_entrada_diseno": true,
+    "margen_ampere_espiras_con_24V": true,
+    "presupuesto_CAN": true,
+    "precarga_dentro_de_plazo": true
+  },
+  "supervisor": {
+    "nominal": {
+      "permiso_durante_ensayo": true,
+      "permiso_final": true,
+      "fallo_s": null,
+      "causa": null
+    },
+    "corte_energia": {
+      "permiso_durante_ensayo": true,
+      "permiso_final": false,
+      "fallo_s": 1.5,
+      "causa": "energia"
+    },
+    "perdida_can": {
+      "permiso_durante_ensayo": true,
+      "permiso_final": false,
+      "fallo_s": 1.549,
+      "causa": "can"
+    },
+    "freno_sin_confirmar": {
+      "permiso_durante_ensayo": false,
+      "permiso_final": false,
+      "fallo_s": 0.983,
+      "causa": "freno"
+    },
+    "precarga_fallida": {
+      "permiso_durante_ensayo": false,
+      "permiso_final": false,
+      "fallo_s": 1.1,
+      "causa": "precarga"
+    },
+    "pestillo_abierto": {
+      "permiso_durante_ensayo": false,
+      "permiso_final": false,
+      "fallo_s": 0.8320000000000001,
+      "causa": "pestillo"
+    },
+    "sin_par_sosten": {
+      "permiso_durante_ensayo": false,
+      "permiso_final": false,
+      "fallo_s": 0.8320000000000001,
+      "causa": "par_sosten"
+    },
+    "perdida_realimentacion": {
+      "permiso_durante_ensayo": true,
+      "permiso_final": false,
+      "fallo_s": 1.5,
+      "causa": "realimentacion"
+    },
+    "rearme_despues_del_corte": {
+      "permiso_durante_ensayo": true,
+      "permiso_final": true,
+      "fallo_s": 1.5,
+      "causa": "energia"
+    }
+  }
+}

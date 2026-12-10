@@ -1,0 +1,67 @@
+{
+  "revision": "AETHER-M07-R07",
+  "sha256_cad": "6ea93ee7afc2805cb5ac1a451ff03394d874a8914dc64a250adb5edc2bd2254e",
+  "masa_con_carga_kg": 40.03458381521169,
+  "estiba_deg": [
+    0.0,
+    129.0,
+    -167.0,
+    0.0,
+    -52.0,
+    0.0
+  ],
+  "preparacion_deg": [
+    0.0,
+    129.0,
+    -105.0,
+    0.0,
+    -114.0,
+    0.0
+  ],
+  "recorrido_articular_deg": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      129.0,
+      129.0
+    ],
+    [
+      -167.0,
+      -105.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -114.0,
+      -52.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "altura_max_mm": 819.6727634264976,
+  "radio_horizontal_conservador_mm": 328.8646258426156,
+  "centro_masa_mm": [
+    -2.740438231818531,
+    2.004844646697012,
+    240.71961400416123
+  ],
+  "centro_portacarga_mm": [
+    189.70169468078475,
+    0.0,
+    311.4167339610632
+  ],
+  "holgura_asientos_cuna_mm": 3.0,
+  "muestras_transicion": 25,
+  "umbral_interferencia_mm3": 0.06,
+  "mesas": [
+    "recogida",
+    "entrega"
+  ],
+  "interferencias_transicion": []
+}

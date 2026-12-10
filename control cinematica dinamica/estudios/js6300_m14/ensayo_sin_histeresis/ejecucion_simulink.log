@@ -1,0 +1,13 @@
+Server: (argc: 5) (argv[0]: /home/efr_al/.local/MATLAB/R2025b/toolbox/ros/bin/glnxa64/libmwros2server) started (pid: 766847)
+Current directory: "/home/efr_al/Documents/personal_projects/semestre_ii2026/mecatronica_ii/proyecto_final"
+ROS 2 lista: odometría, LiDAR y cámara.
+Primera odometría Gazebo 0.400 s.
+Primera consigna 0.400 s.
+[Warning: [/simulink_js6300]: Lost messages on topic
+/aether/m13/camera/image_raw. Total lost messages: 117] 
+[Warning: [/simulink_js6300]: Lost messages on topic /aether/m13/odom. Total
+lost messages: 115] 
+[Warning: [/simulink_js6300]: Lost messages on topic /aether/m13/scan. Total
+lost messages: 115] 
+Server: ending (pid: 766847)
+Simulink completó 919 pasos.

@@ -1,0 +1,27 @@
+El acople virtual se produjo a $9{,}68$~s y la liberación a
+$16{,}52$~s desde el inicio de la maniobra. Se registraron 1115
+muestras, con paso de 20~ms. La separación mínima muestreada
+entre vértices CAD y cunas fue de $2{,}65$~mm. El error numérico
+de depósito fue de $0{,}00125$~mm bajo la hipótesis de unión ideal.
+La figura~\ref{fig:m26-trazas-brazo} muestra las señales durante
+la secuencia.
+
+\begin{table}[H]
+\centering
+\caption{Pares de reacción de Simscape en la referencia articular.}
+\label{tab:m26-pares}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Magnitud & J1 & J2 & J3 & J4 & J5 & J6 \\
+\midrule
+Pico [N m] & 5,60 & 22,88 & 26,19 & 1,05 & 0,94 & 0,06 \\
+Límite URDF [N m] & 8,30 & 48,00 & 48,00 & 2,50 & 2,50 & 1,30 \\
+\bottomrule
+\end{tabular}
+\notaFuente{Elaboración propia con el URDF y la traza de Simscape Multibody.}
+\end{table}
+
+El expediente reúne los pesos exportados, las métricas de evaluación,
+el registro de decisiones, el modelo de Simscape Multibody y la traza
+del brazo. La guía de software del brazo en el repositorio de AETHER
+documenta los comandos para reproducir el ensayo y la compuerta de misión.

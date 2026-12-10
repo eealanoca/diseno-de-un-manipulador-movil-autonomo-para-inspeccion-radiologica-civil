@@ -1,0 +1,14 @@
+La adquisición conservó 711 imágenes RGB y 769 nubes de puntos. Las vistas de la figura~\ref{fig:percepcion-estacion-manipulacion} se sincronizaron a 59,4 y 72,4~s.
+\begin{table}[!htbp]
+\centering
+\caption{Retornos LiDAR de la estación antes, durante y después de la transferencia.}
+\label{tab:lidar-estacion-manipulacion}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Geometría & Primera señal [s] & Llegada & Maniobra & Salida \\
+\midrule
+Soporte de toma & 48,4 & 74/358 & 112/112 & 10/299 \\
+Soporte de entrega & 50,0 & 64/358 & 112/112 & 7/299 \\
+Cupón de 2 kg & 59,4 & 20/358 & 0/112 & 4/299 \\
+\bottomrule\end{tabular}
+\notaFuente{Elaboración propia con los mensajes PointCloud2 y las poses de Gazebo. Las fracciones indican nubes con tres o más retornos a menos de 15~mm de una superficie del modelo sobre el total de la fase.}
+\end{table}

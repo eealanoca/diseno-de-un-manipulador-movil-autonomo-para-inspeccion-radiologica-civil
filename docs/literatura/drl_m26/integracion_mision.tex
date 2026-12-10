@@ -1,0 +1,57 @@
+\begingroup
+\definecolor{m26Tinta}{HTML}{1F3443}
+\definecolor{m26Linea}{HTML}{587181}
+\definecolor{m26Teal}{HTML}{E7F1EF}
+\definecolor{m26Azul}{HTML}{EAF0F7}
+\definecolor{m26Ambar}{HTML}{82561E}
+\definecolor{m26Papel}{HTML}{F7F9FA}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\normalfont\normalsize,text=m26Tinta,
+  marco/.style={draw=m26Linea!52,fill=m26Papel,line width=.55pt,rounded corners=1.4mm},
+  bloque/.style={draw=m26Linea,fill=white,line width=.6pt,rounded corners=1mm,
+     minimum width=38mm,minimum height=15.5mm,align=center,inner sep=1.2mm},
+  paso/.style={draw=m26Linea,line width=.7pt,-{Stealth[length=1.9mm,width=1.25mm]}},
+  enlace/.style={paso,draw=m26Ambar,densely dashed},
+  nombre/.style={font=\normalfont\bfseries,anchor=west,inner sep=0},
+  texto/.style={inner sep=.7mm,align=center}]
+  \path[marco] (.4,79) rectangle (151.6,122.3);
+  \path[marco] (.4,8) rectangle (151.6,77);
+  \node[nombre] at (4.2,117.8) {a) Planificación y comprobación del brazo};
+  \node[nombre] at (4.2,72.7) {b) Lazo de misión};
+
+  \node[bloque,fill=m26Teal] (dqn) at (24,105)
+    {\textbf{Double DQN}\\Valores $\boldsymbol Q_k$ y acción $a_k$};
+  \node[bloque] (ik) at (76,105)
+    {\textbf{Planificador 6R}\\Cinemática inversa\\PCHIP y tiempos};
+  \node[bloque,fill=m26Azul] (mb) at (128,105)
+    {\textbf{Simscape Multibody}\\URDF y masa de 2 kg};
+  \draw[paso] (dqn.east) -- node[texto,above] {$a_k$} (ik.west);
+  \draw[paso] (ik.east) -- node[texto,above] {$\boldsymbol q^\star(t)$} (mb.west);
+  \draw[paso] (ik.south) -- (76,89.6) --
+    node[texto,below] {Error TCP, fase y permisos} (24,89.6) -- (dqn.south);
+  \node[texto,anchor=center,text=m26Ambar] (resumen) at (117,84.3)
+    {Duración, éxito y estibas};
+  \draw[paso] (mb.south) -- (128,91.3) -- (117,91.3) -- (resumen.north);
+
+  \node[bloque,fill=m26Azul] (gamma) at (24,57)
+    {\textbf{Dosímetro virtual}\\Campo OpenMC y sonda};
+  \node[bloque,minimum height=12mm] (gazebo) at (24,30.5)
+    {\textbf{Gazebo}\\Base y sensores};
+  \node[bloque,minimum width=43mm,minimum height=27mm,fill=m26Teal] (ros) at (73.5,46)
+    {\textbf{Supervisor ROS 2}\\Cota y reserva por canal\\Ventana de brazo\\Orden de tracción};
+  \node[bloque,minimum width=39mm,minimum height=27mm,fill=m26Azul] (sim) at (128.3,46)
+    {\textbf{Simulink}\\Límites y permiso\\de tracción};
+
+  \draw[enlace] (resumen.south) -- (117,67) --
+    node[texto,above,text=m26Ambar] {Resumen validado} (73.5,67) -- (ros.north);
+  \draw[paso] (gazebo.north) -- node[texto,left] {Pose} (gamma.south);
+  \draw[paso] (gamma.east) -- node[texto,above] {$\dot H$} (52,57);
+  \draw[paso] (gazebo.east) -- (48,30.5) -- (48,37.5) -- (52,37.5);
+  \node[texto] at (42.8,41.2) {Sensores};
+  \draw[paso] (95,53) -- node[texto,above] {Mando} (108.8,53);
+  \draw[paso] (108.8,40) -- node[texto,below] {Acuse} (95,40);
+  \draw[paso] (ros.south) -- (73.5,14.9) --
+    node[texto,below] {Consigna aplicada y sello} (24,14.9) -- (gazebo.south);
+  \node[texto,anchor=west] at (1.3,2.5)
+    {La línea discontinua indica la transferencia del resumen antes de la misión.};
+\end{tikzpicture}%
+\endgroup

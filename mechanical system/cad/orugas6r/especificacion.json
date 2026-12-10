@@ -1,0 +1,21 @@
+{
+  "revision": "AETHER-M07-R02",
+  "arquitectura": "Dos orugas articuladas y un manipulador serial 6R",
+  "geometria_mm": {
+    "hombro_x": 60, "hombro_z": 430, "largo_1": 430, "largo_2": 420,
+    "eje4_a_eje5": 88, "eje5_a_eje6": 50, "eje6_a_tcp": 90,
+    "paso_eslabon": 18, "dientes_motriz": 20, "eslabones_por_oruga": 48,
+    "centro_y_oruga": 174, "ancho_oruga": 72,
+    "piso_casco": 34, "altura_tapa": 212
+  },
+  "limites_deg": [[-155,155],[-45,112],[-171,12],[-170,170],[-132,132],[-175,175]],
+  "estiba_deg": [0,109,-162,0,-37,0],
+  "apertura_pinza_mm": 120,
+  "materiales_kg_m3": {"Al 6061-T6":2700,"Acero":7850,"Poliuretano":1150,"PA66":1140,"NBR":1150,"PETG":1270},
+  "dimensionamiento": {
+    "velocidad_m_s":0.4, "aceleracion_m_s2":0.45, "coef_rodadura":0.052,
+    "par_nominal_traccion_Nm":8.3, "rpm_nominal_traccion_24V":148,
+    "pares_catalogo_Nm":[8.3,48.0,18.0,2.5,2.5,1.3],
+    "margen_sustentacion_mm":12, "factor_servicio_par":1.35
+  }
+}

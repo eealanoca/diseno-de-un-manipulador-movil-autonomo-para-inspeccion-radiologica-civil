@@ -1,0 +1,47 @@
+[
+  {
+    "archivo": "ak70-10.step",
+    "proveedor": "https://www.cubemars.com/data/cms/202607/ak70-10-robotic-actuator-3d-drawing.zip",
+    "sha256": "9ab956805a50f3720d40467bea34d0010b1f744677d699edccf27252ab21f2a8"
+  },
+  {
+    "archivo": "ak80-64.step",
+    "proveedor": "https://www.cubemars.com/data/cms/202602/ak80-64-robotic-actuator-3d-drawing.zip",
+    "sha256": "dabe73fd22a27ed922bea0971b39ea8fd74de31cf45c495bee96945c63fc68ea"
+  },
+  {
+    "archivo": "ak45-10.step",
+    "proveedor": "https://www.cubemars.com/data/cms/202602/ak45-10-robotic-actuator-3d-drawing.zip",
+    "sha256": "bca941bacdf506fbb1ed8414bbd244c4734f8c211b08ce55da448c311abcb6e1"
+  },
+  {
+    "archivo": "ak40-10.step",
+    "proveedor": "https://www.cubemars.com/data/cms/202602/ak40-10-robotic-actuator-3d-drawing.zip",
+    "sha256": "25f342871799e84ffff4bce7a00a1a21fe6338412989a4d5e4682362f4d5543e"
+  },
+  {
+    "archivo": "pololu-5703.step",
+    "proveedor": "https://www.pololu.com/file/0J1113/25d-gearmotor-3d-models.zip",
+    "sha256": "9bae5d51519c7ae183e487c28d635af66ac2e6356b57cc438b676c302cee1ed2"
+  },
+  {
+    "archivo": "hokuyo-ust-10lx.step",
+    "proveedor": "https://en.reichel-versand.de/HOK-UST-10LX_3d_cad_step.zip",
+    "sha256": "cdec0dc1de8b74b46c01747f38d681e88c90c328ef7b26846d0a170c176f403a"
+  },
+  {
+    "archivo": "oak-d-lite-enclosure.step",
+    "proveedor": "https://oak-files.fra1.cdn.digitaloceanspaces.com/OAK-D-Lite/DM9095_enclosure.stp",
+    "sha256": "26a56d59b6bc4e8baadf3256704ce74a5fe9a2e9d0b4f51f8ba2b76c2629461a"
+  },
+  {
+    "archivo": "kendrion-bfk458-06n-d10.stp",
+    "proveedor": "https://www.kendrion.com/fileadmin/user_upload/Downloads/3D-Models_Step-Files/Industrial_Brakes/BFK458_einzelne_BG/INTORQ_BFK458_-_BG_06.zip",
+    "sha256": "a9494f3be5f6e8e82c83ff2e58f23ddc84efb5fc632c00a1e62801f3d6a1ed6f"
+  },
+  {
+    "archivo": "damencnc-2798-m6x30.stp",
+    "proveedor": "https://www.damencnc.com/userdata/file/2798-1_M6x30_Bolt_ISO-7380-1_-_10.9_STEP214.stp",
+    "sha256": "8f57b093f8ddfdc16cbe3db5f4d673a13bf7314f0b1c197c241bcd6985de1422"
+  }
+]

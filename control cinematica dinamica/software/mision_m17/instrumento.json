@@ -1,0 +1,36 @@
+{
+  "modelo": "Mirion STHF-R",
+  "referencia": "EM84483",
+  "unidad": "Sv/h",
+  "magnitud": "H*(10)",
+  "minimo": 0.001,
+  "maximo": 1000.0,
+  "energia_nominal_MeV": [0.05, 2.0],
+  "variacion_respuesta_energia_rel": 0.30,
+  "respuesta_ficha": {
+    "limite_s": 1.0,
+    "factor_escalon": 10.0,
+    "banda_Sv_h": "> 0.001",
+    "criterio_t90_publicado": false
+  },
+  "t90_s": 1.0,
+  "periodo_s": 0.4,
+  "caducidad_s": 1.2,
+  "factor_GySi_a_indicacion": 4196.83202568381,
+  "transferencia": {
+    "factor_Sv_GySi": 1.1657866738010583,
+    "factor_H10_kerma_aire_Sv_Gy": 1.16,
+    "energia_Co60_MeV": [1.1732, 1.3325],
+    "muen_aire_cm2_g": [0.027037856, 0.0262673],
+    "muen_Si_cm2_g": [0.026907072, 0.0261339],
+    "modelo": "Fluencia igual por fotopico; kerma colisional aproximado, sin plegado del espectro disperso"
+  },
+  "cabezal_mm": {"diametro": 20.0, "longitud": 93.0},
+  "cabezal_kg": 0.1,
+  "interfaz_mm": [63.0, 58.0, 38.0],
+  "interfaz_kg": 0.2,
+  "cable_kit_m": 50,
+  "cable_salida_fischer_m": 0.25,
+  "adaptador_pc_usb": "EM78466",
+  "perdida_desde_s": null
+}

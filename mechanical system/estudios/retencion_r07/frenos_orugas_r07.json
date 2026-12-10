@@ -1,0 +1,102 @@
+{
+  "fabricante": "Kendrion INTORQ",
+  "referencia": "BFK458-06N, servicio 4 N·m, 24 V DC, cubo Ø10 H7",
+  "principio": "Aplicado por muelle y liberado eléctricamente. Montaje directo a la salida de oruga, 1:1.",
+  "ficha": "https://www.kendrion.com/en/productfinder/group/product/brakes/bfk458-06-1",
+  "manual": "https://www.kendrion.com/fileadmin/user_upload/Downloads/Datasheets_Operating_instructions/Industrial_Brakes_INTORQ/operating-instructions-spring-applied-brake-BFK458.pdf",
+  "fuente_cad": "https://www.kendrion.com/fileadmin/user_upload/Downloads/3D-Models_Step-Files/Industrial_Brakes/BFK458_einzelne_BG/INTORQ_BFK458_-_BG_06.zip",
+  "archivo_cad": "kendrion-bfk458-06n-d10.stp",
+  "archivo_original": "5028651_IPT_BFK458-06N_d10H7.stp",
+  "sha256": "a9494f3be5f6e8e82c83ff2e58f23ddc84efb5fc632c00a1e62801f3d6a1ed6f",
+  "masa_nominal_por_freno_kg": 0.75,
+  "potencia_nominal_W": 20.0,
+  "voltaje_V": 24.0,
+  "energia_maxima_por_frenada_J": 3000.0,
+  "par_dinamico_nominal_Nm": 4.0,
+  "velocidad_referencia_catalogo_rpm": 100.0,
+  "inercia_adicional_eje_kg_m2": 0.00015,
+  "par_dinamico_Nm": 3.2,
+  "par_estatico_Nm": 3.2,
+  "criterio_par": "80% del par de catálogo; sin crédito por mayor fricción estática.",
+  "retardo_nom_s": 0.05,
+  "rampa_nom_s": 0.04,
+  "retardo_adverso_s": 0.1,
+  "rampa_adversa_s": 0.06,
+  "retardo_tabla_10_205_V_s": 0.015,
+  "rampa_tabla_10_205_V_s": 0.013,
+  "criterio_tiempo": "Retardos de cálculo para 24 V DC a cualificar. El fabricante publica referencia para 205 V.",
+  "plano_montaje_local_mm": 57.5,
+  "giro_plano_deg": -105.0,
+  "geometria_por_lado": {
+    "I": {
+      "piezas_desmontables": [
+        "FOIA",
+        "FOIC",
+        "FOID",
+        "FOIE",
+        "FOIH",
+        "FOIP1",
+        "FOIP2",
+        "FOIP3",
+        "FOIP4",
+        "FOIR",
+        "FOIT1",
+        "FOIT2",
+        "FOIT3",
+        "FOIT4"
+      ],
+      "centro_eje_mm": [
+        -144.0,
+        174,
+        65.53207899349695
+      ],
+      "radio_horizontal_muestreado_mm": 323.5868284770169,
+      "altura_minima_mm": 21.032078993496953,
+      "anchura_exterior_desde_centro_mm": 267.6
+    },
+    "D": {
+      "piezas_desmontables": [
+        "FODA",
+        "FODC",
+        "FODD",
+        "FODE",
+        "FODH",
+        "FODP1",
+        "FODP2",
+        "FODP3",
+        "FODP4",
+        "FODR",
+        "FODT1",
+        "FODT2",
+        "FODT3",
+        "FODT4"
+      ],
+      "centro_eje_mm": [
+        -144.0,
+        -174,
+        65.53207899349695
+      ],
+      "radio_horizontal_muestreado_mm": 323.5868284770169,
+      "altura_minima_mm": 21.03207899349696,
+      "anchura_exterior_desde_centro_mm": 267.6
+    }
+  },
+  "soporte": {
+    "par_comprobacion_Nm": 8.0,
+    "eje_fluencia_adoptada_MPa": 750.0,
+    "eje_kt_estimado": 1.8,
+    "eje_equivalente_por_torsion_MPa": 127.02617750518087,
+    "eje_factor_fluencia": 5.904294805449929,
+    "fuerza_tangencial_por_M6_N": 70.3488721352527,
+    "fuerza_tangencial_por_M4_N": 74.07407407407409,
+    "cortante_chaveta_MPa": 31.372549019607842,
+    "apoyo_chaveta_MPa": 62.745098039215684,
+    "alcance": "Cálculo simplificado de torsión y cortante. Verificar fatiga, apoyo, precarga y rosca de aluminio en ensayo."
+  },
+  "fijacion_pernos": {
+    "modelo": "DamenCNC 2798 M6 × 30 clase 10.9",
+    "archivo": "damencnc-2798-m6x30.stp",
+    "proveedor": "https://www.damencnc.com/userdata/file/2798-1_M6x30_Bolt_ISO-7380-1_-_10.9_STEP214.stp",
+    "sha256": "8f57b093f8ddfdc16cbe3db5f4d673a13bf7314f0b1c197c241bcd6985de1422"
+  }
+}

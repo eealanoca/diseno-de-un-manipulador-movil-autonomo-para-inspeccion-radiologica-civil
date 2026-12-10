@@ -1,0 +1,9 @@
+{
+  "planificador_puntos": 59,
+  "nucleo_host": true,
+  "supervisor_host": true,
+  "codec_mit": true,
+  "rutas_conformes": 6,
+  "fallos": 8,
+  "carga_coordinada_kg": 2
+}

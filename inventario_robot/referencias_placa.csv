@@ -1,0 +1,10 @@
+referencia,denominacion,geometria,objeto_cad,objeto_placa,evidencia
+C1,"Condensador externo, 2200 µF y 100 V",referencia esquemática externa,,PC043,"KiCad, descripción de J4"
+C2,"Condensador cerámico de desacoplo, 1 µF y 50 V",huella y taladros de PCB,,PC043,"KiCad, lista de redes"
+C3,"Condensador de tantalio de desacoplo, 10 µF y 50 V",huella y taladros de PCB,,PC043,"KiCad, lista de redes"
+C4,"Condensador de tantalio de desacoplo, 10 µF y 50 V",huella y taladros de PCB,,PC043,"KiCad, lista de redes"
+J1,Bornes de la batería protegida,huella y taladros de PCB,,PC043,"KiCad, lista de redes"
+J2,Bornes del bus aislado de 24 V,huella y taladros de PCB,,PC043,"KiCad, lista de redes"
+J3,Conexión al contacto seco de permiso,huella y taladros de PCB,,PC043,"KiCad, lista de redes"
+J4,Bornes del condensador externo de entrada,huella y taladros de PCB,,PC043,"KiCad, lista de redes"
+U1,Convertidor aislado de 24 V CC,cuerpo externo en el ensamble,U1,PC043,"KiCad, lista de redes"

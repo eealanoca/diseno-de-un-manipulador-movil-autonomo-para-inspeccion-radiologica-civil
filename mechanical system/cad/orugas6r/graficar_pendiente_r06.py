@@ -1,0 +1,1 @@
+../../../control cinematica dinamica/modelos/graficar_pendiente_r06.py

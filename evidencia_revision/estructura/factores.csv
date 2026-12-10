@@ -1,0 +1,8 @@
+﻿caso,n_piezas,n_piezas_con_referencia,von_Mises_max_ensamble_MPa,FS_min_nativo_grupo_referencia,cota_inferior_FS_grupo_referencia,FS_minimo_ensamble
+G,990,289,28.748,8.3484,8.34,
+X+,990,289,43.523,5.5144,5.51,
+X-,990,289,42.593,5.6347,5.63,
+Y+,990,289,44.616,5.3793,5.37,
+Y-,990,289,32.94,7.286,7.28,
+XY,990,289,43.676,5.495,5.49,
+Z2,990,289,57.496,4.1742,4.17,

@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "filename": "portadora_e03.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "drc_exclusions": [],
+      "rules": {
+        "min_clearance": 0.25,
+        "min_track_width": 0.3,
+        "min_through_hole_diameter": 0.35,
+        "min_via_diameter": 0.7,
+        "min_copper_edge_clearance": 0.5
+      }
+    }
+  },
+  "libraries": {
+    "pinned_footprint_libs": [
+      "Aether"
+    ],
+    "pinned_symbol_libs": [
+      "Aether"
+    ]
+  }
+}

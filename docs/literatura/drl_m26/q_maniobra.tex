@@ -1,0 +1,71 @@
+\begingroup
+\definecolor{drlQVetada}{HTML}{78848C}
+\definecolor{drlQAdmisible}{HTML}{217A80}
+\definecolor{drlQElegida}{HTML}{135B65}
+\definecolor{drlQMaximo}{HTML}{A14028}
+\definecolor{drlQSupervisado}{HTML}{EEF1F3}
+\input{literatura/drl_m26/datos/cronograma_brazo}
+\def\drlSombraBrazo#1,#2,#3,#4,#5,#6,#7\relax{%
+  \fill[drlQSupervisado] (axis cs:0,2) rectangle (axis cs:#1,20);
+  \fill[drlQSupervisado] (axis cs:#7,2) rectangle (axis cs:\drlLimiteBrazo,20);
+}
+% Ciertas direcciones nunca se eligen o nunca pierden el máximo por veto.
+\pgfplotsset{warning/plot without coordinates/.code={},drl eje q/.style={
+  scale only axis,width=64mm,height=27mm,
+  xmin=0,xmax=\drlLimiteBrazo,ymin=2,ymax=20,
+  axis x line=bottom,axis y line=left,tick align=outside,
+  xtick={0,5,10,15,20},ytick={5,10,15,20},
+  ymajorgrids=true,grid style={line width=.27pt,black!15},
+  axis line style={black!60},title style={font=\normalfont\bfseries},
+  unbounded coords=discard,filter discard warning=false,
+  tick label style={font=\normalfont},clip marker paths=true,
+  every axis plot/.append style={only marks}
+}}
+\newcommand{\drlQEstado}[3]{%
+  \addplot[#3] table[col sep=comma,x=t,y expr={\thisrow{e#1}==#2 ? \thisrow{q#1} : nan}]
+    {literatura/drl_m26/datos/q_maniobra.csv};%
+}
+\newcommand{\drlSerieBrazo}[1]{%
+  \begin{pgfonlayer}{background}
+    \expandafter\drlSombraBrazo\drlFronterasBrazo\relax
+  \end{pgfonlayer}
+  \foreach \drlSello in \drlFronterasBrazo {%
+    \edef\drlLineaQ{\noexpand\draw[black!36,line width=.25pt,densely dashed]
+      (axis cs:\drlSello,2) -- (axis cs:\drlSello,20);}%
+    \drlLineaQ
+  }%
+  \drlQEstado{#1}{0}{drlQVetada,mark=*,mark size=.95pt}%
+  \drlQEstado{#1}{1}{drlQAdmisible,mark=o,mark size=1.3pt,line width=.55pt}%
+  \drlQEstado{#1}{2}{drlQElegida,mark=diamond*,mark size=1.65pt}%
+  \drlQEstado{#1}{3}{drlQMaximo,mark=x,mark size=1.8pt,line width=.75pt}%
+}
+\begin{tikzpicture}
+\begin{groupplot}[drl eje q,group style={group size=2 by 3,
+    horizontal sep=12mm,vertical sep=10mm,xticklabels at=edge bottom}]
+  \nextgroupplot[title={$+X$},ylabel={Valor $Q$}]
+    \drlSerieBrazo{0}
+  \nextgroupplot[title={$-X$}]
+    \drlSerieBrazo{1}
+  \nextgroupplot[title={$+Y$},ylabel={Valor $Q$}]
+    \drlSerieBrazo{2}
+  \nextgroupplot[title={$-Y$}]
+    \drlSerieBrazo{3}
+  \nextgroupplot[title={$+Z$},ylabel={Valor $Q$}]
+    \drlSerieBrazo{4}
+  \nextgroupplot[title={$-Z$}]
+    \drlSerieBrazo{5}
+\end{groupplot}
+\node[anchor=north,inner sep=0pt] at
+  ($(group c1r3.south west)!.5!(group c2r3.south east)+(0,-7mm)$)
+  {Tiempo desde el inicio del movimiento del brazo [s]};
+\node[anchor=north,inner sep=0pt] at
+  ($(group c1r3.south west)!.5!(group c2r3.south east)+(0,-13mm)$)
+  {\textcolor{drlQVetada}{$\bullet$}\, Vetada\quad
+   \textcolor{drlQAdmisible}{$\circ$}\, Admisible no elegida\quad
+   \tikz[baseline=-.55ex]{\draw[drlQElegida] plot[only marks,mark=diamond*,mark size=2pt] coordinates {(0,0)};}\, Elegida\quad
+   \textcolor{drlQMaximo}{$\times$}\, Máximo bruto vetado};
+\node[anchor=north,inner sep=0pt] at
+  ($(group c1r3.south west)!.5!(group c2r3.south east)+(0,-18mm)$)
+  {El gris marca el despliegue y la estiba. Las líneas separan las fases.};
+\end{tikzpicture}%
+\endgroup

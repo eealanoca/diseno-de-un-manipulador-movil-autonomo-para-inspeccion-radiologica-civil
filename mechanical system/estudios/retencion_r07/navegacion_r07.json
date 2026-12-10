@@ -1,0 +1,67 @@
+{
+  "revision": "AETHER-M07-R07",
+  "velocidad_frontal_propuesta_m_s": 0.65,
+  "techo_por_frenado_y_percepcion_m_s": 0.6521057625085888,
+  "techo_nominal_por_rpm_m_s": 0.8916622931111406,
+  "respuesta_s": 0.3,
+  "frenado_m_s2": 0.6,
+  "reserva_frontal_m": 0.2,
+  "distancia_reaccion_m": 0.195,
+  "distancia_frenado_m": 0.35208333333333336,
+  "distancia_requerida_m": 0.7470833333333333,
+  "distancia_util_asumida_m": 0.75,
+  "avance_estacion_m": 0.09,
+  "poses_estacion": {
+    "recogida": {
+      "nodo_ruta": [
+        9.5,
+        3,
+        1.570796326795
+      ],
+      "pose_mesa": [
+        9.499999999999991,
+        3.09,
+        1.570796326795
+      ],
+      "despeje_casco_a_mesa_m": 0.1410106300063133
+    },
+    "entrega": {
+      "nodo_ruta": [
+        3.5,
+        6.5,
+        1.570796326795
+      ],
+      "pose_mesa": [
+        3.4999999999999907,
+        6.59,
+        1.570796326795
+      ],
+      "despeje_casco_a_mesa_m": 0.1410106300063133
+    }
+  },
+  "corte_total_traccion_sin_freno": {
+    "0": {
+      "desaceleracion_m_s2": 0.6884268299999999,
+      "distancia_m": 0.3068590455720618
+    },
+    "3": {
+      "desaceleracion_m_s2": 0.174242959665601,
+      "distancia_m": 1.212387578846349
+    },
+    "5": {
+      "desaceleracion_m_s2": -0.16889870654621453,
+      "distancia_m": null
+    }
+  },
+  "restricciones": [
+    "Recta y hacia delante. Giro en el sitio con parada programada.",
+    "Frenos del brazo y pasador de pinza aplicados y confirmados.",
+    "El LiDAR y la cámara apoyan la navegación; no realizan la función de seguridad."
+  ],
+  "pasa": {
+    "distancia": true,
+    "linea_de_vision": true,
+    "par_y_velocidad_nominales": true,
+    "despeje_aproximacion": true
+  }
+}

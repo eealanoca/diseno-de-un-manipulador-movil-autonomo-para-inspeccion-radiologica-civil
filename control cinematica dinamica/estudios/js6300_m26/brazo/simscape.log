@@ -1,0 +1,13 @@
+Comienza Simscape con 1115 muestras de referencia.
+                 version: '25.2.0.2998904 (R2025b)'
+                  piloto: 0
+              duracion_s: 22.2800
+                muestras: 1115
+    error_max_juntas_rad: [1.9099e-04 1.3007e-04 9.9440e-05 0 8.5769e-05 0]
+        t_error_maximo_s: [6×1 double]
+             pico_par_Nm: [5.6005 22.8799 26.1916 1.0476 0.9387 0.0632]
+    pico_velocidad_rad_s: [0.3866 0.3759 0.3888 0 0.3872 0]
+                  modelo: 'aether_brazo_m26_multibody.slx'
+             masa_tcp_kg: 2
+                  metodo: 'Movimiento prescrito, par de reacción y posición medidas.'
+

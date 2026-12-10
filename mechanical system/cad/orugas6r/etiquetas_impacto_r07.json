@@ -1,0 +1,9 @@
+{
+  "corte_durante_descenso/referencia_sin_impacto": "Descenso de referencia",
+  "corte_cerca_del_apoyo/mesa_nominal": "Corte próximo a la mesa",
+  "sensibilidad_cierre_lento/mesa_nominal": "Cierre lento, mesa nominal",
+  "sensibilidad_cierre_lento/mesa_complaciente": "Cierre lento, mesa flexible",
+  "sensibilidad_cierre_lento/mesa_rigida": "Cierre lento, mesa rígida",
+  "sensibilidad_cierre_lento/paso_fino": "Cierre lento, paso mitad",
+  "sensibilidad_cierre_lento/malla_fina": "Cierre lento, nube refinada"
+}

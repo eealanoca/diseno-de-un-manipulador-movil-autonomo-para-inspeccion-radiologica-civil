@@ -1,0 +1,572 @@
+{
+  "obstaculo_simple": {
+    "caso": "obstaculo_simple",
+    "correcto": true,
+    "comprobaciones": {
+      "mismo_numero_de_ciclos": true,
+      "sellos_ros_sin_huecos": true,
+      "consignas_y_poses_conciliadas": true,
+      "todos_los_ciclos_pasan_por_simulink": true,
+      "protocolo_de_permiso_y_final": true,
+      "un_solo_envio_terminal_con_paro": true,
+      "secuencia_gazebo_completa": true,
+      "regreso_en_15_mm": true,
+      "presupuesto_respetado": true,
+      "claro_positivo_del_barrido": true,
+      "inspeccion_y_rebase": true,
+      "cruces_laterales_en_ida_y_vuelta": true
+    },
+    "ciclos": {
+      "ros": 633,
+      "gazebo": 633,
+      "simulink": 633
+    },
+    "errores_maximos": {
+      "ros_gazebo": 4.978950585154962e-11,
+      "simulink_ros": 0.0,
+      "bloques_simulink": 0.0
+    },
+    "ciclos_con_mando_modificado": 0,
+    "fin_s": 126.8,
+    "fase_final": 8,
+    "motivo_final": "inspeccion_completada",
+    "inspeccion_confirmada": true,
+    "inspeccion_s": 66.8,
+    "inicio_retorno_s": 66.8,
+    "estado_gazebo": "Secuencia terminada en t=126.8 fase=8",
+    "eventos_s": {
+      "inspeccion_completada": 66.8
+    },
+    "ciclos_comparando_rutas": 2,
+    "elecciones_de_ruta": {
+      "distancia": 302,
+      "retorno": 300
+    },
+    "selecciones_con_menor_prevision": 0,
+    "celdas_lidar_max": 36.0,
+    "dosis_si": {
+      "dosimetro": {
+        "maxima_Gy": 3.8981464399510983,
+        "final_Gy": 3.8981464399510983,
+        "presupuesto_Gy": 8.0
+      },
+      "computadora": {
+        "maxima_Gy": 3.9113927587817345,
+        "final_Gy": 3.9113927587817345,
+        "presupuesto_Gy": 8.0
+      },
+      "convertidor": {
+        "maxima_Gy": 3.865576841214807,
+        "final_Gy": 3.865576841214807,
+        "presupuesto_Gy": 8.0
+      },
+      "lidar": {
+        "maxima_Gy": 3.823901039239298,
+        "final_Gy": 3.823901039239298,
+        "presupuesto_Gy": 8.0
+      },
+      "camara": {
+        "maxima_Gy": 3.798141664204414,
+        "final_Gy": 3.798141664204414,
+        "presupuesto_Gy": 6.0
+      },
+      "supervisor": {
+        "maxima_Gy": 3.8673606521352584,
+        "final_Gy": 3.8673606521352584,
+        "presupuesto_Gy": 8.0
+      },
+      "logica_5V": {
+        "maxima_Gy": 3.7834310109910323,
+        "final_Gy": 3.7834310109910323,
+        "presupuesto_Gy": 8.0
+      },
+      "adaptador_can": {
+        "maxima_Gy": 3.7850020952051304,
+        "final_Gy": 3.7850020952051304,
+        "presupuesto_Gy": 8.0
+      },
+      "driver_pinza": {
+        "maxima_Gy": 3.8461533248352113,
+        "final_Gy": 3.8461533248352113,
+        "presupuesto_Gy": 8.0
+      }
+    },
+    "geometria": {
+      "sha256_sdf": "853b6e6f5c7a2dfb41166c4ae9bb1f4e694cd9ece68009eb9929a7e3c8c0c9d8",
+      "radio_base_m": 0.29627858511880334,
+      "ancho_base_m": 0.42,
+      "obstaculos": [
+        {
+          "id": "m20_obstaculo_1",
+          "limites_m": [
+            [
+              0.03999999999999998,
+              5.87,
+              0.0
+            ],
+            [
+              0.6000000000000001,
+              6.430000000000001,
+              0.6
+            ]
+          ],
+          "claro_minimo_muestreado_m": 0.0722838071231966,
+          "t_claro_minimo_s": 8.0,
+          "cota_inferior_barrido_interpolado_m": 0.07080383397565657,
+          "cruces_centro_y": [
+            {
+              "t_interpolado_s": 7.238419769590817,
+              "sentido": "ida",
+              "lado": "este",
+              "x_m": 0.9740096781453025,
+              "desvio_lateral_m": 0.22400967814530248
+            },
+            {
+              "t_interpolado_s": 114.28001241413136,
+              "sentido": "vuelta",
+              "lado": "este",
+              "x_m": 0.9780239171028993,
+              "desvio_lateral_m": 0.22802391710289927
+            }
+          ],
+          "rebasado_en_y": true
+        }
+      ],
+      "recorrido_m": 38.096506057917615,
+      "alcance_y_m": 10.1001285617,
+      "error_regreso_m": 0.00984857777105646
+    }
+  },
+  "bloqueo_total": {
+    "caso": "bloqueo_total",
+    "correcto": true,
+    "comprobaciones": {
+      "mismo_numero_de_ciclos": true,
+      "sellos_ros_sin_huecos": true,
+      "consignas_y_poses_conciliadas": true,
+      "todos_los_ciclos_pasan_por_simulink": true,
+      "protocolo_de_permiso_y_final": true,
+      "un_solo_envio_terminal_con_paro": true,
+      "secuencia_gazebo_completa": true,
+      "regreso_en_15_mm": true,
+      "presupuesto_respetado": true,
+      "claro_positivo_del_barrido": true,
+      "retirada_sin_paso": true
+    },
+    "ciclos": {
+      "ros": 80,
+      "gazebo": 80,
+      "simulink": 80
+    },
+    "errores_maximos": {
+      "ros_gazebo": 4.8903103788688895e-12,
+      "simulink_ros": 0.0,
+      "bloques_simulink": 0.0
+    },
+    "ciclos_con_mando_modificado": 0,
+    "fin_s": 16.2,
+    "fase_final": 8,
+    "motivo_final": "interferencia_sin_paso",
+    "inspeccion_confirmada": false,
+    "inspeccion_s": null,
+    "inicio_retorno_s": 2.2,
+    "estado_gazebo": "Secuencia terminada en t=16.2 fase=8",
+    "eventos_s": {
+      "interferencia_sin_paso": 2.2
+    },
+    "ciclos_comparando_rutas": 0,
+    "elecciones_de_ruta": {
+      "distancia": 9,
+      "retorno": 70
+    },
+    "selecciones_con_menor_prevision": 0,
+    "celdas_lidar_max": 18.0,
+    "dosis_si": {
+      "dosimetro": {
+        "maxima_Gy": 0.01599266138036153,
+        "final_Gy": 0.01599266138036153,
+        "presupuesto_Gy": 8.0
+      },
+      "computadora": {
+        "maxima_Gy": 0.016199999999999985,
+        "final_Gy": 0.016199999999999985,
+        "presupuesto_Gy": 8.0
+      },
+      "convertidor": {
+        "maxima_Gy": 0.016199999999999985,
+        "final_Gy": 0.016199999999999985,
+        "presupuesto_Gy": 8.0
+      },
+      "lidar": {
+        "maxima_Gy": 0.01551077603925307,
+        "final_Gy": 0.01551077603925307,
+        "presupuesto_Gy": 8.0
+      },
+      "camara": {
+        "maxima_Gy": 0.016199999999999985,
+        "final_Gy": 0.016199999999999985,
+        "presupuesto_Gy": 6.0
+      },
+      "supervisor": {
+        "maxima_Gy": 0.016199999999999985,
+        "final_Gy": 0.016199999999999985,
+        "presupuesto_Gy": 8.0
+      },
+      "logica_5V": {
+        "maxima_Gy": 0.016199999999999985,
+        "final_Gy": 0.016199999999999985,
+        "presupuesto_Gy": 8.0
+      },
+      "adaptador_can": {
+        "maxima_Gy": 0.016199999999999985,
+        "final_Gy": 0.016199999999999985,
+        "presupuesto_Gy": 8.0
+      },
+      "driver_pinza": {
+        "maxima_Gy": 0.016199999999999985,
+        "final_Gy": 0.016199999999999985,
+        "presupuesto_Gy": 8.0
+      }
+    },
+    "geometria": {
+      "sha256_sdf": "a52d14a7290d66c52105f346d460acb2c3d56b5e2559f29c5c92453fc5088c85",
+      "radio_base_m": 0.29627858511880334,
+      "ancho_base_m": 0.42,
+      "obstaculos": [
+        {
+          "id": "m20_obstaculo_1",
+          "limites_m": [
+            [
+              0.020000000000000018,
+              8.42,
+              0.0
+            ],
+            [
+              1.48,
+              8.979999999999999,
+              0.6
+            ]
+          ],
+          "claro_minimo_muestreado_m": 3.6672536078011966,
+          "t_claro_minimo_s": 2.4,
+          "cota_inferior_barrido_interpolado_m": 3.666285274833697,
+          "cruces_centro_y": [],
+          "rebasado_en_y": false
+        }
+      ],
+      "recorrido_m": 1.1257531984555682,
+      "alcance_y_m": 4.45646780708,
+      "error_regreso_m": 0.01082568496667576
+    }
+  },
+  "obstaculos_alternos": {
+    "caso": "obstaculos_alternos",
+    "correcto": true,
+    "comprobaciones": {
+      "mismo_numero_de_ciclos": true,
+      "sellos_ros_sin_huecos": true,
+      "consignas_y_poses_conciliadas": true,
+      "todos_los_ciclos_pasan_por_simulink": true,
+      "protocolo_de_permiso_y_final": true,
+      "un_solo_envio_terminal_con_paro": true,
+      "secuencia_gazebo_completa": true,
+      "regreso_en_15_mm": true,
+      "presupuesto_respetado": true,
+      "claro_positivo_del_barrido": true,
+      "inspeccion_y_rebase": true,
+      "cruces_laterales_en_ida_y_vuelta": true
+    },
+    "ciclos": {
+      "ros": 640,
+      "gazebo": 640,
+      "simulink": 640
+    },
+    "errores_maximos": {
+      "ros_gazebo": 4.986588919564383e-11,
+      "simulink_ros": 0.0,
+      "bloques_simulink": 0.0
+    },
+    "ciclos_con_mando_modificado": 0,
+    "fin_s": 128.2,
+    "fase_final": 8,
+    "motivo_final": "inspeccion_completada",
+    "inspeccion_confirmada": true,
+    "inspeccion_s": 67.2,
+    "inicio_retorno_s": 67.2,
+    "estado_gazebo": "Secuencia terminada en t=128.2 fase=8",
+    "eventos_s": {
+      "inspeccion_completada": 67.2
+    },
+    "ciclos_comparando_rutas": 1,
+    "elecciones_de_ruta": {
+      "distancia": 304,
+      "retorno": 305
+    },
+    "selecciones_con_menor_prevision": 0,
+    "celdas_lidar_max": 62.0,
+    "dosis_si": {
+      "dosimetro": {
+        "maxima_Gy": 3.899854010570089,
+        "final_Gy": 3.899854010570089,
+        "presupuesto_Gy": 8.0
+      },
+      "computadora": {
+        "maxima_Gy": 3.914774359602894,
+        "final_Gy": 3.914774359602894,
+        "presupuesto_Gy": 8.0
+      },
+      "convertidor": {
+        "maxima_Gy": 3.8668672185756714,
+        "final_Gy": 3.8668672185756714,
+        "presupuesto_Gy": 8.0
+      },
+      "lidar": {
+        "maxima_Gy": 3.824309264619914,
+        "final_Gy": 3.824309264619914,
+        "presupuesto_Gy": 8.0
+      },
+      "camara": {
+        "maxima_Gy": 3.7981492670889088,
+        "final_Gy": 3.7981492670889088,
+        "presupuesto_Gy": 6.0
+      },
+      "supervisor": {
+        "maxima_Gy": 3.8684013666386585,
+        "final_Gy": 3.8684013666386585,
+        "presupuesto_Gy": 8.0
+      },
+      "logica_5V": {
+        "maxima_Gy": 3.784174711468913,
+        "final_Gy": 3.784174711468913,
+        "presupuesto_Gy": 8.0
+      },
+      "adaptador_can": {
+        "maxima_Gy": 3.7873101181086812,
+        "final_Gy": 3.7873101181086812,
+        "presupuesto_Gy": 8.0
+      },
+      "driver_pinza": {
+        "maxima_Gy": 3.8477253716395774,
+        "final_Gy": 3.8477253716395774,
+        "presupuesto_Gy": 8.0
+      }
+    },
+    "geometria": {
+      "sha256_sdf": "e090a0f323ba88bec951a7db262c54b50f314701f3bee3ba217fbb8ebe72e935",
+      "radio_base_m": 0.29627858511880334,
+      "ancho_base_m": 0.42,
+      "obstaculos": [
+        {
+          "id": "m20_obstaculo_1",
+          "limites_m": [
+            [
+              0.03999999999999998,
+              5.569999999999999,
+              0.0
+            ],
+            [
+              0.6000000000000001,
+              6.13,
+              0.6
+            ]
+          ],
+          "claro_minimo_muestreado_m": 0.07120154550019653,
+          "t_claro_minimo_s": 7.2,
+          "cota_inferior_barrido_interpolado_m": 0.06971273723185104,
+          "cruces_centro_y": [
+            {
+              "t_interpolado_s": 6.4530616228377395,
+              "sentido": "ida",
+              "lado": "este",
+              "x_m": 0.9720633287018511,
+              "desvio_lateral_m": 0.22206332870185108
+            },
+            {
+              "t_interpolado_s": 116.36497683297857,
+              "sentido": "vuelta",
+              "lado": "este",
+              "x_m": 0.9780344558092684,
+              "desvio_lateral_m": 0.2280344558092684
+            }
+          ],
+          "rebasado_en_y": true
+        },
+        {
+          "id": "m20_obstaculo_2",
+          "limites_m": [
+            [
+              0.8999999999999999,
+              7.839999999999999,
+              0.0
+            ],
+            [
+              1.46,
+              8.399999999999999,
+              0.6
+            ]
+          ],
+          "claro_minimo_muestreado_m": 0.0742712800303792,
+          "t_claro_minimo_s": 109.2,
+          "cota_inferior_barrido_interpolado_m": 0.07169987153956417,
+          "cruces_centro_y": [
+            {
+              "t_interpolado_s": 13.474631306546303,
+              "sentido": "ida",
+              "lado": "oeste",
+              "x_m": 0.5216470601015248,
+              "desvio_lateral_m": -0.22835293989847516
+            },
+            {
+              "t_interpolado_s": 110.29081562700961,
+              "sentido": "vuelta",
+              "lado": "oeste",
+              "x_m": 0.5227566430080736,
+              "desvio_lateral_m": -0.22724335699192644
+            }
+          ],
+          "rebasado_en_y": true
+        }
+      ],
+      "recorrido_m": 38.27142962627391,
+      "alcance_y_m": 10.100128564,
+      "error_regreso_m": 0.011295131609663066
+    }
+  },
+  "obstaculo_presupuesto_bajo": {
+    "caso": "obstaculo_presupuesto_bajo",
+    "correcto": true,
+    "comprobaciones": {
+      "mismo_numero_de_ciclos": true,
+      "sellos_ros_sin_huecos": true,
+      "consignas_y_poses_conciliadas": true,
+      "todos_los_ciclos_pasan_por_simulink": true,
+      "protocolo_de_permiso_y_final": true,
+      "un_solo_envio_terminal_con_paro": true,
+      "secuencia_gazebo_completa": true,
+      "regreso_en_15_mm": true,
+      "presupuesto_respetado": true,
+      "claro_positivo_del_barrido": true,
+      "retirada_por_presupuesto": true
+    },
+    "ciclos": {
+      "ros": 420,
+      "gazebo": 420,
+      "simulink": 420
+    },
+    "errores_maximos": {
+      "ros_gazebo": 4.958877752869739e-11,
+      "simulink_ros": 0.0,
+      "bloques_simulink": 0.0
+    },
+    "ciclos_con_mando_modificado": 0,
+    "fin_s": 84.2,
+    "fase_final": 8,
+    "motivo_final": "reserva_insuficiente",
+    "inspeccion_confirmada": false,
+    "inspeccion_s": null,
+    "inicio_retorno_s": 40.0,
+    "estado_gazebo": "Secuencia terminada en t=84.2 fase=8",
+    "eventos_s": {
+      "reserva_insuficiente": 40.0
+    },
+    "ciclos_comparando_rutas": 2,
+    "elecciones_de_ruta": {
+      "distancia": 198,
+      "retorno": 221
+    },
+    "selecciones_con_menor_prevision": 0,
+    "celdas_lidar_max": 33.0,
+    "dosis_si": {
+      "dosimetro": {
+        "maxima_Gy": 0.20856578571027037,
+        "final_Gy": 0.20856578571027037,
+        "presupuesto_Gy": 8.0
+      },
+      "computadora": {
+        "maxima_Gy": 0.17176073769113828,
+        "final_Gy": 0.17176073769113828,
+        "presupuesto_Gy": 8.0
+      },
+      "convertidor": {
+        "maxima_Gy": 0.17990929693191673,
+        "final_Gy": 0.17990929693191673,
+        "presupuesto_Gy": 8.0
+      },
+      "lidar": {
+        "maxima_Gy": 0.20432538839456965,
+        "final_Gy": 0.20432538839456965,
+        "presupuesto_Gy": 8.0
+      },
+      "camara": {
+        "maxima_Gy": 0.19439296379935359,
+        "final_Gy": 0.19439296379935359,
+        "presupuesto_Gy": 1.8
+      },
+      "supervisor": {
+        "maxima_Gy": 0.16882747339589638,
+        "final_Gy": 0.16882747339589638,
+        "presupuesto_Gy": 8.0
+      },
+      "logica_5V": {
+        "maxima_Gy": 0.18996223314941618,
+        "final_Gy": 0.18996223314941618,
+        "presupuesto_Gy": 8.0
+      },
+      "adaptador_can": {
+        "maxima_Gy": 0.18541052200329172,
+        "final_Gy": 0.18541052200329172,
+        "presupuesto_Gy": 8.0
+      },
+      "driver_pinza": {
+        "maxima_Gy": 0.17108836260770416,
+        "final_Gy": 0.17108836260770416,
+        "presupuesto_Gy": 8.0
+      }
+    },
+    "geometria": {
+      "sha256_sdf": "853b6e6f5c7a2dfb41166c4ae9bb1f4e694cd9ece68009eb9929a7e3c8c0c9d8",
+      "radio_base_m": 0.29627858511880334,
+      "ancho_base_m": 0.42,
+      "obstaculos": [
+        {
+          "id": "m20_obstaculo_1",
+          "limites_m": [
+            [
+              0.03999999999999998,
+              5.87,
+              0.0
+            ],
+            [
+              0.6000000000000001,
+              6.430000000000001,
+              0.6
+            ]
+          ],
+          "claro_minimo_muestreado_m": 0.0722838071231966,
+          "t_claro_minimo_s": 8.0,
+          "cota_inferior_barrido_interpolado_m": 0.07080383397565657,
+          "cruces_centro_y": [
+            {
+              "t_interpolado_s": 7.238419769590817,
+              "sentido": "ida",
+              "lado": "este",
+              "x_m": 0.9740096781453025,
+              "desvio_lateral_m": 0.22400967814530248
+            },
+            {
+              "t_interpolado_s": 71.68120534678486,
+              "sentido": "vuelta",
+              "lado": "este",
+              "x_m": 0.9764275261039497,
+              "desvio_lateral_m": 0.22642752610394967
+            }
+          ],
+          "rebasado_en_y": true
+        }
+      ],
+      "recorrido_m": 25.348805957375536,
+      "alcance_y_m": 10.1001496076,
+      "error_regreso_m": 0.010210447525313358
+    }
+  }
+}

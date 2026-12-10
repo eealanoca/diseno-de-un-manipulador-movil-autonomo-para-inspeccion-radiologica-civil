@@ -1,0 +1,28 @@
+{
+  "version": "25.2.0.2998904 (R2025b)",
+  "piloto": false,
+  "duracion_s": 168.69746095256619,
+  "muestras": 4219,
+  "error_max_ejes_SI": [
+    0.0001095071408165893,
+    0.00018351699602359162,
+    0.00048291458590599134,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "pico_par_Nm": [
+    0.22091227865842364,
+    4.5570161335260035,
+    19.702909764213334,
+    0.047048800673252025,
+    0.11803569088836278,
+    0.0041043310841694615
+  ],
+  "modelo": "aether_m12_multibody.slx",
+  "masa_portacarga_kg": 2,
+  "metodo": "movimiento prescrito y pares de reacción de Multibody"
+}

@@ -1,0 +1,19 @@
+id,sistema,origen_mm,dimensiones_mm,acceso,equipos,marco
+10,"J1, motor y salida de cables","(14, -46, 282)","(92, 109, 52)",+Z tras retirar el brazo y la brida superior,SU05 SU07,Base
+01,Batería 24 V y BMS,"(-169, -58, 48)","(132, 116, 88)",-X por puerta trasera,EQ01,Base
+02,Protección y conversión,"(-71, -116, 48)","(67, 57, 117)","+Z, extraer la bandeja o primero el convertidor",EQ02 EQ03 EQ04,Base
+03,Control y distribución CAN,"(-71, 59, 48)","(67, 57, 115)","+Z, extraer la bandeja o primero el distribuidor",EQ05 EQ06,Base
+04,"Computación, red y registro","(92, 27, 49)","(76, 95, 142)",+X por mamparo frontal desmontable,EQ07 EQ08,Base
+05,Instrumentación gamma,"(92, -123, 50)","(76, 91, 119)",+X por mamparo frontal; desconexión M12,EQ09,Base
+06,Paso central y servicio de arnés,"(-34, -27, 142)","(205, 54, 28)",+Z por tapas; bajo el puente de torre,CA01 CA02,Base
+07,Percepción de navegación,"(173, -54, 130)","(100, 108, 116)",Retirar bandeja por +X y sensores por separado,EQ10 EQ11 NV06,Base
+08,Motorreductor de oruga izquierdo,"(-190.0, 66, 20)","(92, 68, 93)",+Y tras retirar módulo izquierdo,TG01I,Base
+09,Motorreductor de oruga derecho,"(-190.0, -134, 20)","(92, 68, 93)",-Y tras retirar módulo derecho,TG01D,Base
+11I,Salida de cables de tracción I,"(-162.0, -129.25, 72)","(36, 26, 24)",Desconectar el arnés antes de extraer el motor,TG16I,OrugaI
+11D,Salida de cables de tracción D,"(-162.0, 103.25, 72)","(36, 26, 24)",Desconectar el arnés antes de extraer el motor,TG16D,OrugaD
+12,"J2, motor, conector y cola de cable","(-51, -169, 45)","(102, 92, 102)",-Y; desconectar por el costado,AR05 AR26,Giro
+13,"J3, motor, conector y holgura lateral","(379, -127, -51)","(102, 92, 102)",-Y desde el costado del codo,AR12 AR27,Hombro
+14,"J4, módulo axial y salida por pasante","(361, -28, -28)","(59, 56, 56)",+X tras separar la horquilla,AR18 AR28,Codo
+15,"J5, unidad transversal y conexión","(60, -102, -28)","(56, 69, 56)",-Y tras retirar la sujeción,AR21 AR29,Rollo
+16,"J6, módulo y acople en la brida","(9, -28, -28)","(41, 56, 56)",+X con herramienta separada,AR25 AR30,Inclinacion
+17,"Motor, eje D y terminales de la pinza","(9.830485847055112, -74, -13.3)","(26.6, 79, 26.6)","Retirar guarda, polea y tornillos M3; extraer hacia −Y",PI03,Brida

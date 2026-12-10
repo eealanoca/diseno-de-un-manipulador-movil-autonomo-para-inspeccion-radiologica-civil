@@ -1,0 +1,55 @@
+{
+  "modo_recorrido": "estacion",
+  "duracion_total_s": 40.6,
+  "inicio_brazo_s": 2.8,
+  "fin_brazo_s": 26.4,
+  "ciclos_base": 202,
+  "ciclos_orugas_nulas": 118,
+  "muestras_articulares": 1176,
+  "confirmaciones_drl": 51,
+  "tiempos_pinza_s": [
+    9.08,
+    17.34
+  ],
+  "ciclos_espera_cruce": 0,
+  "ciclos_desvio_cruce": 0,
+  "velocidad_base_abs_max_durante_brazo": [
+    6.92632221191433e-06,
+    4.08330366065558e-06
+  ],
+  "error_articular_max_rad": [
+    0.0028809417485911037,
+    0.0034101608416592377,
+    0.0038885911569273013,
+    0.0005236133477935955,
+    0.003395583754799203,
+    0.000245747327151755
+  ],
+  "error_articular_rms_rad": [
+    0.0010119043549980278,
+    0.0010148610903672121,
+    0.001619862494703049,
+    7.345272018801243e-05,
+    0.0011935328845192443,
+    3.8802229553532465e-05
+  ],
+  "pares_pico_Nm": [
+    2.884495060921152,
+    27.186816654658617,
+    28.34546811237634,
+    0.38740320822084273,
+    0.6551713445754832,
+    0.017606996843901306
+  ],
+  "estiba_error_max_rad": 2.604226557956224e-06,
+  "estiba_vel_pico_rad_s": 0.0002432128063869923,
+  "cota_camara_final_Gy": 1.1953399815134942,
+  "presupuesto_camara_Gy": 6.0,
+  "error_traccion_rms": [
+    0.021361572607168252,
+    0.07259670747693872
+  ],
+  "reserva_camara_al_inicio_Gy": 0.6968555544755681,
+  "tiempo_dosis_al_inicio_s": 169.98027513175737,
+  "error_retorno_m": 0.00912215767662306
+}

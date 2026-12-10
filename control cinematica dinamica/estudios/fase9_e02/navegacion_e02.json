@@ -1,0 +1,20 @@
+[
+  {
+    "caso": 1,
+    "error_final_m": 0.034584937661558839,
+    "error_odom_pico_m": 0.0011008961984832681,
+    "v_max_m_s": 0.44999993895802526,
+    "muestras_obstaculo": 150,
+    "muestras_dato_vencido": 0,
+    "muestras_enclavado": 0
+  },
+  {
+    "caso": 2,
+    "error_final_m": 0.052139011974976189,
+    "error_odom_pico_m": 0.086398728019207921,
+    "v_max_m_s": 0.44999869870020448,
+    "muestras_obstaculo": 0,
+    "muestras_dato_vencido": 93,
+    "muestras_enclavado": 55
+  }
+]

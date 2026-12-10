@@ -1,0 +1,42 @@
+{
+  "origen_urdf": "mechanical system/estudios/fase9_e02/urdf/aether_r07_e02.urdf",
+  "sha256_urdf": "67a76d8bee2085cc1f0b64f95a3605c6523b51921a97b7710776a95aed036c78",
+  "origen_traza": "control cinematica dinamica/estudios/fase9_e02/maniobra_2kg_e02.csv",
+  "sha256_traza": "90e413f8f4b137be3a5fd11c0a6003a1d11cb83887ecbe3d8f4509eb142efd1d",
+  "masa_carga_kg": 2.0,
+  "muestras": 1489,
+  "duracion_s": 37.2,
+  "error_reconstruccion_tcp_medido_m": 1.211822544300728e-14,
+  "error_reconstruccion_tcp_referencia_m": 7.731011545854509e-15,
+  "pico_error_seguimiento_tcp_mm": 2.5916308294227144,
+  "tiempo_pico_tcp_s": 14.05,
+  "pico_error_base_mm": 2.08206603871151,
+  "muestras_traccion": 441,
+  "muestras_manipulacion": 880,
+  "muestras_con_permisos_simultaneos": 0,
+  "picos_par_Nm": [
+    0.058520232023014,
+    29.4450599984235,
+    24.4861506542114,
+    0.0194470367304788,
+    0.0957851571617857,
+    0.00109423087248462
+  ],
+  "pose_final_base_m_rad": [
+    1.50000034021775,
+    1.416802888536e-07,
+    0.436332292492533
+  ],
+  "tcp_final_m": [
+    2.052848242796417,
+    0.25779731365172837,
+    0.7799998511646757
+  ],
+  "elevacion_tcp_final_desde_camara_deg": 70.10919217056528,
+  "instantes_poses_s": [
+    0.0,
+    5.5,
+    17.9,
+    35.8
+  ]
+}

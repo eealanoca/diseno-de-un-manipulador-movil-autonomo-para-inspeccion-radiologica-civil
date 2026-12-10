@@ -1,0 +1,2 @@
+[1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="js6300_m21_nube"]/model[@name="aether"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:/aether/control cinematica dinamica/estudios/js6300_m23/cruce_anticipado/nube_3d/mundo_percepcion.sdf:L3967]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+Gazebo Harmonic, iteraciones solicitadas: 361

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AETHER | Estación de mando</title>
+<style>
+:root{color-scheme:light;--ink:#18313d;--sub:#4d6571;--line:#c7d7de;--accent:#076c78;--alarm:#a33130}
+*{box-sizing:border-box}body{margin:0;background:#edf3f5;color:var(--ink);font:16px Georgia,serif}
+header{background:#102935;color:white;display:flex;justify-content:space-between;align-items:center;
+padding:21px max(3vw,22px);gap:14px} h1{font-size:29px;margin:0} header p{margin:4px 0 0;color:#ccdde3}
+header span{padding:6px 11px;border:1px solid #7dabb5;border-radius:5px;text-align:center}
+main{max-width:1480px;margin:auto;padding:20px max(3vw,15px);display:grid;grid-template-columns:minmax(420px,1fr) minmax(295px,390px);gap:17px}
+section{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;break-inside:avoid}
+h2{margin:0 0 11px;font-size:21px} h3{font-size:17px;margin:8px 0}
+canvas{display:block;width:100%;height:auto;background:#f8fbfc;border:1px solid #dce7eb;border-radius:5px}
+aside{display:grid;align-content:start;gap:15px}
+nav,.row,.cmd{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0;align-items:center}
+button{padding:9px 13px;font:600 14px system-ui;color:var(--ink);background:#eaf2f4;border:1px solid #9db6bf;border-radius:5px;cursor:pointer}
+button:hover{background:#d9eaee}button:focus-visible{outline:3px solid #e0a051;outline-offset:2px}
+button[aria-pressed="true"],.active{color:#fff;background:var(--accent);border-color:var(--accent)}
+.stop{background:var(--alarm);color:white;border-color:var(--alarm)}.stop:hover{background:#812020}
+button:disabled{opacity:.45;cursor:default}
+.cmd{display:grid;grid-template-columns:repeat(3,minmax(50px,90px));justify-content:center}
+.cmd button{touch-action:none;padding:11px 5px}.cmd button:first-child{grid-column:2}.cmd button:nth-child(2){grid-column:1;grid-row:2}.cmd button:nth-child(3){grid-column:3;grid-row:2}.cmd button:nth-child(4){grid-column:2;grid-row:3}
+dl{display:grid;grid-template-columns:1fr auto;gap:6px 14px;margin:10px 0 0}dt{color:var(--sub)}dd{margin:0;font-variant-numeric:tabular-nums;font-weight:bold}
+.status{min-height:2.35em;margin:4px 0;color:var(--sub)}.alarm{color:var(--alarm);font-weight:bold}
+footer{font-size:14px;color:var(--sub);padding:0 3vw 18px}
+video{width:100%;max-height:430px;display:block;margin-top:8px;background:#173440}
+details{margin-top:14px}
+@media(max-width:830px){main{grid-template-columns:1fr}header{align-items:flex-start}canvas{max-height:440px}aside{grid-template-columns:1fr} }
+</style>
+<header><div><h1>AETHER · Estación de mando</h1><p>Inspección virtual del bastidor de transferencia</p></div><span>Banco de simulación</span></header>
+<main>
+<div>
+<section><h2>Planta y estado del robot</h2><canvas id="mapa" width="760" height="590" aria-label="Planta del recinto y pose del robot"></canvas>
+<div class="row"><span id="mensaje" role="status" aria-live="polite" class="status">Conectando con el banco</span></div>
+<details><summary>Video sincronizado de la misión automática</summary><video controls preload="none" src="/mision.mp4"></video></details></section>
+</div>
+<aside>
+<section><h2>Mando de la base</h2>
+<nav aria-label="Modo"><button data-accion="autonomo" aria-pressed="false">Automático</button><button data-accion="manual" aria-pressed="false">Manual</button><button data-accion="pausa" aria-pressed="true">Pausa</button></nav>
+<div class="cmd" aria-label="Velocidad manual">
+<button data-drive="1,0" aria-label="Avanzar">Avanzar</button><button data-drive="0,1" aria-label="Girar a la izquierda">Izquierda</button>
+<button data-drive="0,-1" aria-label="Girar a la derecha">Derecha</button><button data-drive="-1,0" aria-label="Retroceder">Retroceder</button></div>
+<p class="status">En manual, mantén pulsado un botón o una flecha del teclado. El brazo permanece en estiba.</p>
+<div class="row"><button data-accion="emergencia" class="stop">Paro de emergencia</button><button data-accion="rearmar">Rearmar</button><button data-accion="reiniciar">Reiniciar</button></div>
+</section>
+<section><h2>LiDAR</h2><canvas id="lidar" width="380" height="208" aria-label="Barrido frontal y retornos del LiDAR"></canvas>
+<dl><dt>Margen de la base</dt><dd id="margen">—</dd><dt>Velocidad</dt><dd id="velocidad">—</dd>
+<dt>Brazo</dt><dd id="brazo">—</dd><dt>Dosis de la traza virtual</dt><dd id="dosis">—</dd></dl>
+</section>
+</aside></main>
+<footer>Planta y barrido se actualizan con el estado del banco. Dosis y video corresponden al recorrido automático de Simscape.</footer>
+<script>
+"use strict";
+const select=s=>document.querySelector(s), botones=[...document.querySelectorAll("[data-drive]")];
+let geo, estado, timer=null, pulsacion=null, actualizando=false;
+const COL={ink:"#18313d",sub:"#617b86",cyan:"#067986",orange:"#c87535",line:"#b4c9d2"};
+function accion(a,v=0,w=0) {
+  return fetch("/mando",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({accion:a,v,w})}).catch(()=>{});
+}
+function detener() {
+  if(timer!==null){clearInterval(timer);timer=null;accion("velocidad");}
+  if(pulsacion)pulsacion.classList.remove("active");
+  pulsacion=null;
+}
+function mover(b) {
+  if(!estado||estado.modo!=="manual"||estado.emergencia||pulsacion===b)return;
+  detener();
+  pulsacion=b;b.classList.add("active");
+  const [v,w]=b.dataset.drive.split(",").map(Number);
+  const emitir=()=>accion("velocidad",v*.22,w*.60);
+  emitir();timer=setInterval(emitir,85);
+}
+for(const b of botones){
+  b.addEventListener("pointerdown",e=>{e.preventDefault();b.setPointerCapture(e.pointerId);mover(b)});
+  for(const ev of ["pointerup","pointercancel","lostpointercapture"])b.addEventListener(ev,detener);
+}
+for(const b of document.querySelectorAll("[data-accion]"))b.addEventListener("click",()=>{detener();accion(b.dataset.accion)});
+const keys={ArrowUp:0,ArrowLeft:1,ArrowRight:2,ArrowDown:3};
+window.addEventListener("keydown",e=>{if(e.key in keys){e.preventDefault();mover(botones[keys[e.key]])}});
+window.addEventListener("keyup",e=>{if(e.key in keys)detener()});
+window.addEventListener("blur",detener);
+document.addEventListener("visibilitychange",()=>{if(document.hidden)detener()});
+function path(ctx,p){
+ ctx.beginPath();p.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));
+}
+function planta(){
+ const c=select("#mapa"),ctx=c.getContext("2d");
+ const P=([x,y])=>[115+(x+2.65)*34,29+(13.6-y)*31];
+ ctx.clearRect(0,0,c.width,c.height);
+ for(const b of geo.cajas){
+   const [x,y]=b.lo,[X,Y]=b.hi;
+   path(ctx,(b.perfil||[[x,y],[X,y],[X,Y],[x,Y]]).map(P));
+   ctx.closePath();ctx.fillStyle=b.nombre.startsWith("muro")?"#aebfc7":b.color;
+   ctx.fill();ctx.strokeStyle="#7b949e";ctx.lineWidth=.6;ctx.stroke();
+ }
+ path(ctx,geo.ruta.map(P));ctx.setLineDash([6,5]);ctx.strokeStyle=COL.cyan;ctx.lineWidth=2;ctx.stroke();
+ ctx.setLineDash([]);
+ const [x,y,psi]=estado.pose,[u,v]=P([x,y]);
+ ctx.fillStyle=COL.orange;ctx.beginPath();ctx.arc(u,v,8,0,2*Math.PI);ctx.fill();
+ path(ctx,[[u,v],[u+14*Math.cos(psi),v-14*Math.sin(psi)]]);ctx.strokeStyle=COL.ink;ctx.lineWidth=3;ctx.stroke();
+ ctx.fillStyle=COL.ink;ctx.font="17px Georgia";ctx.fillText("N ↑",42,55);
+ ctx.fillText("Trayectoria automática",20,572);
+ ctx.fillText("t = "+estado.t_s.toFixed(1)+" s",633,572);
+}
+function barrido(){
+ const c=select("#lidar"),ctx=c.getContext("2d"),x=c.width/2,y=c.height-22,scale=42;
+ ctx.clearRect(0,0,c.width,c.height);
+ ctx.strokeStyle=COL.line;ctx.fillStyle=COL.sub;ctx.font="12px Georgia";
+ for(let i=1;i<=4;i++){ctx.beginPath();ctx.arc(x,y,i*scale,Math.PI*1.083,Math.PI*1.917);ctx.stroke();ctx.fillText(i+" m",x+scale*i*.89,y-12);}
+ estado.rangos.forEach((r,i)=>{
+  if(r===null)return;
+  const a=geo.angulos[i],b=estado.bastidor.includes(i);
+  ctx.fillStyle=b?COL.orange:COL.cyan;ctx.beginPath();
+  ctx.arc(x+r*scale*Math.sin(a),y-r*scale*Math.cos(a),2,0,2*Math.PI);ctx.fill();
+ });
+ ctx.fillStyle=COL.ink;ctx.fillText("Posición del sensor",x-49,y+17);
+}
+async function estadoNuevo(){
+ if(!geo||actualizando)return;
+ actualizando=true;
+ try{
+   estado=await(await fetch("/estado")).json();
+   planta();barrido();
+   const msg=select("#mensaje");if(msg.textContent!==estado.motivo)msg.textContent=estado.motivo;
+   msg.className=estado.emergencia?"status alarm":"status";
+   select("#margen").textContent=Math.round(estado.margen_m*1000)+" mm";
+   select("#velocidad").textContent=estado.v.toFixed(2)+" m/s";
+   select("#brazo").textContent=estado.estiba?"Estibado":"Fuera de estiba";
+   select("#dosis").textContent=estado.campo_dosis_replay_Gy.toFixed(2)+" Gy(Si)";
+   for(const b of botones)b.disabled=estado.modo!=="manual"||estado.emergencia;
+   for(const b of document.querySelectorAll("nav button")) b.setAttribute("aria-pressed",b.dataset.accion===estado.modo);
+ }catch{detener();select("#mensaje").textContent="Banco desconectado";}
+ finally{actualizando=false;}
+}
+fetch("/geometria").then(r=>r.json()).then(g=>{geo=g;estadoNuevo();setInterval(estadoNuevo,120)});
+</script></html>

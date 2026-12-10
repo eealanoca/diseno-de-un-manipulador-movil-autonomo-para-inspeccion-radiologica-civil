@@ -1,0 +1,61 @@
+{
+  "revision": "AETHER-M07-R07",
+  "carga_kg": 2.0,
+  "comparacion_sobrecargas": {
+    "estatica": {
+      "coeficiente": 1.25,
+      "masa_kg": 2.5,
+      "pares_pico_Nm": [
+        0.0,
+        31.63466844305953,
+        26.92632843720049,
+        0.017683015802075975,
+        0.026176166865172393,
+        1.700089519861901e-18
+      ],
+      "fuerzas_resultantes_juntas_N": [
+        141.1714825058028,
+        109.45930538505169,
+        68.09953153337148,
+        48.24968192240188,
+        41.30633644579293,
+        36.72923904751109
+      ],
+      "margen_minimo_mm": 51.51613276512058,
+      "muestras": 193
+    },
+    "dinamica": {
+      "coeficiente": 1.1,
+      "masa_kg": 2.2,
+      "pares_pico_Nm": [
+        0.016563082331632107,
+        30.5039934377062,
+        25.511253841557984,
+        0.017743145560714903,
+        0.1062126285629756,
+        4.470343683495484e-05
+      ],
+      "fuerzas_resultantes_juntas_N": [
+        139.08160556873045,
+        107.36949259594806,
+        66.00989502154728,
+        46.07572989075892,
+        39.018350436514666,
+        34.36322581980358
+      ],
+      "margen_minimo_mm": 52.80519795081196,
+      "muestras": 193
+    }
+  },
+  "rutas_recogida_entrega_m": {
+    "S01": 10.5,
+    "S02": 11.5
+  },
+  "criterios": {
+    "estabilidad_manejo_nominal": true,
+    "estabilidad_transporte_nominal": true,
+    "adherencia_presupuesta": true,
+    "sobrecarga_estatica": true,
+    "sobrecarga_dinamica": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mensajes_dosimetro": 626,
+  "consignas": 626,
+  "fase_final": 8,
+  "periodo_control_s": 0.2,
+  "piloto": false,
+  "t_final_s": 125.4
+}

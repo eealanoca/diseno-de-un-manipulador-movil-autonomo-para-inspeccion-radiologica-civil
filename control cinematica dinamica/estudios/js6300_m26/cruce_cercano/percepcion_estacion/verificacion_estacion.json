@@ -1,0 +1,154 @@
+{
+  "lidar": {
+    "tolerancia_superficie_m": 0.015,
+    "retornos_minimos_por_muestra": 3,
+    "total_muestras": 769,
+    "modelos": {
+      "soporte_toma": {
+        "antes": {
+          "muestras": 358,
+          "muestras_con_evidencia": 74,
+          "primera_evidencia_mision_s": 48.4,
+          "maximo": 474,
+          "tiempo_maximo_mision_s": 68.4
+        },
+        "maniobra": {
+          "muestras": 112,
+          "muestras_con_evidencia": 112,
+          "primera_evidencia_mision_s": 71.6,
+          "maximo": 437,
+          "tiempo_maximo_mision_s": 71.6
+        },
+        "despues": {
+          "muestras": 299,
+          "muestras_con_evidencia": 10,
+          "primera_evidencia_mision_s": 94.0,
+          "maximo": 456,
+          "tiempo_maximo_mision_s": 94.2
+        }
+      },
+      "soporte_entrega": {
+        "antes": {
+          "muestras": 358,
+          "muestras_con_evidencia": 64,
+          "primera_evidencia_mision_s": 50.0,
+          "maximo": 385,
+          "tiempo_maximo_mision_s": 68.6
+        },
+        "maniobra": {
+          "muestras": 112,
+          "muestras_con_evidencia": 112,
+          "primera_evidencia_mision_s": 71.6,
+          "maximo": 351,
+          "tiempo_maximo_mision_s": 71.6
+        },
+        "despues": {
+          "muestras": 299,
+          "muestras_con_evidencia": 7,
+          "primera_evidencia_mision_s": 94.0,
+          "maximo": 351,
+          "tiempo_maximo_mision_s": 94.0
+        }
+      },
+      "cupon_inspeccion": {
+        "antes": {
+          "muestras": 358,
+          "muestras_con_evidencia": 20,
+          "primera_evidencia_mision_s": 59.4,
+          "maximo": 21,
+          "tiempo_maximo_mision_s": 63.0
+        },
+        "maniobra": {
+          "muestras": 112,
+          "muestras_con_evidencia": 0,
+          "primera_evidencia_mision_s": null,
+          "maximo": 0,
+          "tiempo_maximo_mision_s": 71.6
+        },
+        "despues": {
+          "muestras": 299,
+          "muestras_con_evidencia": 4,
+          "primera_evidencia_mision_s": 94.4,
+          "maximo": 16,
+          "tiempo_maximo_mision_s": 94.8
+        }
+      }
+    }
+  },
+  "rgb": {
+    "criterio": "Caja proyectada dentro del encuadre, sin resolver oclusión ni color",
+    "area_minima_px2": 4,
+    "total_muestras": 711,
+    "modelos": {
+      "soporte_toma": {
+        "antes": {
+          "muestras": 333,
+          "muestras_con_evidencia": 112,
+          "primera_evidencia_mision_s": 26.0,
+          "maximo": 113755,
+          "tiempo_maximo_mision_s": 68.8
+        },
+        "maniobra": {
+          "muestras": 106,
+          "muestras_con_evidencia": 106,
+          "primera_evidencia_mision_s": 71.6,
+          "maximo": 99945,
+          "tiempo_maximo_mision_s": 71.6
+        },
+        "despues": {
+          "muestras": 272,
+          "muestras_con_evidencia": 6,
+          "primera_evidencia_mision_s": 94.2,
+          "maximo": 167630,
+          "tiempo_maximo_mision_s": 94.6
+        }
+      },
+      "soporte_entrega": {
+        "antes": {
+          "muestras": 333,
+          "muestras_con_evidencia": 108,
+          "primera_evidencia_mision_s": 26.2,
+          "maximo": 119368,
+          "tiempo_maximo_mision_s": 67.6
+        },
+        "maniobra": {
+          "muestras": 106,
+          "muestras_con_evidencia": 106,
+          "primera_evidencia_mision_s": 71.6,
+          "maximo": 85998,
+          "tiempo_maximo_mision_s": 71.8
+        },
+        "despues": {
+          "muestras": 272,
+          "muestras_con_evidencia": 2,
+          "primera_evidencia_mision_s": 94.2,
+          "maximo": 61789,
+          "tiempo_maximo_mision_s": 94.2
+        }
+      },
+      "cupon_inspeccion": {
+        "antes": {
+          "muestras": 333,
+          "muestras_con_evidencia": 93,
+          "primera_evidencia_mision_s": 26.0,
+          "maximo": 2518,
+          "tiempo_maximo_mision_s": 61.4
+        },
+        "maniobra": {
+          "muestras": 106,
+          "muestras_con_evidencia": 0,
+          "primera_evidencia_mision_s": null,
+          "maximo": 0,
+          "tiempo_maximo_mision_s": 71.6
+        },
+        "despues": {
+          "muestras": 272,
+          "muestras_con_evidencia": 0,
+          "primera_evidencia_mision_s": null,
+          "maximo": 0,
+          "tiempo_maximo_mision_s": 94.2
+        }
+      }
+    }
+  }
+}

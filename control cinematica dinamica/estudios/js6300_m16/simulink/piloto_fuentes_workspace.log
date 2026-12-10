@@ -1,0 +1,16 @@
+{Error using verificar_integracion_dosis_m16 (line 97)
+Error due to multiple causes.
+Caused by:
+    Error using verificar_integracion_dosis_m16 (line 97)
+    Invalid configuration for block 'aether_integracion_dosis_m16/Cota de tasa
+    ROS'. Unable to extrapolate output values after final workspace data value
+    because interpolation is not enabled.
+    Suggested Actions:
+        • Enable interpolation. - Fix
+    Error using verificar_integracion_dosis_m16 (line 97)
+    Invalid configuration for block 'aether_integracion_dosis_m16/Intervalo ROS'.
+    Unable to extrapolate output values after final workspace data value because
+    interpolation is not enabled.
+    Suggested Actions:
+        • Enable interpolation. - Fix
+} 

@@ -1,0 +1,32 @@
+[
+  {
+    "caso": "presupuesto_reducido",
+    "ciclos": 434,
+    "instante_deteccion_s": 0.4,
+    "sello_deteccion_lidar_s": 0.2,
+    "t_holgura_min_s": 75.95,
+    "holgura_min_m": 0.035689439154868385,
+    "desplazamiento_obstaculo_m": 1.08,
+    "t_paso_s": 9.2,
+    "x_paso_m": 0.6365045932623548,
+    "x_obstaculo_al_liberar_m": 1.29,
+    "desvio_lateral_m": 0.11349538005364523,
+    "periodos_parada": [
+      {
+        "desde_s": 2.2,
+        "reanuda_s": 3.8,
+        "duracion_s": 1.6,
+        "modo": "espera"
+      }
+    ],
+    "modos": [
+      "avance",
+      "desvio",
+      "espera",
+      "fin",
+      "retorno"
+    ],
+    "ciclos_preferencia": 216,
+    "candidatas_admisibles_max": 30
+  }
+]

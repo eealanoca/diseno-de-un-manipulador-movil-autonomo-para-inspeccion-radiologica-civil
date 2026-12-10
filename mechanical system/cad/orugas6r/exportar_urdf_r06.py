@@ -1,0 +1,1 @@
+../../../control cinematica dinamica/modelos/exportar_urdf_r06.py

@@ -1,0 +1,64 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Visualización
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Image
+      Name: Entorno LiDAR 3D
+      Enabled: true
+      Topic:
+        Value: /aether/m21/reproduccion/entorno_3d
+        Depth: 5
+        History Policy: Keep Last
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        Transport Hint: raw
+    - Class: rviz_default_plugins/Image
+      Name: Profundidad LiDAR frontal
+      Enabled: false
+      Topic:
+        Value: /aether/m21/reproduccion/imagen_profundidad
+        Depth: 5
+        History Policy: Keep Last
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        Transport Hint: raw
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Nube XYZ original
+      Enabled: false
+      Topic:
+        Value: /aether/m21/reproduccion/points
+        Depth: 5
+        History Policy: Keep Last
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+      Position Transformer: XYZ
+      Color Transformer: AxisColor
+      Axis: X
+      Use Fixed Frame: false
+      Style: Points
+      Size (Pixels): 4
+      Decay Time: 0
+  Enabled: true
+  Global Options:
+    Background Color: 12; 26; 41
+    Fixed Frame: lidar_link
+    Frame Rate: 30
+  Name: root
+  Views:
+    Current:
+      Class: rviz_default_plugins/FPS
+      Name: Vista desde el LiDAR
+      Target Frame: lidar_link
+      Position:
+        X: -0.58
+        Y: 0
+        Z: 0.14
+      Yaw: 0
+      Pitch: 0
+Window Geometry:
+  Width: 1100
+  Height: 680
+  Entorno LiDAR 3D:
+    collapsed: false

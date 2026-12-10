@@ -1,0 +1,1 @@
+../../../control cinematica dinamica/modelos/navegacion_r05.py

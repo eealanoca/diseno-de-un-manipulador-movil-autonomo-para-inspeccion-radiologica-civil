@@ -1,0 +1,29 @@
+{
+  "navegacion_nativa_m26": true,
+  "inicio_mision_s": 71.6,
+  "estacion_en_gazebo": true,
+  "brazo_en_gazebo": true,
+  "inicio_inserto_video_s": 23.8,
+  "reanuda_video_fuente_s": 31.2,
+  "duracion_brazo_simulada_s": 22.28,
+  "factor_maniobra": 1.3,
+  "primer_sensor_camara_s": 71.6,
+  "ultimo_sensor_camara_s": 93.2,
+  "elevacion_maxima_m": 0.08508640288418445,
+  "error_maximo_tcp_urdf_m": 3.554447978966673e-15,
+  "decisiones_registradas": 51,
+  "fotogramas_sensores": 37,
+  "fin_inserto_video_s": 41.0,
+  "zoom_exterior": {
+    "ampliacion_maxima": 4.4,
+    "entrada_s_maniobra": 2.1,
+    "salida_s_maniobra": 2.6,
+    "fundido_s_maniobra": 0.45,
+    "vista_xy_ancho_alto_px": [
+      602,
+      146,
+      664,
+      573
+    ]
+  }
+}

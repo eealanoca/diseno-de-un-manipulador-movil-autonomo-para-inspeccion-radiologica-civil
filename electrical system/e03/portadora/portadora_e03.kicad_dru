@@ -1,0 +1,4 @@
+(version 1)
+(rule "Separación entre primario y secundario"
+  (condition "((A.NetName == '/BAT_P' || A.NetName == '/BAT_R' || A.NetName == '/ON') && (B.NetName == '/V24' || B.NetName == '/RET24')) || ((B.NetName == '/BAT_P' || B.NetName == '/BAT_R' || B.NetName == '/ON') && (A.NetName == '/V24' || A.NetName == '/RET24'))")
+  (constraint clearance (min 3.2mm)))

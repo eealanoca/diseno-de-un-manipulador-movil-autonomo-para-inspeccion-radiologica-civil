@@ -1,0 +1,14 @@
+Modelo articular nativo listo para el ensayo de 34.000 s.
+                    version: '25.2.0.2998904 (R2025b)'
+                     modelo: 'aether_brazo_lazo_cerrado.slx'
+                  periodo_s: 0.0200
+       retraso_referencia_s: 0.0200
+                masa_TCP_kg: 2
+      referencias_recibidas: 1176
+             ultimo_sello_s: 23.5000
+    tiempo_final_simulado_s: 23.5200
+                  terminado: 1
+                 proteccion: 0
+             muestras_pinza: 413
+           pares_maximos_Nm: [2.8845 27.1868 28.3455 0.3874 0.6552 0.0176]
+

@@ -1,0 +1,9 @@
+{
+  "revision": "M12",
+  "casos": 3,
+  "retornos_por_barrido": 21,
+  "cuadros_visor": 360,
+  "muestras_simscape": 4219,
+  "celdas_aire": 14400,
+  "puntos_campo": 489710
+}

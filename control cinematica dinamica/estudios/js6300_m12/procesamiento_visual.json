@@ -1,0 +1,34 @@
+{
+  "paso_m": 0.08,
+  "sigma_m": 0.19,
+  "radio_m": 0.46,
+  "puntos_nativos": 19208,
+  "puntos_continuos": 489710,
+  "niveles": [
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0,
+    8000.0
+  ],
+  "triangulos_por_nivel": [
+    6,
+    1011,
+    189,
+    419,
+    639,
+    222
+  ],
+  "malla": [
+    146,
+    135,
+    47
+  ],
+  "campo_sha256": "ef520e2925ecde089b45790a62884841bbf3e57d107399dd2e782ca3e91d3351",
+  "celdas_aire": 23934,
+  "elevado_aire_con_puntuacion": 19303,
+  "sumergido_aire_con_puntuacion": 0,
+  "sumergido_pico_aire_Gy_h": 0.0,
+  "elevado_pico_aire_Gy_h": 191764.3901465364
+}

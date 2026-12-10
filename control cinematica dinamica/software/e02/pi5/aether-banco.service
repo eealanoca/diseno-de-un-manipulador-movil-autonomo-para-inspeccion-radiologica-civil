@@ -1,0 +1,14 @@
+[Unit]
+Description=AETHER ROS 2 Jazzy, diagnóstico de banco
+After=network.target
+
+[Service]
+Type=simple
+EnvironmentFile=-%h/.config/aether/banco_pi.env
+ExecStart=%h/.local/state/aether/pi/bin/iniciar_banco
+Restart=on-failure
+RestartSec=3s
+TimeoutStopSec=12s
+
+[Install]
+WantedBy=default.target

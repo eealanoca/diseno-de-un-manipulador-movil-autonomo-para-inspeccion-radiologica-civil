@@ -1,0 +1,55 @@
+{
+  "sha256_pesos": "8556218d48143d63249a13b763dccd49988ad8a1dadc0eead4b73e8c59d30092",
+  "ensayos": 120,
+  "exitos": 117,
+  "decisiones": 6802,
+  "decisiones_con_alternativas": 3504,
+  "decisiones_distintas_heuristica_misma_observacion": 1690,
+  "cantidad_por_accion": {
+    "+X": 1005,
+    "-X": 1285,
+    "+Y": 340,
+    "-Y": 945,
+    "+Z": 1401,
+    "-Z": 1826
+  },
+  "inferencia_us_mediana": 48.539,
+  "inferencia_us_p95": 62.018,
+  "plan_brazo": {
+    "por_fase": {
+      "aproximar": {
+        "decisiones": 14,
+        "con_alternativas": 10,
+        "difieren_de_heuristica": 7
+      },
+      "bajar_agarre": {
+        "decisiones": 5,
+        "con_alternativas": 0,
+        "difieren_de_heuristica": 0
+      },
+      "levantar": {
+        "decisiones": 5,
+        "con_alternativas": 0,
+        "difieren_de_heuristica": 0
+      },
+      "trasladar": {
+        "decisiones": 17,
+        "con_alternativas": 14,
+        "difieren_de_heuristica": 3
+      },
+      "bajar_deposito": {
+        "decisiones": 5,
+        "con_alternativas": 0,
+        "difieren_de_heuristica": 0
+      },
+      "retirar": {
+        "decisiones": 5,
+        "con_alternativas": 0,
+        "difieren_de_heuristica": 0
+      }
+    },
+    "decisiones": 51,
+    "con_alternativas": 24,
+    "difieren_de_heuristica": 10
+  }
+}

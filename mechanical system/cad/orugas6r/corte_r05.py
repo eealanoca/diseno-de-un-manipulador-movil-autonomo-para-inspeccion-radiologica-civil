@@ -1,0 +1,1 @@
+../../../control cinematica dinamica/modelos/corte_r05.py

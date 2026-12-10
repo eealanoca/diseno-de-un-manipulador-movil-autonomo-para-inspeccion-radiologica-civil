@@ -1,0 +1,70 @@
+[
+  {
+    "caso": "cruce_cercano",
+    "ciclos": 89,
+    "instante_deteccion_s": 0.4,
+    "sello_deteccion_lidar_s": 0.2,
+    "t_holgura_min_s": 6.62,
+    "holgura_min_m": 0.09458858257801722,
+    "desplazamiento_obstaculo_m": 1.08,
+    "t_paso_s": 9.2,
+    "x_paso_m": 0.6365045932623548,
+    "x_obstaculo_al_liberar_m": 1.29,
+    "desvio_lateral_m": 0.11349538005364523,
+    "periodos_parada": [
+      {
+        "desde_s": 2.2,
+        "reanuda_s": 3.8,
+        "duracion_s": 1.6,
+        "modo": "espera"
+      }
+    ],
+    "modos": [
+      "avance",
+      "desvio",
+      "espera",
+      "fin"
+    ],
+    "ciclos_preferencia": 88,
+    "candidatas_admisibles_max": 25,
+    "ciclos_simulink": 89,
+    "error_max_actuacion": 1.1102230246251565e-16
+  },
+  {
+    "caso": "cruce_anticipado",
+    "ciclos": 89,
+    "instante_deteccion_s": 0.4,
+    "sello_deteccion_lidar_s": 0.2,
+    "t_holgura_min_s": 8.16,
+    "holgura_min_m": 0.10723273033746389,
+    "desplazamiento_obstaculo_m": 0.9299999999999999,
+    "t_paso_s": 11.2,
+    "x_paso_m": 0.46427320071098777,
+    "x_obstaculo_al_liberar_m": 1.14,
+    "desvio_lateral_m": 0.2857267726050122,
+    "periodos_parada": [
+      {
+        "desde_s": 6.6,
+        "reanuda_s": 6.8,
+        "duracion_s": 0.2,
+        "modo": "espera"
+      },
+      {
+        "desde_s": 7.4,
+        "reanuda_s": 7.6,
+        "duracion_s": 0.2,
+        "modo": "espera"
+      }
+    ],
+    "modos": [
+      "avance",
+      "desvio",
+      "espera",
+      "fin"
+    ],
+    "ciclos_preferencia": 86,
+    "candidatas_admisibles_max": 26,
+    "ciclos_simulink": 89,
+    "error_max_actuacion": 1.1102230246251565e-16
+  }
+]

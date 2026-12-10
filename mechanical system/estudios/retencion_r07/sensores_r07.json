@@ -1,0 +1,31 @@
+{
+  "LiDAR": {
+    "rayos": 19,
+    "oclusiones": []
+  },
+  "camara": {
+    "rayos": 84,
+    "oclusiones": []
+  },
+  "pose_deg": [
+    0,
+    129,
+    -167,
+    0,
+    -52,
+    0
+  ],
+  "intervalo_lidar_grados": [
+    -45,
+    45
+  ],
+  "intervalo_camara_h_grados": [
+    -33,
+    33
+  ],
+  "intervalo_camara_v_grados": [
+    -21,
+    21
+  ],
+  "largo_rayos_m": 0.81
+}

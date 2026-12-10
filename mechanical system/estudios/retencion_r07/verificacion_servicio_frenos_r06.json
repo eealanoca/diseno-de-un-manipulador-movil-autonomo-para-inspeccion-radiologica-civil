@@ -1,0 +1,102 @@
+{
+  "I": [
+    {
+      "etapa": "cuerpo comercial",
+      "muestras_mm": [
+        0.7,
+        4.0,
+        12.0,
+        24.0,
+        48.0,
+        95.0
+      ],
+      "cruces": []
+    },
+    {
+      "etapa": "cubo tras liberar anillo DIN 471",
+      "muestras_mm": [
+        0.7,
+        4.0,
+        12.0,
+        24.0,
+        48.0,
+        95.0
+      ],
+      "cruces": []
+    },
+    {
+      "etapa": "pernos M6 desde el exterior",
+      "muestras_mm": [
+        0.7,
+        4.0,
+        12.0,
+        24.0,
+        48.0,
+        95.0
+      ],
+      "cruces": []
+    },
+    {
+      "etapa": "contraplato y separadores",
+      "muestras_mm": [
+        0.7,
+        4.0,
+        12.0,
+        24.0,
+        48.0,
+        95.0
+      ],
+      "cruces": []
+    }
+  ],
+  "D": [
+    {
+      "etapa": "cuerpo comercial",
+      "muestras_mm": [
+        0.7,
+        4.0,
+        12.0,
+        24.0,
+        48.0,
+        95.0
+      ],
+      "cruces": []
+    },
+    {
+      "etapa": "cubo tras liberar anillo DIN 471",
+      "muestras_mm": [
+        0.7,
+        4.0,
+        12.0,
+        24.0,
+        48.0,
+        95.0
+      ],
+      "cruces": []
+    },
+    {
+      "etapa": "pernos M6 desde el exterior",
+      "muestras_mm": [
+        0.7,
+        4.0,
+        12.0,
+        24.0,
+        48.0,
+        95.0
+      ],
+      "cruces": []
+    },
+    {
+      "etapa": "contraplato y separadores",
+      "muestras_mm": [
+        0.7,
+        4.0,
+        12.0,
+        24.0,
+        48.0,
+        95.0
+      ],
+      "cruces": []
+    }
+  ]
+}

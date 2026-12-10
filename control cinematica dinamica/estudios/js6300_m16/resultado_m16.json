@@ -1,0 +1,237 @@
+{
+  "campo": {
+    "dimensiones_zxy": [
+      12,
+      59,
+      54
+    ],
+    "celdas_nativas": 23829,
+    "celdas_respaldo_vecinal": 7970,
+    "celdas_sin_soporte": 6433,
+    "k_sigma": 2.0,
+    "pasadas_vecinales": 3,
+    "tasa_sin_soporte_Gy_s": 0.001
+  },
+  "casos": {
+    "nominal": {
+      "fase_final": 8,
+      "motivo": "inspeccion_completada",
+      "inspeccion": true,
+      "consignas": 630,
+      "tiempo_s": 126.2,
+      "distancia_total_m": 38.06376564582221,
+      "distancia_hasta_retorno_m": 19.03642565802534,
+      "tiempo_hasta_retorno_s": 66.6,
+      "punto_retorno_m": [
+        11.136035631341358,
+        6.370683129645422
+      ],
+      "distancia_min_bastidor_m": 1.1852821645396987,
+      "error_base_m": 0.008881020467692725,
+      "max_velocidad_medida_m_s": 0.45999999999999674,
+      "edad_max_lidar_s": 0.20000000000000284,
+      "edad_max_camara_s": 0.20000000000000284,
+      "recursos_s": 181.3,
+      "rss_max_kib": 1783036,
+      "cota_dosis_Gy": {
+        "dosimetro": 3.828325513545318,
+        "computadora": 3.8958009565879226,
+        "convertidor": 3.838775360617668,
+        "lidar": 3.8148056485944233,
+        "camara": 3.7837366119456797,
+        "supervisor": 3.8481074221318705,
+        "logica_5V": 3.7673011479377454,
+        "adaptador_can": 3.7696487754385077,
+        "driver_pinza": 3.8286412589365395
+      },
+      "tasa_max_Gy_s": {
+        "dosimetro": 0.17991382953009571,
+        "computadora": 0.2076763360498775,
+        "convertidor": 0.18279972852323545,
+        "lidar": 0.18212552291431086,
+        "camara": 0.18128878924069597,
+        "supervisor": 0.20528703555085595,
+        "logica_5V": 0.18218663736435267,
+        "adaptador_can": 0.1832688730509156,
+        "driver_pinza": 0.20429342843559212
+      },
+      "presupuesto_Gy": {
+        "dosimetro": 8.0,
+        "computadora": 8.0,
+        "convertidor": 8.0,
+        "lidar": 8.0,
+        "camara": 6.0,
+        "supervisor": 8.0,
+        "logica_5V": 8.0,
+        "adaptador_can": 8.0,
+        "driver_pinza": 8.0
+      },
+      "muestras_respaldo": {
+        "dosimetro": 136,
+        "computadora": 136,
+        "convertidor": 136,
+        "lidar": 136,
+        "camara": 136,
+        "supervisor": 137,
+        "logica_5V": 137,
+        "adaptador_can": 137,
+        "driver_pinza": 137
+      },
+      "reserva_al_iniciar_regreso_Gy": {
+        "dosimetro": 2.8961530562487354,
+        "computadora": 3.0734373536308173,
+        "convertidor": 2.979471755444507,
+        "lidar": 2.9801330380373603,
+        "camara": 2.9684982806098787,
+        "supervisor": 2.9770938951190518,
+        "logica_5V": 2.7348907980869805,
+        "adaptador_can": 2.96498503067192,
+        "driver_pinza": 2.9573964357166456
+      },
+      "margen_minimo_reserva_Gy": {
+        "dosimetro": 0.006830989244068055,
+        "computadora": 0.0069442563473264,
+        "convertidor": 0.0069442563473264,
+        "lidar": 0.006648541536784342,
+        "camara": 0.0069442563473264,
+        "supervisor": 0.0069442563473264,
+        "logica_5V": 0.0069442563473264,
+        "adaptador_can": 0.0069442563473264,
+        "driver_pinza": 0.0069442563473264
+      },
+      "utilizacion_tramo_rechazado_046": null,
+      "componente_limitante": "camara",
+      "margen_final_Gy_camara": 2.2162633880543203,
+      "tiempo_perm_al_regreso_s": 30.657412846835992,
+      "primer_crucero_rapido_s": 46.8,
+      "tasa_camara_al_acelerar_Gy_s": 0.11068943360104329,
+      "tiempo_perm_al_acelerar_s": 20.303998985924746
+    },
+    "reserva_baja": {
+      "fase_final": 8,
+      "motivo": "reserva_insuficiente",
+      "inspeccion": false,
+      "consignas": 418,
+      "tiempo_s": 83.8,
+      "distancia_total_m": 25.317005404642206,
+      "distancia_hasta_retorno_m": 12.60764943972364,
+      "tiempo_hasta_retorno_s": 39.8,
+      "punto_retorno_m": [
+        7.2136969859816995,
+        10.084051431934013
+      ],
+      "distancia_min_bastidor_m": 4.642145493714755,
+      "error_base_m": 0.008857214479595846,
+      "max_velocidad_medida_m_s": 0.4671862633754785,
+      "edad_max_lidar_s": 0.20000000000000284,
+      "edad_max_camara_s": 0.20000000000000284,
+      "recursos_s": 115.61,
+      "rss_max_kib": 1798616,
+      "cota_dosis_Gy": {
+        "dosimetro": 0.20846977594106988,
+        "computadora": 0.1728313932214977,
+        "convertidor": 0.18069320491624596,
+        "lidar": 0.20447620923874735,
+        "camara": 0.19432747583127125,
+        "supervisor": 0.16990670309272585,
+        "logica_5V": 0.19053222045062818,
+        "adaptador_can": 0.18584935024983484,
+        "driver_pinza": 0.17199887044571796
+      },
+      "tasa_max_Gy_s": {
+        "dosimetro": 0.014420283572457213,
+        "computadora": 0.010330708543326596,
+        "convertidor": 0.011437228290867253,
+        "lidar": 0.01596240780451656,
+        "camara": 0.014567871483589664,
+        "supervisor": 0.008992318587666987,
+        "logica_5V": 0.012369201136609921,
+        "adaptador_can": 0.011977281629057486,
+        "driver_pinza": 0.009226114781960294
+      },
+      "presupuesto_Gy": {
+        "dosimetro": 8.0,
+        "computadora": 8.0,
+        "convertidor": 8.0,
+        "lidar": 8.0,
+        "camara": 1.8,
+        "supervisor": 8.0,
+        "logica_5V": 8.0,
+        "adaptador_can": 8.0,
+        "driver_pinza": 8.0
+      },
+      "muestras_respaldo": {
+        "dosimetro": 136,
+        "computadora": 136,
+        "convertidor": 136,
+        "lidar": 136,
+        "camara": 136,
+        "supervisor": 137,
+        "logica_5V": 137,
+        "adaptador_can": 137,
+        "driver_pinza": 137
+      },
+      "reserva_al_iniciar_regreso_Gy": {
+        "dosimetro": 0.25465521688810183,
+        "computadora": 0.19660887868484966,
+        "convertidor": 0.2091260870717271,
+        "lidar": 0.24079311607930942,
+        "camara": 0.2280012341967225,
+        "supervisor": 0.1977378842765076,
+        "logica_5V": 0.2322847585033917,
+        "adaptador_can": 0.21446160707319262,
+        "driver_pinza": 0.20067588562157912
+      },
+      "margen_minimo_reserva_Gy": {
+        "dosimetro": 0.006833645963209088,
+        "computadora": 0.006948314554191946,
+        "convertidor": 0.006948314554191952,
+        "lidar": 0.0066523206755823815,
+        "camara": 0.006948314554191946,
+        "supervisor": 0.006948314554191946,
+        "logica_5V": 0.006948314554191946,
+        "adaptador_can": 0.006948314554191946,
+        "driver_pinza": 0.006948314554191945
+      },
+      "utilizacion_tramo_rechazado_046": 1.174683447237166,
+      "componente_limitante": "camara",
+      "margen_final_Gy_camara": 1.6056725241687289,
+      "tiempo_perm_al_regreso_s": 114.63115527246138,
+      "primer_crucero_rapido_s": 39.2,
+      "tasa_camara_al_acelerar_Gy_s": 0.008627278105400815,
+      "tiempo_perm_al_acelerar_s": 180.2865869118401
+    },
+    "sin_soporte": {
+      "fase_final": 12,
+      "motivo": "dosimetria_no_disponible",
+      "inspeccion": false,
+      "consignas": 1,
+      "tiempo_s": 0.4,
+      "distancia_total_m": 0.0,
+      "distancia_hasta_retorno_m": 0.0,
+      "tiempo_hasta_retorno_s": 0.4,
+      "punto_retorno_m": [
+        0.7499999615488495,
+        3.8999819740414834
+      ],
+      "distancia_min_bastidor_m": 9.507896046572395,
+      "error_base_m": 1.8025999526525835e-05,
+      "max_velocidad_medida_m_s": 0.00020286236904931305,
+      "edad_max_lidar_s": 0.2,
+      "edad_max_camara_s": 0.2,
+      "recursos_s": 7.82,
+      "rss_max_kib": 1782444,
+      "canales_invalidos": [
+        "dosimetro",
+        "computadora",
+        "convertidor",
+        "lidar",
+        "camara",
+        "supervisor",
+        "logica_5V",
+        "adaptador_can",
+        "driver_pinza"
+      ]
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "muestras": 1115,
+  "vertices_por_eslabon": [
+    20549,
+    18412,
+    14385,
+    19053,
+    17749,
+    31957
+  ],
+  "criterio": "Menor separacion L-infinito firmada de vértices muestreados a la caja.",
+  "minimo_global": {
+    "zona": "j6_toma",
+    "separacion_envolvente_m": 0.0026456799209814696,
+    "t_s": 20.02
+  },
+  "por_zona": {
+    "j1_toma": {
+      "separacion_envolvente_m": 0.2105646155318492,
+      "t_s": 5.8
+    },
+    "j1_entrega": {
+      "separacion_envolvente_m": 0.27556461553185024,
+      "t_s": 5.8
+    },
+    "j2_toma": {
+      "separacion_envolvente_m": 0.2278726457712541,
+      "t_s": 5.88
+    },
+    "j2_entrega": {
+      "separacion_envolvente_m": 0.29287264577125516,
+      "t_s": 5.88
+    },
+    "j3_toma": {
+      "separacion_envolvente_m": 0.12179112884037155,
+      "t_s": 20.04
+    },
+    "j3_entrega": {
+      "separacion_envolvente_m": 0.1516455833638853,
+      "t_s": 19.74
+    },
+    "j4_toma": {
+      "separacion_envolvente_m": 0.05392250525688225,
+      "t_s": 20.34
+    },
+    "j4_entrega": {
+      "separacion_envolvente_m": 0.08584875049138169,
+      "t_s": 20.08
+    },
+    "j5_toma": {
+      "separacion_envolvente_m": 0.03992299393730425,
+      "t_s": 1.54
+    },
+    "j5_entrega": {
+      "separacion_envolvente_m": 0.061234419218860164,
+      "t_s": 19.96
+    },
+    "j6_toma": {
+      "separacion_envolvente_m": 0.0026456799209814696,
+      "t_s": 20.02
+    },
+    "j6_entrega": {
+      "separacion_envolvente_m": 0.018001250177182543,
+      "t_s": 16.52
+    }
+  }
+}

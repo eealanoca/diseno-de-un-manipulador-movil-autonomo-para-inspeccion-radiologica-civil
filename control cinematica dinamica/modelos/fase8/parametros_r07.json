@@ -1,0 +1,42 @@
+{
+  "revision": "AETHER-M07-R07",
+  "alimentacion": {
+    "bus_V": 24.0,
+    "entrada_min_V": 20.0,
+    "voc_min_V": 22.4,
+    "voc_nom_V": 25.6,
+    "resistencia_paquete_y_cable_ohm": 0.09,
+    "capacidad_ejemplo_Ah": 6.0,
+    "fraccion_energia_util": 0.8,
+    "rendimiento_cccc": 0.90,
+    "factor_reserva_electrica": 1.20
+  },
+  "pre_carga": {"capacidad_bus_F": 0.0047, "resistencia_ohm": 47, "fraccion_tension": 0.95, "plazo_s": 1.0},
+  "auxiliares": {
+    "lidar_regimen_W": 3.6,
+    "lidar_arranque_W": 10.8,
+    "camara_5V_W": 5.0,
+    "rendimiento_5V": 0.9,
+    "control_y_comunicaciones_W": 23.0,
+    "pestillo_W": 3.6,
+    "pinza_corriente_bloqueo_A": 2.7
+  },
+  "actuadores": {
+    "AK70-10": {"par_nominal_Nm": 8.3, "corriente_nominal_catalogo_A": 7.2, "coef_perdida_W_A2": 0.272},
+    "AK80-64": {"par_nominal_Nm": 48.0, "corriente_nominal_catalogo_A": 7.0, "coef_perdida_W_A2": 0.220},
+    "AK45-10": {"par_nominal_Nm": 2.5, "corriente_nominal_catalogo_A": 2.1, "coef_perdida_W_A2": 0.50},
+    "AK40-10": {"par_nominal_Nm": 1.3, "corriente_nominal_catalogo_A": 2.7, "coef_perdida_W_A2": 0.60}
+  },
+  "perdidas": {"vacio_canal_W": 2.0, "rendimiento_motriz": 0.80, "rendimiento_regenerativo": 0.65},
+  "ensayo_bobina": {"inductancia_J2_H": 0.030, "corte_s": 1.0},
+  "red": {"tasa_CAN_bit_s": 1000000, "tramas_por_ciclo_y_nodo": 2, "bits_cota_trama": 135, "reserva_bit_s": 100000, "fraccion_max_referencia": 0.60},
+  "control": {"periodo_s": 0.005, "timeout_can_s": 0.05, "factor_inercia_perturbada": 1.25, "dt_supervision_s": 0.001},
+  "fuentes": {
+    "AK70-10": "https://www.cubemars.com/goods.php?id=1031",
+    "AK80-64_y_comparativa_AK45_AK40": "https://www.cubemars.com/goods.php?id=1143",
+    "Pololu_5703": "https://www.pololu.com/product/5703/specs",
+    "Hokuyo_UST_10LX": "https://www.hokuyo-usa.com/application/files/6716/8451/4574/Hokuyo_-_UST-10LX_-_Spec_Sheet_-_Final.pdf",
+    "Luxonis_OAK_D_Lite": "https://docs.luxonis.com/hardware/products/OAK-D%20Lite",
+    "Kendrion_H1686": "https://www.kendrion.com/en/productfinder/group/product/linear-solenoids/h1686-r-f-24v-dc-100-ed"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "revision": "AETHER-M07-R05",
+  "arquitectura": "Robot 6R de orugas con frenos pasivos, seguro de pinza y percepción frontal",
+  "geometria_mm": {
+    "hombro_x": 60,
+    "hombro_z": 430,
+    "largo_1": 430,
+    "largo_2": 420,
+    "eje4_a_eje5": 88,
+    "eje5_a_eje6": 50,
+    "eje6_a_tcp": 90,
+    "paso_eslabon": 18,
+    "dientes_motriz": 20,
+    "eslabones_por_oruga": 52,
+    "centro_y_oruga": 174,
+    "ancho_oruga": 72,
+    "piso_casco": 34,
+    "altura_tapa": 212
+  },
+  "limites_deg": [
+    [
+      -155,
+      155
+    ],
+    [
+      -45,
+      132
+    ],
+    [
+      -171,
+      12
+    ],
+    [
+      -170,
+      170
+    ],
+    [
+      -132,
+      132
+    ],
+    [
+      -175,
+      175
+    ]
+  ],
+  "estiba_deg": [
+    0,
+    129,
+    -167,
+    0,
+    -52,
+    0
+  ],
+  "apertura_pinza_mm": 120,
+  "materiales_kg_m3": {
+    "Al 6061-T6": 2700,
+    "Acero": 7850,
+    "Poliuretano": 1150,
+    "PA66": 1140,
+    "NBR": 1150,
+    "PETG": 1270
+  },
+  "dimensionamiento": {
+    "velocidad_m_s": 0.65,
+    "aceleracion_m_s2": 0.45,
+    "coef_rodadura": 0.052,
+    "par_nominal_traccion_Nm": 8.3,
+    "rpm_nominal_traccion_24V": 148,
+    "pares_catalogo_Nm": [
+      8.3,
+      48.0,
+      48.0,
+      2.5,
+      2.5,
+      1.3
+    ],
+    "margen_sustentacion_mm": 20,
+    "factor_servicio_par": 1.5
+  },
+  "carga_r04": {
+    "masa_kg": 2.0,
+    "coef_prueba_estatica": 1.25,
+    "coef_prueba_dinamica": 1.1,
+    "factor_fluencia": 3.0,
+    "factor_retencion": 3.0
+  },
+  "maniobra_r04": {
+    "semi_apoyo_m": [
+      0.14,
+      0.174
+    ],
+    "pendiente_max_deg": 5,
+    "frenado_m_s2": 0.6,
+    "aceleracion_lateral_m_s2": 0.3,
+    "velocidad_giro_rad_s": 0.55,
+    "aceleracion_giro_rad_s2": 0.5,
+    "rendimiento_transmision": 0.9,
+    "adherencia_longitudinal_minima": 0.55
+  },
+  "velocidad_articular_r05_rad_s": 0.48,
+  "alcance_mesa_mm": 650,
+  "percepcion_r05": {
+    "distancia_frontal_util_m": 0.75,
+    "margen_libre_m": 0.1,
+    "incertidumbre_distancia_m": 0.05,
+    "latencia_total_s": 0.3,
+    "edad_maxima_lidar_s": 0.15,
+    "edad_maxima_camara_s": 0.15
+  },
+  "frenos_r05": {
+    "capacidad_min_Nm": [
+      3.0,
+      78.3,
+      56.25,
+      4.0,
+      7.02,
+      2.0
+    ],
+    "retardo_s": {
+      "nominal": [
+        0.035,
+        0.04,
+        0.04,
+        0.035,
+        0.03,
+        0.035
+      ],
+      "adverso": [
+        0.06,
+        0.08,
+        0.08,
+        0.06,
+        0.055,
+        0.06
+      ]
+    },
+    "rampa_s": {
+      "nominal": [
+        0.025,
+        0.04,
+        0.04,
+        0.03,
+        0.035,
+        0.025
+      ],
+      "adverso": [
+        0.045,
+        0.05,
+        0.05,
+        0.045,
+        0.045,
+        0.045
+      ]
+    },
+    "factor_estatico_min": 1.5
+  }
+}

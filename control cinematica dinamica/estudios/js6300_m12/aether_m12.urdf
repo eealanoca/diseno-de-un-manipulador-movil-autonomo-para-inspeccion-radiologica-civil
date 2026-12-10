@@ -1,0 +1,2342 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="aether_m12">
+  <link name="world" />
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.020319277416505 -0.0011116815876298 0.10490477295393" rpy="0 0 0" />
+      <mass value="26.054171123082" />
+      <inertia ixx="0.67406989561261" iyy="0.55418601705127" izz="0.93877832881335" ixy="0.0022287243696332" ixz="-0.067115943409554" iyz="-0.0011615888290725" />
+    </inertial>
+    <visual name="base_e02_01">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_01.stl" />
+      </geometry>
+      <material name="base_e02_01">
+        <color rgba="0.169 0.2 0.231 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_02">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_02.stl" />
+      </geometry>
+      <material name="base_e02_02">
+        <color rgba="0.18 0.361 0.522 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_03">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_03.stl" />
+      </geometry>
+      <material name="base_e02_03">
+        <color rgba="0.212 0.49 0.329 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_04">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_04.stl" />
+      </geometry>
+      <material name="base_e02_04">
+        <color rgba="0.22 0.22 0.239 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_05">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_05.stl" />
+      </geometry>
+      <material name="base_e02_05">
+        <color rgba="0.22 0.37 0.52 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_06">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_06.stl" />
+      </geometry>
+      <material name="base_e02_06">
+        <color rgba="0.22 0.42 0.529 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_07">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_07.stl" />
+      </geometry>
+      <material name="base_e02_07">
+        <color rgba="0.239 0.302 0.329 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_08">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_08.stl" />
+      </geometry>
+      <material name="base_e02_08">
+        <color rgba="0.278 0.412 0.631 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_09">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_09.stl" />
+      </geometry>
+      <material name="base_e02_09">
+        <color rgba="0.278 0.459 0.329 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_10">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_10.stl" />
+      </geometry>
+      <material name="base_e02_10">
+        <color rgba="0.341 0.4 0.459 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_11">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_11.stl" />
+      </geometry>
+      <material name="base_e02_11">
+        <color rgba="0.58 0.639 0.678 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_12">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_12.stl" />
+      </geometry>
+      <material name="base_e02_12">
+        <color rgba="0.65 0.68 0.77 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_13">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_13.stl" />
+      </geometry>
+      <material name="base_e02_13">
+        <color rgba="0.651 0.69 0.741 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_14">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_14.stl" />
+      </geometry>
+      <material name="base_e02_14">
+        <color rgba="0.702 0.502 0.212 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_15">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_15.stl" />
+      </geometry>
+      <material name="base_e02_15">
+        <color rgba="0.722 0.439 0.188 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_16">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_16.stl" />
+      </geometry>
+      <material name="base_e02_16">
+        <color rgba="0.741 0.161 0.129 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_17">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_17.stl" />
+      </geometry>
+      <material name="base_e02_17">
+        <color rgba="0.741 0.169 0.149 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_18">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_18.stl" />
+      </geometry>
+      <material name="base_e02_18">
+        <color rgba="0.769 0.529 0.149 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_19">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_19.stl" />
+      </geometry>
+      <material name="base_e02_19">
+        <color rgba="0.8 0.678 0.439 1" />
+      </material>
+    </visual>
+    <visual name="base_e02_20">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_20.stl" />
+      </geometry>
+      <material name="base_e02_20">
+        <color rgba="0.859 0.341 0.09 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="giro">
+    <inertial>
+      <origin xyz="0.00017623585799881 0.003317182431792 0.075497105350218" rpy="0 0 0" />
+      <mass value="3.2337421158858" />
+      <inertia ixx="0.029079135761985" iyy="0.0084788072418766" izz="0.025401396683741" ixy="-3.9308637899451e-05" ixz="-1.2557605846353e-05" iyz="-0.00038727707540191" />
+    </inertial>
+    <visual name="giro_01">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/giro_01.stl" />
+      </geometry>
+      <material name="giro_01">
+        <color rgba="0.169 0.2 0.231 1" />
+      </material>
+    </visual>
+    <visual name="giro_02">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/giro_02.stl" />
+      </geometry>
+      <material name="giro_02">
+        <color rgba="0.239 0.302 0.329 1" />
+      </material>
+    </visual>
+    <visual name="giro_03">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/giro_03.stl" />
+      </geometry>
+      <material name="giro_03">
+        <color rgba="0.341 0.4 0.459 1" />
+      </material>
+    </visual>
+    <visual name="giro_04">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/giro_04.stl" />
+      </geometry>
+      <material name="giro_04">
+        <color rgba="0.651 0.69 0.741 1" />
+      </material>
+    </visual>
+    <visual name="giro_05">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/giro_05.stl" />
+      </geometry>
+      <material name="giro_05">
+        <color rgba="0.741 0.161 0.129 1" />
+      </material>
+    </visual>
+    <visual name="giro_06">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/giro_06.stl" />
+      </geometry>
+      <material name="giro_06">
+        <color rgba="0.859 0.341 0.09 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="hombro">
+    <inertial>
+      <origin xyz="0.24765334131729 0.001634905710285 0.00087118010816594" rpy="0 0 0" />
+      <mass value="4.2175231961659" />
+      <inertia ixx="0.021219771453566" iyy="0.16917683045305" izz="0.18615470211551" ixy="-0.0066805106466247" ixz="-0.00052713787217842" iyz="-0.00010859338319017" />
+    </inertial>
+    <visual name="hombro_01">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/hombro_01.stl" />
+      </geometry>
+      <material name="hombro_01">
+        <color rgba="0.169 0.2 0.231 1" />
+      </material>
+    </visual>
+    <visual name="hombro_02">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/hombro_02.stl" />
+      </geometry>
+      <material name="hombro_02">
+        <color rgba="0.239 0.302 0.329 1" />
+      </material>
+    </visual>
+    <visual name="hombro_03">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/hombro_03.stl" />
+      </geometry>
+      <material name="hombro_03">
+        <color rgba="0.341 0.4 0.459 1" />
+      </material>
+    </visual>
+    <visual name="hombro_04">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/hombro_04.stl" />
+      </geometry>
+      <material name="hombro_04">
+        <color rgba="0.651 0.69 0.741 1" />
+      </material>
+    </visual>
+    <visual name="hombro_05">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/hombro_05.stl" />
+      </geometry>
+      <material name="hombro_05">
+        <color rgba="0.741 0.161 0.129 1" />
+      </material>
+    </visual>
+    <visual name="hombro_06">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/hombro_06.stl" />
+      </geometry>
+      <material name="hombro_06">
+        <color rgba="0.859 0.341 0.09 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="codo">
+    <inertial>
+      <origin xyz="0.12687380271505 0.032792946036002 -0.00033792815356245" rpy="0 0 0" />
+      <mass value="2.0241213473479" />
+      <inertia ixx="0.0025377975443359" iyy="0.053504300575996" izz="0.055211390566825" ixy="0.0037002941602406" ixz="0.00020512333347418" iyz="-8.8381130373966e-06" />
+    </inertial>
+    <visual name="codo_01">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/codo_01.stl" />
+      </geometry>
+      <material name="codo_01">
+        <color rgba="0.169 0.2 0.231 1" />
+      </material>
+    </visual>
+    <visual name="codo_02">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/codo_02.stl" />
+      </geometry>
+      <material name="codo_02">
+        <color rgba="0.239 0.302 0.329 1" />
+      </material>
+    </visual>
+    <visual name="codo_03">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/codo_03.stl" />
+      </geometry>
+      <material name="codo_03">
+        <color rgba="0.341 0.4 0.459 1" />
+      </material>
+    </visual>
+    <visual name="codo_04">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/codo_04.stl" />
+      </geometry>
+      <material name="codo_04">
+        <color rgba="0.651 0.69 0.741 1" />
+      </material>
+    </visual>
+    <visual name="codo_05">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/codo_05.stl" />
+      </geometry>
+      <material name="codo_05">
+        <color rgba="0.859 0.341 0.09 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="rollo">
+    <inertial>
+      <origin xyz="0.069423081938474 -0.0063528874934965 -2.2458258665476e-18" rpy="0 0 0" />
+      <mass value="0.70802419548051" />
+      <inertia ixx="0.0016240576498879" iyy="0.0010552706184761" izz="0.0023988479639589" ixy="6.9641478989577e-05" ixz="3.3192488951059e-20" iyz="3.4055303889267e-20" />
+    </inertial>
+    <visual name="rollo_01">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/rollo_01.stl" />
+      </geometry>
+      <material name="rollo_01">
+        <color rgba="0.169 0.2 0.231 1" />
+      </material>
+    </visual>
+    <visual name="rollo_02">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/rollo_02.stl" />
+      </geometry>
+      <material name="rollo_02">
+        <color rgba="0.239 0.302 0.329 1" />
+      </material>
+    </visual>
+    <visual name="rollo_03">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/rollo_03.stl" />
+      </geometry>
+      <material name="rollo_03">
+        <color rgba="0.341 0.4 0.459 1" />
+      </material>
+    </visual>
+    <visual name="rollo_04">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/rollo_04.stl" />
+      </geometry>
+      <material name="rollo_04">
+        <color rgba="0.651 0.69 0.741 1" />
+      </material>
+    </visual>
+    <visual name="rollo_05">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/rollo_05.stl" />
+      </geometry>
+      <material name="rollo_05">
+        <color rgba="0.741 0.161 0.129 1" />
+      </material>
+    </visual>
+    <visual name="rollo_06">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/rollo_06.stl" />
+      </geometry>
+      <material name="rollo_06">
+        <color rgba="0.859 0.341 0.09 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="inclinacion">
+    <inertial>
+      <origin xyz="0.01597603882507 0.0053101940658862 0.0017873386468822" rpy="0 0 0" />
+      <mass value="0.46673404254071" />
+      <inertia ixx="0.00025737409015522" iyy="0.00024595719165931" izz="0.0003611830597994" ixy="2.7319349071317e-05" ixz="-3.2464815329516e-05" iyz="-1.7613625387233e-06" />
+    </inertial>
+    <visual name="inclinacion_01">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/inclinacion_01.stl" />
+      </geometry>
+      <material name="inclinacion_01">
+        <color rgba="0.169 0.2 0.231 1" />
+      </material>
+    </visual>
+    <visual name="inclinacion_02">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/inclinacion_02.stl" />
+      </geometry>
+      <material name="inclinacion_02">
+        <color rgba="0.239 0.302 0.329 1" />
+      </material>
+    </visual>
+    <visual name="inclinacion_03">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/inclinacion_03.stl" />
+      </geometry>
+      <material name="inclinacion_03">
+        <color rgba="0.341 0.4 0.459 1" />
+      </material>
+    </visual>
+    <visual name="inclinacion_04">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/inclinacion_04.stl" />
+      </geometry>
+      <material name="inclinacion_04">
+        <color rgba="0.651 0.69 0.741 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="brida">
+    <inertial>
+      <origin xyz="0.046819360448875 0.00017374690271804 0.00082106842525128" rpy="0 0 0" />
+      <mass value="1.2453400547089" />
+      <inertia ixx="0.0033009760113079" iyy="0.001062695851144" izz="0.0037689745554831" ixy="-8.4208841737683e-06" ixz="6.0119370388879e-06" iyz="-4.9239354840928e-06" />
+    </inertial>
+    <visual name="brida_01">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/brida_01.stl" />
+      </geometry>
+      <material name="brida_01">
+        <color rgba="0.169 0.2 0.231 1" />
+      </material>
+    </visual>
+    <visual name="brida_02">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/brida_02.stl" />
+      </geometry>
+      <material name="brida_02">
+        <color rgba="0.22 0.42 0.529 1" />
+      </material>
+    </visual>
+    <visual name="brida_03">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/brida_03.stl" />
+      </geometry>
+      <material name="brida_03">
+        <color rgba="0.341 0.4 0.459 1" />
+      </material>
+    </visual>
+    <visual name="brida_04">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/brida_04.stl" />
+      </geometry>
+      <material name="brida_04">
+        <color rgba="0.651 0.69 0.741 1" />
+      </material>
+    </visual>
+    <visual name="brida_05">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/brida_05.stl" />
+      </geometry>
+      <material name="brida_05">
+        <color rgba="0.8 0.678 0.439 1" />
+      </material>
+    </visual>
+    <visual name="brida_06">
+      <geometry>
+        <mesh filename="../../../mechanical system/estudios/fase9_e02/urdf/meshes/brida_06.stl" />
+      </geometry>
+      <material name="brida_06">
+        <color rgba="0.859 0.341 0.09 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="portacarga">
+    <inertial>
+      <origin xyz="-0.00175173906397 1.604086434755e-18 0.00032500199397294" rpy="0 0 0" />
+      <mass value="2" />
+      <inertia ixx="0.0032105604366042" iyy="0.0017284098103583" izz="0.002704640573771" ixy="3.2868773852906e-20" ixz="-5.0782137742098e-07" iyz="-1.1788778991306e-20" />
+    </inertial>
+    <visual name="lastre">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.08 0.12 0.06" />
+      </geometry>
+      <material name="lastre">
+        <color rgba="0.66666667 0.52941176 0.32156863 1" />
+      </material>
+    </visual>
+    <visual name="testigo_lastre">
+      <origin xyz="-0.041 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003 0.073 0.02" />
+      </geometry>
+      <material name="testigo_lastre">
+        <color rgba="0.32156863 0.40392157 0.45490196 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="anclaje" type="fixed">
+    <parent link="world" />
+    <child link="base_link" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="j1" type="revolute">
+    <parent link="base_link" />
+    <child link="giro" />
+    <origin xyz="0.06 0 0.334" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.7052603405912" upper="2.7052603405912" effort="8.3" velocity="0.48" />
+  </joint>
+  <joint name="j2" type="revolute">
+    <parent link="giro" />
+    <child link="hombro" />
+    <origin xyz="0 0 0.096" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-0.78539816339745" upper="2.3038346126325" effort="48" velocity="0.48" />
+  </joint>
+  <joint name="j3" type="revolute">
+    <parent link="hombro" />
+    <child link="codo" />
+    <origin xyz="0.43 0 0" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-2.9845130209103" upper="0.20943951023932" effort="48" velocity="0.48" />
+  </joint>
+  <joint name="j4" type="revolute">
+    <parent link="codo" />
+    <child link="rollo" />
+    <origin xyz="0.42 0 0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-2.9670597283904" upper="2.9670597283904" effort="2.5" velocity="0.48" />
+  </joint>
+  <joint name="j5" type="revolute">
+    <parent link="rollo" />
+    <child link="inclinacion" />
+    <origin xyz="0.088 0 0" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-2.3038346126325" upper="2.3038346126325" effort="2.5" velocity="0.48" />
+  </joint>
+  <joint name="j6" type="revolute">
+    <parent link="inclinacion" />
+    <child link="brida" />
+    <origin xyz="0.05 0 0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-3.0543261909901" upper="3.0543261909901" effort="1.3" velocity="0.48" />
+  </joint>
+  <link name="tool0" />
+  <joint name="fijo_tool0" type="fixed">
+    <parent link="brida" />
+    <child link="tool0" />
+    <origin xyz="0.09 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="lidar_link" />
+  <joint name="fijo_lidar_link" type="fixed">
+    <parent link="base_link" />
+    <child link="lidar_link" />
+    <origin xyz="0.236 0 0.231" rpy="0 0 0" />
+  </joint>
+  <link name="camera_link" />
+  <joint name="fijo_camera_link" type="fixed">
+    <parent link="base_link" />
+    <child link="camera_link" />
+    <origin xyz="0.218 0 0.15" rpy="0 0.20943951023932 0" />
+  </joint>
+  <joint name="acople_carga" type="fixed">
+    <parent link="tool0" />
+    <child link="portacarga" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="losa_1">
+    <visual>
+      <geometry>
+        <box size="6.87 13.4 0.65" />
+      </geometry>
+      <material name="pintura_losa_1">
+        <color rgba="0.42352941 0.52156863 0.55686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_losa_1" type="fixed">
+    <parent link="world" />
+    <child link="losa_1" />
+    <origin xyz="2.585 6.7 -0.325" rpy="0 0 0" />
+  </joint>
+  <link name="losa_2">
+    <visual>
+      <geometry>
+        <box size="5.75 13.4 0.65" />
+      </geometry>
+      <material name="pintura_losa_2">
+        <color rgba="0.42352941 0.52156863 0.55686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_losa_2" type="fixed">
+    <parent link="world" />
+    <child link="losa_2" />
+    <origin xyz="11.475 6.7 -0.325" rpy="0 0 0" />
+  </joint>
+  <link name="losa_3">
+    <visual>
+      <geometry>
+        <box size="2.58 3.88 0.65" />
+      </geometry>
+      <material name="pintura_losa_3">
+        <color rgba="0.42352941 0.52156863 0.55686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_losa_3" type="fixed">
+    <parent link="world" />
+    <child link="losa_3" />
+    <origin xyz="7.31 1.94 -0.325" rpy="0 0 0" />
+  </joint>
+  <link name="losa_4">
+    <visual>
+      <geometry>
+        <box size="2.58 5.9 0.65" />
+      </geometry>
+      <material name="pintura_losa_4">
+        <color rgba="0.42352941 0.52156863 0.55686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_losa_4" type="fixed">
+    <parent link="world" />
+    <child link="losa_4" />
+    <origin xyz="7.31 10.45 -0.325" rpy="0 0 0" />
+  </joint>
+  <link name="muro_norte">
+    <visual>
+      <geometry>
+        <box size="11.7 2.6 3.8" />
+      </geometry>
+      <material name="pintura_muro_norte">
+        <color rgba="0.60784314 0.6627451 0.69019608 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_muro_norte" type="fixed">
+    <parent link="world" />
+    <child link="muro_norte" />
+    <origin xyz="5.85 12.1 1.9" rpy="0 0 0" />
+  </joint>
+  <link name="muro_este">
+    <visual>
+      <geometry>
+        <box size="2.65 13.4 3.8" />
+      </geometry>
+      <material name="pintura_muro_este">
+        <color rgba="0.60784314 0.6627451 0.69019608 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_muro_este" type="fixed">
+    <parent link="world" />
+    <child link="muro_este" />
+    <origin xyz="13.025 6.7 1.9" rpy="0 0 0" />
+  </joint>
+  <link name="puerta_personal">
+    <visual>
+      <geometry>
+        <box size="0.14 1.4 2.35" />
+      </geometry>
+      <material name="pintura_puerta_personal">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_puerta_personal" type="fixed">
+    <parent link="world" />
+    <child link="puerta_personal" />
+    <origin xyz="-0.07 0.85 1.175" rpy="0 0 0" />
+  </joint>
+  <link name="plataforma_ala_oeste">
+    <visual>
+      <geometry>
+        <box size="1.2 1.8 1.37" />
+      </geometry>
+      <material name="pintura_plataforma_ala_oeste">
+        <color rgba="0.60784314 0.6627451 0.69019608 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_plataforma_ala_oeste" type="fixed">
+    <parent link="world" />
+    <child link="plataforma_ala_oeste" />
+    <origin xyz="-0.6 -0.9 0.035" rpy="0 0 0" />
+  </joint>
+  <link name="plataforma_ala_este">
+    <visual>
+      <geometry>
+        <box size="1.2 1.8 1.37" />
+      </geometry>
+      <material name="pintura_plataforma_ala_este">
+        <color rgba="0.60784314 0.6627451 0.69019608 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_plataforma_ala_este" type="fixed">
+    <parent link="world" />
+    <child link="plataforma_ala_este" />
+    <origin xyz="2.1 -0.9 0.035" rpy="0 0 0" />
+  </joint>
+  <link name="plataforma_travesano">
+    <visual>
+      <geometry>
+        <box size="1.5 0.6 1.37" />
+      </geometry>
+      <material name="pintura_plataforma_travesano">
+        <color rgba="0.60784314 0.6627451 0.69019608 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_plataforma_travesano" type="fixed">
+    <parent link="world" />
+    <child link="plataforma_travesano" />
+    <origin xyz="0.75 -1.5 0.035" rpy="0 0 0" />
+  </joint>
+  <link name="plataforma_lecho">
+    <visual>
+      <geometry>
+        <box size="1.5 1.2 0.65" />
+      </geometry>
+      <material name="pintura_plataforma_lecho">
+        <color rgba="0.60784314 0.6627451 0.69019608 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_plataforma_lecho" type="fixed">
+    <parent link="world" />
+    <child link="plataforma_lecho" />
+    <origin xyz="0.75 -0.6 -0.325" rpy="0 0 0" />
+  </joint>
+  <link name="rodillos_exteriores_0">
+    <visual>
+      <geometry>
+        <box size="1.03 2.76 0.11" />
+      </geometry>
+      <material name="pintura_rodillos_exteriores_0">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillos_exteriores_0" type="fixed">
+    <parent link="world" />
+    <child link="rodillos_exteriores_0" />
+    <origin xyz="-1.725 -1.32 0.615" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_0">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_0">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_0" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_0" />
+    <origin xyz="-1.725 -2.6 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_1">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_1">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_1" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_1" />
+    <origin xyz="-1.725 -2.43 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_2">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_2">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_2" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_2" />
+    <origin xyz="-1.725 -2.26 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_3">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_3">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_3" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_3" />
+    <origin xyz="-1.725 -2.09 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_4">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_4">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_4" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_4" />
+    <origin xyz="-1.725 -1.92 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_5">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_5">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_5" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_5" />
+    <origin xyz="-1.725 -1.75 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_6">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_6">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_6" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_6" />
+    <origin xyz="-1.725 -1.58 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_7">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_7">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_7" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_7" />
+    <origin xyz="-1.725 -1.41 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_8">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_8">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_8" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_8" />
+    <origin xyz="-1.725 -1.24 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_9">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_9">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_9" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_9" />
+    <origin xyz="-1.725 -1.07 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_10">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_10">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_10" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_10" />
+    <origin xyz="-1.725 -0.9 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_11">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_11">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_11" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_11" />
+    <origin xyz="-1.725 -0.73 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_12">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_12">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_12" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_12" />
+    <origin xyz="-1.725 -0.56 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_13">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_13">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_13" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_13" />
+    <origin xyz="-1.725 -0.39 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_0_14">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_0_14">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_0_14" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_0_14" />
+    <origin xyz="-1.725 -0.22 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillos_exteriores_1">
+    <visual>
+      <geometry>
+        <box size="1.03 2.37 0.11" />
+      </geometry>
+      <material name="pintura_rodillos_exteriores_1">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillos_exteriores_1" type="fixed">
+    <parent link="world" />
+    <child link="rodillos_exteriores_1" />
+    <origin xyz="3.225 -1.355 0.615" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_0">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_0">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_0" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_0" />
+    <origin xyz="3.225 -2.44 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_1">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_1">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_1" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_1" />
+    <origin xyz="3.225 -2.27 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_2">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_2">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_2" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_2" />
+    <origin xyz="3.225 -2.1 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_3">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_3">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_3" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_3" />
+    <origin xyz="3.225 -1.93 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_4">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_4">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_4" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_4" />
+    <origin xyz="3.225 -1.76 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_5">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_5">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_5" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_5" />
+    <origin xyz="3.225 -1.59 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_6">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_6">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_6" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_6" />
+    <origin xyz="3.225 -1.42 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_7">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_7">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_7" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_7" />
+    <origin xyz="3.225 -1.25 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_8">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_8">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_8" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_8" />
+    <origin xyz="3.225 -1.08 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_9">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_9">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_9" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_9" />
+    <origin xyz="3.225 -0.91 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_10">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_10">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_10" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_10" />
+    <origin xyz="3.225 -0.74 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_11">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_11">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_11" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_11" />
+    <origin xyz="3.225 -0.57 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="rodillo_fuera_1_12">
+    <visual>
+      <geometry>
+        <box size="0.95 0.044 0.044" />
+      </geometry>
+      <material name="pintura_rodillo_fuera_1_12">
+        <color rgba="0.65098039 0.71372549 0.7372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_rodillo_fuera_1_12" type="fixed">
+    <parent link="world" />
+    <child link="rodillo_fuera_1_12" />
+    <origin xyz="3.225 -0.4 0.692" rpy="0 0 0" />
+  </joint>
+  <link name="muro_laberinto_antecamara_d">
+    <visual>
+      <geometry>
+        <box size="10.2 2.65 3.8" />
+      </geometry>
+      <material name="pintura_muro_laberinto_antecamara_d">
+        <color rgba="0.60784314 0.6627451 0.69019608 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_muro_laberinto_antecamara_d" type="fixed">
+    <parent link="world" />
+    <child link="muro_laberinto_antecamara_d" />
+    <origin xyz="6.6 1.325 1.9" rpy="0 0 0" />
+  </joint>
+  <link name="muro_laberinto_ala_oeste">
+    <visual>
+      <geometry>
+        <mesh filename="muro_laberinto_ala_oeste.stl" />
+      </geometry>
+      <material name="pintura_muro_laberinto_ala_oeste">
+        <color rgba="0.60784314 0.6627451 0.69019608 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_muro_laberinto_ala_oeste" type="fixed">
+    <parent link="world" />
+    <child link="muro_laberinto_ala_oeste" />
+    <origin xyz="2.55 6.05 1.9" rpy="0 0 0" />
+  </joint>
+  <link name="muro_laberinto_ala_norte">
+    <visual>
+      <geometry>
+        <box size="4 0.65 3.8" />
+      </geometry>
+      <material name="pintura_muro_laberinto_ala_norte">
+        <color rgba="0.60784314 0.6627451 0.69019608 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_muro_laberinto_ala_norte" type="fixed">
+    <parent link="world" />
+    <child link="muro_laberinto_ala_norte" />
+    <origin xyz="5.6 9.125 1.9" rpy="0 0 0" />
+  </joint>
+  <link name="bastidor_transferencia">
+    <visual>
+      <geometry>
+        <box size="0.69 0.6 2.75" />
+      </geometry>
+      <material name="pintura_bastidor_transferencia">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_bastidor_transferencia" type="fixed">
+    <parent link="world" />
+    <child link="bastidor_transferencia" />
+    <origin xyz="9.605 6.3 1.375" rpy="0 0 0" />
+  </joint>
+  <link name="barrera_modelo">
+    <visual>
+      <geometry>
+        <box size="1.5 0.05 2.2" />
+      </geometry>
+      <material name="pintura_barrera_modelo">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_barrera_modelo" type="fixed">
+    <parent link="world" />
+    <child link="barrera_modelo" />
+    <origin xyz="0.75 0.025 1.1" rpy="0 0 0" />
+  </joint>
+  <link name="bandeja_producto_bajo_1">
+    <visual>
+      <geometry>
+        <box size="0.46 2.69 0.08" />
+      </geometry>
+      <material name="pintura_bandeja_producto_bajo_1">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_bandeja_producto_bajo_1" type="fixed">
+    <parent link="world" />
+    <child link="bandeja_producto_bajo_1" />
+    <origin xyz="6.02 5.595 0.57" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_1_2">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_1_2">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_1_2" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_1_2" />
+    <origin xyz="6.02 5.24 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_1_3">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_1_3">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_1_3" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_1_3" />
+    <origin xyz="6.02 5.95 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_1_4">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_1_4">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_1_4" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_1_4" />
+    <origin xyz="6.02 6.66 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="bandeja_producto_bajo_2">
+    <visual>
+      <geometry>
+        <box size="0.46 2.69 0.08" />
+      </geometry>
+      <material name="pintura_bandeja_producto_bajo_2">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_bandeja_producto_bajo_2" type="fixed">
+    <parent link="world" />
+    <child link="bandeja_producto_bajo_2" />
+    <origin xyz="6.55 5.595 0.57" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_2_1">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_2_1">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_2_1" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_2_1" />
+    <origin xyz="6.55 4.53 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_2_2">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_2_2">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_2_2" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_2_2" />
+    <origin xyz="6.55 5.24 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_2_3">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_2_3">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_2_3" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_2_3" />
+    <origin xyz="6.55 5.95 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_2_4">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_2_4">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_2_4" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_2_4" />
+    <origin xyz="6.55 6.66 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="bandeja_producto_bajo_3">
+    <visual>
+      <geometry>
+        <box size="0.46 2.69 0.08" />
+      </geometry>
+      <material name="pintura_bandeja_producto_bajo_3">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_bandeja_producto_bajo_3" type="fixed">
+    <parent link="world" />
+    <child link="bandeja_producto_bajo_3" />
+    <origin xyz="7.88 5.595 0.57" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_3_1">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_3_1">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_3_1" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_3_1" />
+    <origin xyz="7.88 4.53 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_3_2">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_3_2">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_3_2" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_3_2" />
+    <origin xyz="7.88 5.24 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_3_3">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_3_3">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_3_3" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_3_3" />
+    <origin xyz="7.88 5.95 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_3_4">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_3_4">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_3_4" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_3_4" />
+    <origin xyz="7.88 6.66 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="bandeja_producto_bajo_4">
+    <visual>
+      <geometry>
+        <box size="0.46 2.69 0.08" />
+      </geometry>
+      <material name="pintura_bandeja_producto_bajo_4">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_bandeja_producto_bajo_4" type="fixed">
+    <parent link="world" />
+    <child link="bandeja_producto_bajo_4" />
+    <origin xyz="8.41 5.595 0.57" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_4_1">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_4_1">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_4_1" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_4_1" />
+    <origin xyz="8.41 4.53 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_4_2">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_4_2">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_4_2" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_4_2" />
+    <origin xyz="8.41 5.24 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_bajo_4_3">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_bajo_4_3">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_bajo_4_3" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_bajo_4_3" />
+    <origin xyz="8.41 5.95 1.06" rpy="0 0 0" />
+  </joint>
+  <link name="bandeja_producto_alto_1">
+    <visual>
+      <geometry>
+        <box size="0.46 2.69 0.08" />
+      </geometry>
+      <material name="pintura_bandeja_producto_alto_1">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_bandeja_producto_alto_1" type="fixed">
+    <parent link="world" />
+    <child link="bandeja_producto_alto_1" />
+    <origin xyz="6.02 5.595 1.69" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_1_1">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_1_1">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_1_1" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_1_1" />
+    <origin xyz="6.02 4.53 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_1_2">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_1_2">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_1_2" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_1_2" />
+    <origin xyz="6.02 5.24 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_1_3">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_1_3">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_1_3" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_1_3" />
+    <origin xyz="6.02 5.95 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_1_4">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_1_4">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_1_4" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_1_4" />
+    <origin xyz="6.02 6.66 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="bandeja_producto_alto_2">
+    <visual>
+      <geometry>
+        <box size="0.46 2.69 0.08" />
+      </geometry>
+      <material name="pintura_bandeja_producto_alto_2">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_bandeja_producto_alto_2" type="fixed">
+    <parent link="world" />
+    <child link="bandeja_producto_alto_2" />
+    <origin xyz="6.55 5.595 1.69" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_2_1">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_2_1">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_2_1" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_2_1" />
+    <origin xyz="6.55 4.53 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_2_2">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_2_2">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_2_2" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_2_2" />
+    <origin xyz="6.55 5.24 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_2_3">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_2_3">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_2_3" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_2_3" />
+    <origin xyz="6.55 5.95 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_2_4">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_2_4">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_2_4" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_2_4" />
+    <origin xyz="6.55 6.66 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="bandeja_producto_alto_3">
+    <visual>
+      <geometry>
+        <box size="0.46 2.69 0.08" />
+      </geometry>
+      <material name="pintura_bandeja_producto_alto_3">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_bandeja_producto_alto_3" type="fixed">
+    <parent link="world" />
+    <child link="bandeja_producto_alto_3" />
+    <origin xyz="7.88 5.595 1.69" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_3_1">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_3_1">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_3_1" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_3_1" />
+    <origin xyz="7.88 4.53 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_3_2">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_3_2">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_3_2" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_3_2" />
+    <origin xyz="7.855 5.24 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_3_3">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_3_3">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_3_3" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_3_3" />
+    <origin xyz="7.88 5.95 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_3_4">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_3_4">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_3_4" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_3_4" />
+    <origin xyz="7.88 6.66 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="bandeja_producto_alto_4">
+    <visual>
+      <geometry>
+        <box size="0.46 2.69 0.08" />
+      </geometry>
+      <material name="pintura_bandeja_producto_alto_4">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_bandeja_producto_alto_4" type="fixed">
+    <parent link="world" />
+    <child link="bandeja_producto_alto_4" />
+    <origin xyz="8.41 5.595 1.69" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_4_1">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_4_1">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_4_1" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_4_1" />
+    <origin xyz="8.41 4.53 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_4_2">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_4_2">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_4_2" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_4_2" />
+    <origin xyz="8.41 5.24 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="caja_producto_alto_4_3">
+    <visual>
+      <geometry>
+        <box size="0.4 0.4 0.9" />
+      </geometry>
+      <material name="pintura_caja_producto_alto_4_3">
+        <color rgba="0.76470588 0.72941176 0.63137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_caja_producto_alto_4_3" type="fixed">
+    <parent link="world" />
+    <child link="caja_producto_alto_4_3" />
+    <origin xyz="8.41 5.95 2.18" rpy="0 0 0" />
+  </joint>
+  <link name="soporte_pistones_oeste">
+    <visual>
+      <geometry>
+        <box size="0.68 4.8 1.56" />
+      </geometry>
+      <material name="pintura_soporte_pistones_oeste">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_soporte_pistones_oeste" type="fixed">
+    <parent link="world" />
+    <child link="soporte_pistones_oeste" />
+    <origin xyz="5.38 5.8 0.78" rpy="0 0 0" />
+  </joint>
+  <link name="soporte_pistones_este_1">
+    <visual>
+      <geometry>
+        <box size="0.68 2.2 1.56" />
+      </geometry>
+      <material name="pintura_soporte_pistones_este_1">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_soporte_pistones_este_1" type="fixed">
+    <parent link="world" />
+    <child link="soporte_pistones_este_1" />
+    <origin xyz="9.6 4.9 0.78" rpy="0 0 0" />
+  </joint>
+  <link name="soporte_pistones_este_2">
+    <visual>
+      <geometry>
+        <box size="0.68 1.25 1.56" />
+      </geometry>
+      <material name="pintura_soporte_pistones_este_2">
+        <color rgba="0.27058824 0.36470588 0.41960784 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_soporte_pistones_este_2" type="fixed">
+    <parent link="world" />
+    <child link="soporte_pistones_este_2" />
+    <origin xyz="9.6 7.225 0.78" rpy="0 0 0" />
+  </joint>
+  <link name="impulsion_0">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_impulsion_0">
+        <color rgba="0.14117647 0.59215686 0.51372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_impulsion_0" type="fixed">
+    <parent link="world" />
+    <child link="impulsion_0" />
+    <origin xyz="0.04 3.5714286 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="impulsion_1">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_impulsion_1">
+        <color rgba="0.14117647 0.59215686 0.51372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_impulsion_1" type="fixed">
+    <parent link="world" />
+    <child link="impulsion_1" />
+    <origin xyz="0.04 3.7142857 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="impulsion_2">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_impulsion_2">
+        <color rgba="0.14117647 0.59215686 0.51372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_impulsion_2" type="fixed">
+    <parent link="world" />
+    <child link="impulsion_2" />
+    <origin xyz="0.04 3.8571429 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="impulsion_3">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_impulsion_3">
+        <color rgba="0.14117647 0.59215686 0.51372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_impulsion_3" type="fixed">
+    <parent link="world" />
+    <child link="impulsion_3" />
+    <origin xyz="0.04 4 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="impulsion_4">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_impulsion_4">
+        <color rgba="0.14117647 0.59215686 0.51372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_impulsion_4" type="fixed">
+    <parent link="world" />
+    <child link="impulsion_4" />
+    <origin xyz="0.04 4.1428571 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="impulsion_5">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_impulsion_5">
+        <color rgba="0.14117647 0.59215686 0.51372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_impulsion_5" type="fixed">
+    <parent link="world" />
+    <child link="impulsion_5" />
+    <origin xyz="0.04 4.2857143 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="impulsion_6">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_impulsion_6">
+        <color rgba="0.14117647 0.59215686 0.51372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_impulsion_6" type="fixed">
+    <parent link="world" />
+    <child link="impulsion_6" />
+    <origin xyz="0.04 4.4285714 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="extraccion_0">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_extraccion_0">
+        <color rgba="0.82352941 0.54117647 0.29803922 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_extraccion_0" type="fixed">
+    <parent link="world" />
+    <child link="extraccion_0" />
+    <origin xyz="11.66 4.9714286 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="extraccion_1">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_extraccion_1">
+        <color rgba="0.82352941 0.54117647 0.29803922 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_extraccion_1" type="fixed">
+    <parent link="world" />
+    <child link="extraccion_1" />
+    <origin xyz="11.66 5.1142857 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="extraccion_2">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_extraccion_2">
+        <color rgba="0.82352941 0.54117647 0.29803922 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_extraccion_2" type="fixed">
+    <parent link="world" />
+    <child link="extraccion_2" />
+    <origin xyz="11.66 5.2571429 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="extraccion_3">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_extraccion_3">
+        <color rgba="0.82352941 0.54117647 0.29803922 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_extraccion_3" type="fixed">
+    <parent link="world" />
+    <child link="extraccion_3" />
+    <origin xyz="11.66 5.4 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="extraccion_4">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_extraccion_4">
+        <color rgba="0.82352941 0.54117647 0.29803922 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_extraccion_4" type="fixed">
+    <parent link="world" />
+    <child link="extraccion_4" />
+    <origin xyz="11.66 5.5428571 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="extraccion_5">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_extraccion_5">
+        <color rgba="0.82352941 0.54117647 0.29803922 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_extraccion_5" type="fixed">
+    <parent link="world" />
+    <child link="extraccion_5" />
+    <origin xyz="11.66 5.6857143 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="extraccion_6">
+    <visual>
+      <geometry>
+        <box size="0.06 0.04 0.75" />
+      </geometry>
+      <material name="pintura_extraccion_6">
+        <color rgba="0.82352941 0.54117647 0.29803922 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_extraccion_6" type="fixed">
+    <parent link="world" />
+    <child link="extraccion_6" />
+    <origin xyz="11.66 5.8285714 3.025" rpy="0 0 0" />
+  </joint>
+  <link name="agua_de_almacenamiento">
+    <visual>
+      <geometry>
+        <box size="2.58 3.62 5.5" />
+      </geometry>
+      <material name="pintura_agua_de_almacenamiento">
+        <color rgba="0.15686275 0.6627451 0.79215686 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_agua_de_almacenamiento" type="fixed">
+    <parent link="world" />
+    <child link="agua_de_almacenamiento" />
+    <origin xyz="7.31 5.69 -3.09" rpy="0 0 0" />
+  </joint>
+  <link name="superficie_del_agua">
+    <visual>
+      <geometry>
+        <box size="2.58 3.62 0.015" />
+      </geometry>
+      <material name="pintura_superficie_del_agua">
+        <color rgba="0.42352941 0.78823529 0.83137255 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_superficie_del_agua" type="fixed">
+    <parent link="world" />
+    <child link="superficie_del_agua" />
+    <origin xyz="7.31 5.69 -0.3475" rpy="0 0 0" />
+  </joint>
+  <link name="piscina_fondo">
+    <visual>
+      <geometry>
+        <box size="2.74 3.78 0.08" />
+      </geometry>
+      <material name="pintura_piscina_fondo">
+        <color rgba="0.32156863 0.42745098 0.48235294 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_piscina_fondo" type="fixed">
+    <parent link="world" />
+    <child link="piscina_fondo" />
+    <origin xyz="7.31 5.69 -5.88" rpy="0 0 0" />
+  </joint>
+  <link name="piscina_este">
+    <visual>
+      <geometry>
+        <box size="0.08 3.78 5.84" />
+      </geometry>
+      <material name="pintura_piscina_este">
+        <color rgba="0.3372549 0.45490196 0.51372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_piscina_este" type="fixed">
+    <parent link="world" />
+    <child link="piscina_este" />
+    <origin xyz="8.64 5.69 -2.92" rpy="0 0 0" />
+  </joint>
+  <link name="piscina_norte">
+    <visual>
+      <geometry>
+        <box size="2.66 0.08 5.84" />
+      </geometry>
+      <material name="pintura_piscina_norte">
+        <color rgba="0.3372549 0.45490196 0.51372549 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_piscina_norte" type="fixed">
+    <parent link="world" />
+    <child link="piscina_norte" />
+    <origin xyz="7.35 7.54 -2.92" rpy="0 0 0" />
+  </joint>
+  <link name="borde_piscina_0">
+    <visual>
+      <geometry>
+        <box size="2.74 0.08 0.085" />
+      </geometry>
+      <material name="pintura_borde_piscina_0">
+        <color rgba="0.69411765 0.74901961 0.76862745 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_borde_piscina_0" type="fixed">
+    <parent link="world" />
+    <child link="borde_piscina_0" />
+    <origin xyz="7.31 3.84 0.0425" rpy="0 0 0" />
+  </joint>
+  <link name="borde_piscina_1">
+    <visual>
+      <geometry>
+        <box size="2.74 0.08 0.085" />
+      </geometry>
+      <material name="pintura_borde_piscina_1">
+        <color rgba="0.69411765 0.74901961 0.76862745 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_borde_piscina_1" type="fixed">
+    <parent link="world" />
+    <child link="borde_piscina_1" />
+    <origin xyz="7.31 7.54 0.0425" rpy="0 0 0" />
+  </joint>
+  <link name="borde_piscina_2">
+    <visual>
+      <geometry>
+        <box size="0.08 3.62 0.085" />
+      </geometry>
+      <material name="pintura_borde_piscina_2">
+        <color rgba="0.69411765 0.74901961 0.76862745 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_borde_piscina_2" type="fixed">
+    <parent link="world" />
+    <child link="borde_piscina_2" />
+    <origin xyz="5.98 5.69 0.0425" rpy="0 0 0" />
+  </joint>
+  <link name="borde_piscina_3">
+    <visual>
+      <geometry>
+        <box size="0.08 3.62 0.085" />
+      </geometry>
+      <material name="pintura_borde_piscina_3">
+        <color rgba="0.69411765 0.74901961 0.76862745 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_borde_piscina_3" type="fixed">
+    <parent link="world" />
+    <child link="borde_piscina_3" />
+    <origin xyz="8.64 5.69 0.0425" rpy="0 0 0" />
+  </joint>
+  <link name="baranda_0_0">
+    <visual>
+      <geometry>
+        <box size="2.58 0.04 0.045" />
+      </geometry>
+      <material name="pintura_baranda_0_0">
+        <color rgba="0.78823529 0.60392157 0.36078431 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_baranda_0_0" type="fixed">
+    <parent link="world" />
+    <child link="baranda_0_0" />
+    <origin xyz="7.31 3.82 0.5525" rpy="0 0 0" />
+  </joint>
+  <link name="baranda_1_0">
+    <visual>
+      <geometry>
+        <box size="2.58 0.04 0.045" />
+      </geometry>
+      <material name="pintura_baranda_1_0">
+        <color rgba="0.78823529 0.60392157 0.36078431 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_baranda_1_0" type="fixed">
+    <parent link="world" />
+    <child link="baranda_1_0" />
+    <origin xyz="7.31 3.82 1.0425" rpy="0 0 0" />
+  </joint>
+  <link name="poste_0">
+    <visual>
+      <geometry>
+        <box size="0.04 0.04 1.005" />
+      </geometry>
+      <material name="pintura_poste_0">
+        <color rgba="0.78823529 0.60392157 0.36078431 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_poste_0" type="fixed">
+    <parent link="world" />
+    <child link="poste_0" />
+    <origin xyz="5.94 3.8 0.5775" rpy="0 0 0" />
+  </joint>
+  <link name="poste_1">
+    <visual>
+      <geometry>
+        <box size="0.04 0.04 1.005" />
+      </geometry>
+      <material name="pintura_poste_1">
+        <color rgba="0.78823529 0.60392157 0.36078431 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_poste_1" type="fixed">
+    <parent link="world" />
+    <child link="poste_1" />
+    <origin xyz="8.68 3.8 0.5775" rpy="0 0 0" />
+  </joint>
+  <link name="guia_bastidor_0">
+    <visual>
+      <geometry>
+        <box size="0.052 0.04 8.5" />
+      </geometry>
+      <material name="pintura_guia_bastidor_0">
+        <color rgba="0.34117647 0.41960784 0.47058824 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_guia_bastidor_0" type="fixed">
+    <parent link="world" />
+    <child link="guia_bastidor_0" />
+    <origin xyz="7.215 5.6 -1.49" rpy="0 0 0" />
+  </joint>
+  <link name="guia_bastidor_1">
+    <visual>
+      <geometry>
+        <box size="0.052 0.04 8.5" />
+      </geometry>
+      <material name="pintura_guia_bastidor_1">
+        <color rgba="0.34117647 0.41960784 0.47058824 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_guia_bastidor_1" type="fixed">
+    <parent link="world" />
+    <child link="guia_bastidor_1" />
+    <origin xyz="7.215 6.3 -1.49" rpy="0 0 0" />
+  </joint>
+  <link name="puente_izaje">
+    <visual>
+      <geometry>
+        <box size="0.44 1.04 0.12" />
+      </geometry>
+      <material name="pintura_puente_izaje">
+        <color rgba="0.34117647 0.41960784 0.47058824 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_puente_izaje" type="fixed">
+    <parent link="world" />
+    <child link="puente_izaje" />
+    <origin xyz="7.215 5.95 2.82" rpy="0 0 0" />
+  </joint>
+  <link name="eje_cable_izaje">
+    <visual>
+      <geometry>
+        <box size="0.018 0.018 0.98" />
+      </geometry>
+      <material name="pintura_eje_cable_izaje">
+        <color rgba="0.41176471 0.48627451 0.52156863 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_eje_cable_izaje" type="fixed">
+    <parent link="world" />
+    <child link="eje_cable_izaje" />
+    <origin xyz="7.215 5.95 3.31" rpy="0 0 0" />
+  </joint>
+  <link name="portafuente_elevado">
+    <visual>
+      <geometry>
+        <box size="0.16 0.6 0.9" />
+      </geometry>
+      <material name="pintura_portafuente_elevado">
+        <color rgba="0.83137255 0.6 0.34509804 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="fijo_portafuente_elevado" type="fixed">
+    <parent link="world" />
+    <child link="portafuente_elevado" />
+    <origin xyz="7.215 5.95 1.75" rpy="0 0 0" />
+  </joint>
+</robot>

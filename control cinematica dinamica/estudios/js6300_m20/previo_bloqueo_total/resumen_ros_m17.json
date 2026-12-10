@@ -1,0 +1,8 @@
+{
+  "consignas": 80,
+  "fase_final": 8,
+  "t_final_s": 16.2,
+  "motivo": "interferencia_sin_paso",
+  "fallo_dosimetro_s": null,
+  "ultima_lectura_s": 16.0
+}

@@ -1,0 +1,57 @@
+"""Presentación y vistas de las fijaciones desde los sólidos nativos."""
+
+import os
+from PySide import QtCore, QtWidgets
+
+arte = os.environ["AETHER_R03_VISTAS"]
+doc = App.openDocument(arte+"/AETHER-R03.FCStd")
+vista = Gui.activeDocument().activeView()
+vista.setCameraType("Orthographic")
+componentes = [o for o in doc.Objects if "Codigo" in o.PropertiesList]
+referencias = [o for o in doc.Objects if "CADProveedor" in o.PropertiesList]
+for o in doc.Objects:
+    if o.TypeId=="App::Part":
+        o.Visibility = not o.Name.startswith("Espacios")
+for o in componentes:
+    o.ViewObject.ShapeColor = tuple(o.ColorCAD[:3])
+    o.ViewObject.LineColor = (.16,.18,.2)
+    o.Visibility = True
+for o in referencias:
+    o.ViewObject.ShapeColor = tuple(o.ColorOEM[:3])
+    o.Visibility = False
+for o in doc.Objects:
+    if o.Name.startswith("RV"):
+        o.Visibility = False
+        o.ViewObject.Transparency = 83
+        o.ViewObject.ShapeColor = (.98,.68,.26)
+
+def capturar(nombre):
+    vista.viewIsometric()
+    Gui.updateGui()
+    vista.fitAll()
+    vista.redraw()
+    Gui.updateGui()
+    vista.fitAll()
+    vista.saveImage(arte+"/"+nombre+".png",1400,1050,"White")
+
+for o in referencias:
+    if o.Name not in ("OEMJ4","OEMJ5"):
+        o.Visibility=True
+        doc.getObject(o.CuerpoDeCalculo).Visibility=False
+capturar("R03-estiba")
+doc.save()
+for o in referencias:
+    o.Visibility=False
+for o in componentes:
+    o.Visibility=o.Name.startswith("PI") and o.Name!="PI19"
+doc.Pieza.Visibility=False
+capturar("R03-pinza")
+for o in componentes:
+    o.Visibility=o.Name.startswith(("AB2","AR03","AR04","AR05","AR06","AR07","AR08","AR09"))
+capturar("R03-hombro")
+for o in componentes:
+    o.Visibility=o.Name.startswith(("TRI","TG0")) and not o.Name.startswith(("TG04","TG05","TG09","TG01D","TG02D","TG03D","TG06D","TG07D","TG08D"))
+capturar("R03-traccion")
+with open(arte+"/vistas_ok","w",encoding="utf-8") as marca:
+    marca.write("Vistas del conjunto y detalle guardadas.\n")
+QtCore.QTimer.singleShot(300,QtWidgets.QApplication.instance().quit)

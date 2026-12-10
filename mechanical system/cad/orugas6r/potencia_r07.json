@@ -1,0 +1,11 @@
+{
+  "revision": "AETHER-M07-R07-E01",
+  "celda": {"modelo":"Lithium Werks ANR26650M1B 300832-001","serie":8,"paralelo":2,"diametro_max_mm":26.46,"longitud_max_mm":65.65,"masa_kg":0.076,"nominal_V":3.3,"carga_V":3.6,"minimo_Ah":2.5,"tipico_Ah":2.6,"continua_A":52,"z_inicio_mm":56.0,"centro_xy_mm":[-111.8,0.0],"paso_mm":27.2,"fuente":"https://lithiumwerks.com/products/lithium-ion-26650-cells/"},
+  "bms": {"modelo":"JBD SP14S004 40 A, LFP 8S","tarjeta_mm":[14,63,52],"origen_mm":[-53,-31.5,62],"masa_estimada_kg":0.068,"continua_A":40,"resistencia_max_ohm":0.010,"fuente":"https://www.jbd-bms.com/products/sp14s004"},
+  "fusible_principal": {"modelo":"Blue Sea Systems 5175 y portafusible 5191","corriente_A":30,"voltaje_V":58,"interrupcion_A_32V":5000,"fuente":"https://www.bluesea.com/products/5175/MRBF_Terminal_Fuse_-_30A","fuente_soporte":"https://www.bluesea.com/products/5191/MRBF_Terminal_Fuse_Block"},
+  "rele": {"modelo":"Omron G9KB-1A DC24","origen_mm":[-70,-112,53.5],"dimensiones_mm":[50.5,50.5,37],"masa_kg":0.130,"corriente_A":50,"fuente":"https://components.omron.com/us-en/ds_related_pdf/K340-E1.pdf"},
+  "precarga": {"modelo":"Vishay Dale RH025 47 ohm 1 %","dimensiones_mm":[49.23,26.97,13.97],"origen_mm":[-70,-112,145],"resistencia_ohm":47,"fuente":"https://www.vishay.com/docs/30201/rhnh.pdf"},
+  "fusibles_rama": {"modelo":"Littelfuse MINI 997 y FHM 0FHM0001SXJ","corrientes_A":[15,5],"voltaje_V":58,"dimensiones_portador_mm":[56,18,16],"fuente":"https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/997","fuente_portador":"https://www.littelfuse.com/assetdocs/littelfuse-fuse-holder-mini-fhm-datasheet.pdf?assetguid=339fa35e-eabc-45c5-9093-8abceaa8a2cf"},
+  "ajuste_fuente": {"voc_min_V":22.4,"entrada_min_V":20,"resistencia_diseno_ohm":0.09,"resistencia_celda_dc_estimada_ohm":0.016,"resistencia_cable_y_contactos_ohm":0.016,"eficiencia":0.90,"fraccion_energia":0.80,"factor_termico_fusible":0.75},
+  "coordinado": {"avance_m":1.5,"giro_deg":25,"brazo_s":11,"avance_s":7,"giro_s":4,"espera_s":1.4,"carga_kg":2,"paso_referencia_s":0.025,"umbral_q_estiba_rad":0.035,"umbral_vel_base_m_s":0.015,"umbral_w_base_rad_s":0.025}
+}

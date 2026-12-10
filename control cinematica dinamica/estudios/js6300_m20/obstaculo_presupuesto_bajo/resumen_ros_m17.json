@@ -1,0 +1,8 @@
+{
+  "consignas": 420,
+  "fase_final": 8,
+  "t_final_s": 84.2,
+  "motivo": "reserva_insuficiente",
+  "fallo_dosimetro_s": null,
+  "ultima_lectura_s": 84.0
+}

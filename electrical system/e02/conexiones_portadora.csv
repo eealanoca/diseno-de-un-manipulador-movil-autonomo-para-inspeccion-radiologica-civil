@@ -1,0 +1,8 @@
+red,puntos,funcion
+BAT_P,PC01:J1+ U1:1 J4:1,"Positivo protegido 22,4 a 28,8 V y C1"
+BAT_R,PC01:J1- U1:4 J3:2 J4:2,"Retorno de BMS P- y referencia de encendido"
+ON,U1:2 J3:1,"Habilitación por contacto seco hacia BAT_R"
+V24,PC01:J2+ U1:9 U1:8 C2:1 C3:1,"Salida positiva 24 V y +Sense local"
+RET24,PC01:J2- U1:5 U1:6 C2:2 C3:2,"Retorno 24 V y -Sense local"
+TRIM,U1:7,"Ajuste sin conexión externa"
+FG,Placa de montaje-bastidor,"Fijaciones metálicas; mantener redes galvánicas separadas"

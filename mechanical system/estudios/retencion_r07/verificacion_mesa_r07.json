@@ -1,0 +1,11 @@
+{
+  "muestras": 25,
+  "muestras_totales": 193,
+  "error_TCP_mm": 9.167268125496967e-13,
+  "minimo_z_mm": 281.4167339610632,
+  "interferencias": [],
+  "escenarios": [
+    "recogida",
+    "entrega"
+  ]
+}

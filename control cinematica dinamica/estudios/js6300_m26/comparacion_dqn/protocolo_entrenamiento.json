@@ -1,0 +1,245 @@
+{
+  "arquitectura": [
+    15,
+    48,
+    48,
+    6
+  ],
+  "numpy": "2.5.5",
+  "descuento": 0.97,
+  "tasa_adam": 0.0008,
+  "lote": 96,
+  "transiciones_memoria": 24000,
+  "calentamiento": 512,
+  "pasos_por_gradiente": 4,
+  "periodo_objetivo_en_gradientes": 200,
+  "epsilon_minimo": 0.06,
+  "fraccion_decaimiento_lineal_epsilon": 0.75,
+  "semillas_entrenamiento": [
+    13,
+    29,
+    47,
+    61,
+    79
+  ],
+  "semillas_validacion": [
+    100000,
+    100039
+  ],
+  "semillas_prueba_original_reservada": [
+    200000,
+    200119
+  ],
+  "origen_semilla_escenas_ajuste": 1000000,
+  "amplitud_bloque_semillas_ajuste": 1000000000,
+  "regla_semilla_escenas_ajuste": "origen + amplitud_bloque * semilla_red + índice de episodio desde cero",
+  "regla_semilla_exploracion": "SeedSequence((semilla_red, 1)); dos extracciones por transición",
+  "regla_semilla_inicializacion_y_repeticion": "default_rng(semilla_red); tras inicializar continúa para repetición",
+  "presupuesto_pasos_por_modelo": 50000,
+  "pasos_instantaneas": [
+    0,
+    10000,
+    20000,
+    30000,
+    40000,
+    50000
+  ],
+  "seleccion": "Máximo de éxitos; a igualdad, menor media de pasos de los éxitos y primer punto.",
+  "regla_validacion": {
+    "episodios": 40,
+    "exitos": 40,
+    "fraccion_exito": 1.0,
+    "ic95_wilson": [
+      0.9123783988027135,
+      1.0
+    ],
+    "pasos_exito_media": 54.625,
+    "pasos_exito_p95": 59.0,
+    "distancia_exito_media_m": 1.0272359648429386,
+    "retorno_medio": 42.07707894528816,
+    "vetos": 193,
+    "vetos_en_ruta": 105,
+    "exitos_por_fase": [
+      40,
+      40,
+      40,
+      40,
+      40,
+      40
+    ]
+  },
+  "modelos": [
+    {
+      "metodo": "dqn",
+      "semilla_red": 13,
+      "pasos_registro": 40000,
+      "pesos": "pesos/dqn/semilla_13/pasos_040000.npz",
+      "sha256": "6e14074f8833d16fae208478d125c9df72407b83c97c56eb58b82fe242861adb",
+      "pasos_ambientales": 50000,
+      "actualizaciones": 12373,
+      "episodios_completos": 737,
+      "episodios_iniciados": 738,
+      "transiciones_episodio_parcial": 20,
+      "criterio_validacion": {
+        "exitos": 35,
+        "episodios": 40,
+        "pasos_exito_media": 54.57142857142857
+      }
+    },
+    {
+      "metodo": "doble_dqn",
+      "semilla_red": 13,
+      "pasos_registro": 50000,
+      "pesos": "pesos/doble_dqn/semilla_13/pasos_050000.npz",
+      "sha256": "a6dda5894338ce426d900fd5eedf5c22bcc9435cc4ba6637d5e22d033bbd40ee",
+      "pasos_ambientales": 50000,
+      "actualizaciones": 12373,
+      "episodios_completos": 751,
+      "episodios_iniciados": 752,
+      "transiciones_episodio_parcial": 27,
+      "criterio_validacion": {
+        "exitos": 39,
+        "episodios": 40,
+        "pasos_exito_media": 54.666666666666664
+      }
+    },
+    {
+      "metodo": "dqn",
+      "semilla_red": 29,
+      "pasos_registro": 50000,
+      "pesos": "pesos/dqn/semilla_29/pasos_050000.npz",
+      "sha256": "a5d84b814b76e82c4aecebbcf21c3c45d85c0f683ff57c38d45670e1e07c3ede",
+      "pasos_ambientales": 50000,
+      "actualizaciones": 12373,
+      "episodios_completos": 743,
+      "episodios_iniciados": 744,
+      "transiciones_episodio_parcial": 25,
+      "criterio_validacion": {
+        "exitos": 36,
+        "episodios": 40,
+        "pasos_exito_media": 54.55555555555556
+      }
+    },
+    {
+      "metodo": "doble_dqn",
+      "semilla_red": 29,
+      "pasos_registro": 40000,
+      "pesos": "pesos/doble_dqn/semilla_29/pasos_040000.npz",
+      "sha256": "ea93becdc4f21b5de34ad2d994add0dc69183d883eb9255b318c216d2f151217",
+      "pasos_ambientales": 50000,
+      "actualizaciones": 12373,
+      "episodios_completos": 747,
+      "episodios_iniciados": 748,
+      "transiciones_episodio_parcial": 8,
+      "criterio_validacion": {
+        "exitos": 37,
+        "episodios": 40,
+        "pasos_exito_media": 54.513513513513516
+      }
+    },
+    {
+      "metodo": "dqn",
+      "semilla_red": 47,
+      "pasos_registro": 50000,
+      "pesos": "pesos/dqn/semilla_47/pasos_050000.npz",
+      "sha256": "d12f695ece422e17ef0e1f40dba01834a417e8facda34eb60825e3a35db918d5",
+      "pasos_ambientales": 50000,
+      "actualizaciones": 12373,
+      "episodios_completos": 744,
+      "episodios_iniciados": 745,
+      "transiciones_episodio_parcial": 16,
+      "criterio_validacion": {
+        "exitos": 40,
+        "episodios": 40,
+        "pasos_exito_media": 54.825
+      }
+    },
+    {
+      "metodo": "doble_dqn",
+      "semilla_red": 47,
+      "pasos_registro": 50000,
+      "pesos": "pesos/doble_dqn/semilla_47/pasos_050000.npz",
+      "sha256": "a533722d41a7d0cf301da9f5074b04abad90bd2382b93fc273452f668893fc7d",
+      "pasos_ambientales": 50000,
+      "actualizaciones": 12373,
+      "episodios_completos": 743,
+      "episodios_iniciados": 744,
+      "transiciones_episodio_parcial": 37,
+      "criterio_validacion": {
+        "exitos": 40,
+        "episodios": 40,
+        "pasos_exito_media": 54.625
+      }
+    },
+    {
+      "metodo": "dqn",
+      "semilla_red": 61,
+      "pasos_registro": 50000,
+      "pesos": "pesos/dqn/semilla_61/pasos_050000.npz",
+      "sha256": "623bfed6109e5fedd33be017f61a2b8f637560a3ed072d3e4e7b4bfad34c40db",
+      "pasos_ambientales": 50000,
+      "actualizaciones": 12373,
+      "episodios_completos": 756,
+      "episodios_iniciados": 757,
+      "transiciones_episodio_parcial": 52,
+      "criterio_validacion": {
+        "exitos": 37,
+        "episodios": 40,
+        "pasos_exito_media": 54.62162162162162
+      }
+    },
+    {
+      "metodo": "doble_dqn",
+      "semilla_red": 61,
+      "pasos_registro": 50000,
+      "pesos": "pesos/doble_dqn/semilla_61/pasos_050000.npz",
+      "sha256": "af3e597496223c7fc22e9dc52e2d9efa77cc0c6706a64620a81b95e1d53a72e9",
+      "pasos_ambientales": 50000,
+      "actualizaciones": 12373,
+      "episodios_completos": 763,
+      "episodios_iniciados": 764,
+      "transiciones_episodio_parcial": 32,
+      "criterio_validacion": {
+        "exitos": 40,
+        "episodios": 40,
+        "pasos_exito_media": 54.625
+      }
+    },
+    {
+      "metodo": "dqn",
+      "semilla_red": 79,
+      "pasos_registro": 50000,
+      "pesos": "pesos/dqn/semilla_79/pasos_050000.npz",
+      "sha256": "7c99366c6774c6140063d961398600495de11869cbfb682f94b78d9c5b69e465",
+      "pasos_ambientales": 50000,
+      "actualizaciones": 12373,
+      "episodios_completos": 744,
+      "episodios_iniciados": 745,
+      "transiciones_episodio_parcial": 17,
+      "criterio_validacion": {
+        "exitos": 39,
+        "episodios": 40,
+        "pasos_exito_media": 54.64102564102564
+      }
+    },
+    {
+      "metodo": "doble_dqn",
+      "semilla_red": 79,
+      "pasos_registro": 50000,
+      "pesos": "pesos/doble_dqn/semilla_79/pasos_050000.npz",
+      "sha256": "c6ec28c9e1d38f50ddcb7c79b48e75d1f1ad4daa140fade5234df92473d37c13",
+      "pasos_ambientales": 50000,
+      "actualizaciones": 12373,
+      "episodios_completos": 745,
+      "episodios_iniciados": 746,
+      "transiciones_episodio_parcial": 46,
+      "criterio_validacion": {
+        "exitos": 40,
+        "episodios": 40,
+        "pasos_exito_media": 54.675
+      }
+    }
+  ],
+  "pared_s": 112.22062231499876,
+  "pico_rss_kib": 48744
+}

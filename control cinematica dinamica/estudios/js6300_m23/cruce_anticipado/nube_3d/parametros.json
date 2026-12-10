@@ -1,0 +1,56 @@
+{
+  "caso": "cruce_anticipado",
+  "poses": "lazo_gazebo.csv y contacto_orugas.csv de la corrida de origen",
+  "mundo_origen": "../js6300_m23.sdf",
+  "sha256_mundo_origen": "9b35ff44283f9256863d5bb6f931b7ea3c7dc114159e3126f445cd1d0c8182c6",
+  "obstaculos_estaticos": [],
+  "extrinseca_xyz_rpy": [
+    0.236,
+    0.0,
+    0.231,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "frecuencia_Hz": 5,
+  "haz_horizontal": 151,
+  "haz_vertical": 19,
+  "azimut_deg": [
+    -75.0,
+    75.0
+  ],
+  "elevacion_deg": [
+    -35,
+    40
+  ],
+  "distancia_m": [
+    0.07,
+    8.0
+  ],
+  "tiempo_final_s": 18.0,
+  "pasos_gazebo": 361,
+  "dt_s": 0.05,
+  "topic_ros": "/aether/m15/scan/points",
+  "m23": {
+    "corredor_x_m": [
+      0.0,
+      1.4999999999999998
+    ],
+    "cruce": {
+      "id": "m23_obstaculo_cruce",
+      "dimensiones_m": [
+        0.38,
+        0.42,
+        0.6
+      ],
+      "x_inicial_m": 0.21,
+      "x_final_m": 1.14,
+      "y_m": 6.18,
+      "z_m": 0.3,
+      "t_inicio_s": 0.55,
+      "t_final_s": 5.7,
+      "velocidad_x_m_s": 0.18058252427184462,
+      "fuente_verdad": "obstaculo_gazebo.csv"
+    }
+  }
+}

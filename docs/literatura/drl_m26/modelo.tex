@@ -1,0 +1,290 @@
+\section{Aprendizaje profundo por refuerzo y Double DQN}
+\label{sec:drl-m26-modelo}
+En un proceso de decisión de Markov, el estado completo $x_t$ y
+la acción $a_t$ determinan la distribución de $(x_{t+1},r_t)$.
+La política $\pi(a\mid x)$ distribuye la probabilidad entre las
+acciones admisibles $\mathcal A(x)$. Para un episodio de $T$
+decisiones, se separa la primera recompensa de la suma descontada
+\begin{equation}
+ G_t=\sum_{j=0}^{T-t-1}\gamma^j r_{t+j}
+     =r_t+\gamma G_{t+1}, \qquad G_T=0,\qquad 0\leq\gamma<1 .
+ \label{eq:drl-retorno}
+\end{equation}
+Al condicionar esta recurrencia a $x_t=x$ y $a_t=a$ y
+promediar la siguiente acción según $\pi$, se obtiene la ecuación
+de Bellman de evaluación de una política. La ecuación de
+optimalidad sustituye ese promedio por el mejor valor factible
+en el estado siguiente~\parencite{aetMnih2015,aetVanHasselt2016}.
+\begin{align}
+ Q^\pi(x,a)
+   &=\mathbb E_\pi[G_t\mid x_t=x,a_t=a]\notag\\
+   &=\mathbb E\!\left[r_t+\gamma
+       \sum_{a'\in\mathcal A(x')}\pi(a'\mid x')Q^\pi(x',a')
+       \,\middle|\,x_t=x,a_t=a\right], \label{eq:drl-bellman-politica}\\
+ Q^*(x,a)
+   &=\mathbb E\!\left[r_t+\gamma
+       \max_{a'\in\mathcal A(x')}Q^*(x',a')
+       \,\middle|\,x_t=x,a_t=a\right]. \label{eq:drl-bellman-optimo}
+\end{align}
+$x'=x_{t+1}$ y el término de continuación vale cero si la
+transición cierra el episodio o se agotan las acciones factibles.
+Un horizonte finito dependiente del paso se representa añadiendo
+los pasos disponibles al estado completo. Si la red observa un
+vector $s_t$ parcial, $Q_\theta(s_t,a_t)$ agrega experiencias de
+estados completos compatibles con ese vector. La actualización
+sobre las observaciones aproxima el valor con la información
+disponible para la política.
+
+\subsection{Aproximación del valor de acción}
+Con un conjunto discreto de acciones, una red DQN aproxima sus
+valores en una sola propagación~\parencite{aetMnih2015}. Una capa densa transforma un
+vector fila $\boldsymbol h_{\ell-1}$ según
+\begin{equation}
+ z_{\ell,j}=\sum_{i=1}^{n_{\ell-1}}
+ h_{\ell-1,i}W_{\ell,ij}+b_{\ell,j},\qquad
+ h_{\ell,j}=\rho_{\ell}(z_{\ell,j}).
+ \label{eq:drl-capa-densa}
+\end{equation}
+La activación ReLU es $\rho(z)=\max(0,z)$. Una salida lineal
+permite estimar retornos positivos y negativos. Sus componentes
+son valores de acción y conservan la escala de la recompensa.
+Para una capa densa con $n_{\ell-1}$ entradas y $n_\ell$ salidas,
+el número de parámetros $P_\ell$ y el recuento de operaciones de
+multiplicación y acumulación $C_\ell$ por observación son
+\begin{equation}
+ P_\ell=n_{\ell-1}n_\ell+n_\ell,\qquad
+ C_\ell=n_{\ell-1}n_\ell,\qquad
+ B_{\theta}=b_f\sum_{\ell} P_\ell.
+ \label{eq:drl-coste-denso}
+\end{equation}
+$B_{\theta}$ es el tamaño de los parámetros si cada escalar usa $b_f$
+bytes. El recuento $C_\ell$ omite las sumas de sesgo y las activaciones.
+La latencia se mide en la implementación y requiere especificar si
+incluye la codificación y la selección de la acción.
+
+Un conjunto dinámico $\mathcal A(s)$ puede excluir órdenes que
+incumplen restricciones del entorno. Si es no vacío, la regla
+de explotación es
+\begin{equation}
+ a_{\mathrm{g}}(s)=\arg\max_{a\in\mathcal A(s)}Q_\theta(s,a).
+ \label{eq:drl-argmax-admisible}
+\end{equation}
+Durante el ajuste, una política $\epsilon$-codiciosa explora con
+probabilidad $\epsilon$ y toma $a_{\mathrm{g}}$ en otro caso. El
+muestreo uniforme entre las acciones admisibles produce
+$\Pr(a\mid s)=(1-\epsilon)\,\mathbf 1_{a=a_{\mathrm{g}}}+\epsilon/|\mathcal A(s)|$
+para $a\in\mathcal A(s)$. La memoria de repetición conserva las
+transiciones para formar lotes de actualización con experiencias de
+pasos distintos. La exploración determina qué transiciones se
+recogen. El objetivo temporal emplea la acción codiciosa para
+ajustar la política que se usará en evaluación.
+
+\subsection{Objetivo temporal y actualización de parámetros}
+Para una transición $(s,a,r,s',d)$, $d=1$ indica terminación de
+la tarea, incluido su horizonte cuando forma parte del ensayo.
+Cuando un corte externo de cómputo detiene la recolección, se
+conserva el indicador de la transición ya generada. El DQN clásico
+aproxima~\eqref{eq:drl-bellman-optimo} con una muestra de recompensa
+y el máximo de la red objetivo sobre los permisos
+siguientes~\parencite{aetMnih2015}.
+\begin{equation}
+ y_{\mathrm{DQN}}=\begin{cases}
+ r+\gamma\displaystyle\max_{a'\in\mathcal A(s')}Q_{\bar\theta}(s',a'),
+ &d=0,\ \mathcal A(s')\ne\varnothing,\\
+ r,&\text{en otro caso}.
+ \end{cases}
+ \label{eq:dqn-clasico}
+\end{equation}
+Double DQN separa la elección de la acción siguiente y su valoración.
+La red activa elige $a^*$ y la red objetivo calcula su
+valor~\parencite{aetVanHasselt2016}.
+\begin{align}
+ a^*&=\arg\max_{a'\in\mathcal A(s')}Q_\theta(s',a'),
+       &&d=0,\ \mathcal A(s')\ne\varnothing,\notag\\
+ y&=\begin{cases}
+ r+\gamma Q_{\bar\theta}(s',a^*),&d=0,\ \mathcal A(s')\ne\varnothing,\\
+ r,&\text{en otro caso}.
+ \end{cases}
+ \label{eq:doble-dqn}
+\end{align}
+La red activa se ajusta a los objetivos $y$ con la pérdida de Huber~\parencite{aetHuber1964}
+aplicada a $\delta_i=Q_\theta(s_i,a_i)-y_i$. Para un lote de $B$
+transiciones y un umbral $\kappa>0$ se obtiene
+\begin{equation}
+ L=\frac{1}{B}\sum_i \ell_\kappa(\delta_i),\qquad
+ \ell_\kappa(\delta)=
+ \begin{cases}
+ \delta^2/2,&|\delta|<\kappa,\\
+ \kappa(|\delta|-\kappa/2),&|\delta|\geq\kappa.
+ \end{cases}
+ \label{eq:m26-huber}
+\end{equation}
+
+\subsubsection{Retropropagación de la pérdida}
+El objetivo $y_i$ se fija durante el ajuste del lote. La pérdida
+depende directamente de la salida asignada a $a_i$. La derivada
+es lineal cerca de cero y queda acotada por $\kappa$ para errores
+de mayor magnitud.
+\begin{align}
+ \ell'_\kappa(\delta)
+   &=\begin{cases}\delta,&|\delta|\leq\kappa,\\
+                  \kappa\,\operatorname{sgn}(\delta),&|\delta|>\kappa
+     \end{cases}
+     =\operatorname{clip}(\delta,-\kappa,\kappa), \notag\\
+ D_{m,ij}&=\frac{\ell'_\kappa(\delta_i)}{B}\,
+            \mathbf 1_{j=a_i}.
+ \label{eq:drl-huber-gradiente}
+\end{align}
+En una red con $m$ capas y salida lineal, cada fila de $H_0$
+contiene una observación. Las preactivaciones y activaciones son
+$Z_\ell=H_{\ell-1}W_\ell+\mathbf 1 b_\ell^T$ y
+$H_\ell=\rho_\ell(Z_\ell)$. Los pesos $W_\ell$ son de
+$n_{\ell-1}\times n_\ell$ y las matrices de derivadas
+$D_\ell=\partial L/\partial Z_\ell$ son de $B\times n_\ell$.
+La regla de la cadena da la recurrencia en orden inverso para
+las capas ocultas y los gradientes de cada capa.
+\begin{align}
+ D_\ell&=(D_{\ell+1}W_{\ell+1}^{T})\odot \rho'_\ell(Z_\ell),\qquad
+    \rho'_\ell(z)=\mathbf 1_{z>0} \quad\text{para ReLU},
+ \label{eq:drl-retropropagacion}\\
+ \nabla_{W_\ell} L&=H_{\ell-1}^{T}D_\ell,\qquad
+ \nabla_{b_\ell} L=D_\ell^{T}\mathbf 1 .
+ \label{eq:drl-gradientes-lote}
+\end{align}
+$\odot$ denota el producto elemento a elemento y $\mathbf 1$ es
+un vector columna de $B$ unos. La media del lote ya está
+incluida en~\eqref{eq:drl-huber-gradiente}.
+
+\subsubsection{Actualización de la red activa y copia de la red objetivo}
+Para un gradiente $\boldsymbol g_t=\nabla_\theta L_t$, Adam
+estima la media y el segundo momento no centrado con corrección
+por la inicialización~\parencite{aetKingmaBa2015}. El índice $t$
+cuenta ajustes del optimizador. Con $\boldsymbol m_0=0$, la
+expansión de la recurrencia da
+$\boldsymbol m_t=(1-\beta_1)\sum_{j=1}^{t}\beta_1^{t-j}\boldsymbol
+g_j$. Los coeficientes suman $1-\beta_1^t$. El mismo procedimiento
+aplica al segundo momento, inicializado con $\boldsymbol v_0=0$.
+El cuadrado, la raíz y la división se calculan elemento a elemento.
+\begin{align}
+ \boldsymbol m_t&=\beta_1\boldsymbol m_{t-1}+(1-\beta_1)\boldsymbol g_t,
+ &\boldsymbol v_t&=\beta_2\boldsymbol v_{t-1}+(1-\beta_2)\boldsymbol g_t^2,\\
+ \widehat{\boldsymbol m}_t&=\boldsymbol m_t/(1-\beta_1^t),
+ &\widehat{\boldsymbol v}_t&=\boldsymbol v_t/(1-\beta_2^t),\\
+ \theta_t&=\theta_{t-1}
+ -\alpha\frac{\widehat{\boldsymbol m}_t}{\sqrt{\widehat{\boldsymbol v}_t}+\varepsilon_{\rm Adam}} .
+ \label{eq:m26-adam}
+\end{align}
+
+La red objetivo empieza con $\bar\theta_0=\theta_0$ y se
+sincroniza después del ajuste cada $C$ pasos del optimizador.
+\begin{equation}
+ \bar\theta_t=
+ \begin{cases}
+ \theta_t,&t\equiv 0\pmod C,\\
+ \bar\theta_{t-1},&\text{en los demás pasos}.
+ \end{cases}
+ \label{eq:drl-copia-objetivo}
+\end{equation}
+Para estimaciones individuales insesgadas, la convexidad del
+máximo implica
+$\mathbb E[\max_a\widehat Q(a)]\geq\max_a\mathbb E[\widehat Q(a)]$.
+La selección y la evaluación en redes distintas atenúan el
+acoplamiento responsable de ese sesgo de
+maximización~\parencite{aetVanHasselt2016}.
+
+\subsection{Validación y contraste}
+La validación permite elegir una configuración o un conjunto de
+pesos. Después de la selección, un conjunto de prueba reservado
+mide el desempeño. Sea $F_j$ la cantidad de fases completadas
+en el episodio $j$ y sea $f=0,\ldots,F_{\max}-1$ el índice de la
+fase. El cociente por fase utiliza los episodios que ingresaron
+en ella. El cociente global utiliza todos los episodios.
+\begin{equation}
+\begin{aligned}
+ N_f&=\sum_{j=1}^n\mathbf 1_{F_j\geq f},&
+ K_f&=\sum_{j=1}^n\mathbf 1_{F_j> f},\\
+ \widehat p_f&=\frac{K_f}{N_f}\quad(N_f>0),&
+ \widehat p&=\frac{1}{n}\sum_{j=1}^n\mathbf 1_{F_j=F_{\max}}.
+\end{aligned}
+ \label{eq:drl-exito-fase}
+\end{equation}
+El retorno acumulado $\sum_t r_t$, la longitud del recorrido y
+el número de acciones complementan el éxito binario. Al repetir
+la evaluación en $S$ semillas, para una métrica $u_s$ de cada
+semilla se resumen la media y la desviación estándar
+muestral~\parencite{aetJamesQAttention2022}.
+\begin{equation}
+ \overline u=\frac{1}{S}\sum_{s=1}^S u_s,\qquad
+ s_u=\sqrt{\frac{\sum_{s=1}^S(u_s-\overline u)^2}{S-1}}\quad(S>1).
+ \label{eq:drl-desviacion-semillas}
+\end{equation}
+En una comparación pareada, ambos métodos resuelven las
+mismas instancias y el recuento de pares discordantes muestra
+en qué casos difieren.
+Las medidas de eficiencia pueden resumirse sobre los episodios
+que ambos métodos completan. La diferencia de una medida $u$ se
+calcula por instancia, $\delta_j=u_{1,j}-u_{2,j}$. El resumen de
+estas diferencias describe el desempeño entre los éxitos comunes.
+Para $k$ éxitos en $n$ episodios se estima $\hat p=k/n$. Los extremos
+del intervalo de Wilson, con cuantil normal $z$ correspondiente
+al nivel de confianza, son~\parencite{aetWilson1927}
+\begin{equation}
+ \frac{\hat p+z^2/(2n)\ \pm\
+ z\sqrt{\hat p(1-\hat p)/n+z^2/(4n^2)}}{1+z^2/n}.
+ \label{eq:m26-wilson}
+\end{equation}
+Con 95~\% de confianza se usa $z=1{,}96$. Este intervalo describe
+la proporción de cada método por separado. Para estimar la
+diferencia pareada se registran $a$ éxitos comunes, $d$ fallos
+comunes y los discordantes $b$ (solo el primer método) y $c$
+(solo el segundo). La diferencia es $\widehat\Delta=(b-c)/n$.
+Sean $L_i,U_i$ los extremos de Wilson de cada proporción
+$\hat p_i$. El método 10 de \textcite{aetNewcombe1998Pareado}
+combina las distancias a esos extremos con la correlación binaria
+$\phi$, corregida por continuidad cuando es positiva,
+\begin{equation}
+ \begin{aligned}
+  \operatorname{IC}_{95\%}(\widehat\Delta)
+    &=\big[\widehat\Delta-\psi(\hat p_1-L_1,U_2-\hat p_2),\quad
+            \widehat\Delta+\psi(U_1-\hat p_1,\hat p_2-L_2)\big],\\
+  \psi(x,y)&=\sqrt{x^2+y^2-2\phi xy}.
+ \end{aligned}
+ \label{eq:drl-newcombe}
+\end{equation}
+El denominador de $\phi$ es $\sqrt{(a+b)(c+d)(a+c)(b+d)}$.
+El numerador es $ad-bc$, sustituido por
+$\max(ad-bc-n/2,0)$ cuando es positivo. Si un marginal es cero,
+se toma $\phi=0$.
+La prueba bilateral exacta de McNemar usa una distribución
+binomial con $b+c$ ensayos y probabilidad $1/2$ bajo la hipótesis
+de igualdad~\parencite{aetFagerland2013}. El valor $p$ es el doble
+de la cola hasta $\min(b,c)$, acotado a uno. El número de
+discordantes determina la resolución del contraste.
+Con pocos pares discordantes se puede acotar la diferencia
+$p_b-p_c$ con dos intervalos binomiales exactos de
+\textcite{aetClopperPearson1934}. Si $[L_b,U_b]$ y $[L_c,U_c]$ son
+intervalos de nivel $1-\alpha/2$ para las proporciones
+discordantes, $[L_b-U_c,U_b-L_c]$ cubre la diferencia con
+probabilidad de al menos $1-\alpha$ por la desigualdad de Bonferroni.
+\subsection{Contraste del valor Q con el retorno observado}
+Para las decisiones ejecutadas se obtiene el retorno observado por
+recurrencia hacia atrás, $G_T=0$ y $G_t=r_t+\gamma G_{t+1}$.
+El error $e_t=Q_\theta(s_t,a_t)-G_t$ usa el valor de la acción
+ejecutada. Para $M$ decisiones, el sesgo medio, el error absoluto
+medio (MAE) y la raíz del error cuadrático medio (RMSE) son
+\begin{equation}
+ \mathrm{sesgo}=\frac{1}{M}\sum_t e_t,\qquad
+ \mathrm{MAE}=\frac{1}{M}\sum_t |e_t|,\qquad
+ \mathrm{RMSE}=\sqrt{\frac{1}{M}\sum_t e_t^2}.
+ \label{eq:drl-error-q}
+\end{equation}
+Un sesgo positivo indica sobreestimación promedio respecto de los
+retornos observados. Si se quiere dar el mismo peso a cada
+episodio, se promedia primero su error $e_t$ y luego se
+promedian los episodios con decisiones. Las decisiones del mismo
+episodio comparten parte de la secuencia de recompensas. Por
+ello, si se construyen intervalos por remuestreo, la unidad de
+remuestreo es el episodio.
+El análisis sigue el contraste de valores estimados y retornos de
+\textcite{aetVanHasselt2016}. La sección~\ref{sec:m26} aplica estas
+medidas al banco de AETHER.

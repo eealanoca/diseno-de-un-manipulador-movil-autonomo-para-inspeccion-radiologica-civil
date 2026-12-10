@@ -1,0 +1,2 @@
+t_s,z_m,roll_rad,pitch_rad,v_medida_m_s,w_medida_rad_s,v_ref_m_s,w_ref_rad_s,normal_i_N,normal_d_N,puntos_i,puntos_d,penetracion_max_m,fx_i_N,fx_d_N,desliz_lateral_max_m_s,limitados,saturacion_max
+0.4,-0.0021883236824,-9.8193775751e-05,-0.00077481309655,-0.00017478364162,3.1299413544e-05,0,0,198.48486878,195.41133078,6,6,0.0023022932324,0.027198220355,0.025289286658,4.8444541606e-06,0,0.00022210907559

@@ -1,0 +1,980 @@
+﻿id,componente,grupo,familia,material,masa_kg,volumen_mm3,fabricacion_o_referencia,solidos_STEP,volumen_STEP_mm3,identificadores_STEP
+CH01,Piso de casco con rebajes de motor,Casco,CH01,Al 6061-T6,0.9105372,337236.0000,"Corte, fresado y unión de copas",1,337236.00000000,CH01
+CH02D,Copa inferior prolongada del motor,Casco,CH02D,Al 6061-T6,0.0500580,18540.0000,Plegado y soldadura,1,18540.00000000,CH02D
+CH03D,Costado de casco prolongado con registro,Casco,CH03D,Al 6061-T6,0.6469828,239623.2580,Corte y plegado,1,239623.25798708,CH03D
+CH03TD,Registro desmontable con pasos de eje y tirantes,Casco,CH03TD,Al 6061-T6,0.0765394,28347.9245,Registro atornillado y junta,1,28347.92448787,CH03TD
+CH04D,Larguero de refuerzo 15×25×2,Casco,CH04D,Al 6061-T6,0.0968112,35856.0000,Corte y montaje,1,35856.00000000,CH04D
+CH05D,Carril superior para tapa,Casco,CH05D,Al 6061-T6,0.1357020,50260.0000,Fresado,1,50260.00000000,CH05D
+CH02I,Copa inferior prolongada del motor,Casco,CH02I,Al 6061-T6,0.0520965,19294.9893,Plegado y soldadura,1,19294.98934725,CH02I
+CH03I,Costado de casco prolongado con registro,Casco,CH03I,Al 6061-T6,0.6469828,239623.2580,Corte y plegado,1,239623.25798708,CH03I
+CH03TI,Registro desmontable con pasos de eje y tirantes,Casco,CH03TI,Al 6061-T6,0.0765394,28347.9245,Registro atornillado y junta,1,28347.92448787,CH03TI
+CH04I,Larguero de refuerzo 15×25×2,Casco,CH04I,Al 6061-T6,0.0968112,35856.0000,Corte y montaje,1,35856.00000000,CH04I
+CH05I,Carril superior para tapa,Casco,CH05I,Al 6061-T6,0.1357020,50260.0000,Fresado,1,50260.00000000,CH05I
+CH06,Mamparo anterior,Casco,CH06,Al 6061-T6,0.4892734,181212.3850,Corte con retornos,1,181212.38504301,CH06
+CH07,Mamparo trasero y vano de batería,Casco,CH07,Al 6061-T6,0.3875472,143536.0000,Corte y plegado,1,143536.00000000,CH07
+CH08,Puerta extraíble de batería,Casco,CH08,Al 6061-T6,0.1224720,45360.0000,Corte y plegado,1,45360.00000000,CH08
+CH091,Cierre de puerta,Casco,CH091,Acero,0.0062800,800.0000,Compra,1,800.00000000,CH091
+CH092,Cierre de puerta,Casco,CH092,Acero,0.0062800,800.0000,Compra,1,800.00000000,CH092
+CH10,Travesaño inferior de mástil,Casco,CH10,Al 6061-T6,0.2714472,100536.0000,Corte y taladrado,1,100536.00000000,CH10
+CH11,Travesaño superior de mástil,Casco,CH11,Al 6061-T6,0.3020328,111864.0000,Corte y taladrado,1,111864.00000000,CH11
+CH121,Columna de ruta de carga,Casco,CH121,Al 6061-T6,0.0257040,9520.0000,Corte y fijación,1,9520.00000000,CH121
+CH122,Columna de ruta de carga,Casco,CH122,Al 6061-T6,0.0257040,9520.0000,Corte y fijación,1,9520.00000000,CH122
+TA01,Tapa trasera desmontable,Casco,TA01,Al 6061-T6,0.5383584,199392.0000,Corte CNC,1,199392.00000000,TA01
+TA02,Puente superior del pedestal,Casco,TA02,Al 6061-T6,0.5558972,205887.8444,"Corte, taladrado",1,205887.84437891,TA02
+TA03,Tapa delantera desmontable,Casco,TA03,Al 6061-T6,0.1389312,51456.0000,Corte CNC,1,51456.00000000,TA03
+SU01,Pie acanalado de torre,Casco,SU01,Al 6061-T6,0.3197513,118426.4073,Fresado,1,118426.40729818,SU01
+SU021,Tornillo pasante de torre M6,Casco,SU021,Acero,0.0061096,778.2920,Compra,1,778.29202207,SU021
+SU022,Tornillo pasante de torre M6,Casco,SU022,Acero,0.0061096,778.2920,Compra,1,778.29202207,SU022
+SU023,Tornillo pasante de torre M6,Casco,SU023,Acero,0.0061096,778.2920,Compra,1,778.29202207,SU023
+SU024,Tornillo pasante de torre M6,Casco,SU024,Acero,0.0061096,778.2920,Compra,1,778.29202207,SU024
+SU025,Tornillo pasante de torre M6,Casco,SU025,Acero,0.0061096,778.2920,Compra,1,778.29202207,SU025
+SU026,Tornillo pasante de torre M6,Casco,SU026,Acero,0.0061096,778.2920,Compra,1,778.29202207,SU026
+SU027,Tornillo pasante de torre M6,Casco,SU027,Acero,0.0061096,778.2920,Compra,1,778.29202207,SU027
+SU028,Tornillo pasante de torre M6,Casco,SU028,Acero,0.0061096,778.2920,Compra,1,778.29202207,SU028
+SU03,Torre hueca 56×58×3,Casco,SU03,Al 6061-T6,0.0874800,32400.0000,Corte y soldadura,1,32400.00000000,SU03
+SU04,Plato superior de torre,Casco,SU04,Al 6061-T6,0.1897066,70261.7197,Torneado,1,70261.71969754,SU04
+SU05,AK70-10 · sólido para masa y colisión,Casco,SU05,Conjunto,0.6210000,311593.2517,Motor planetario. Arrastre por la cara de salida; el arnés va por bandeja lateral,1,311593.25174944,SU05
+SU07,Conector de salida del pedestal,Casco,SU07,Conjunto,0.0210000,1680.0000,Reserva de acople blindado con sujetacable,1,1680.00000000,SU07
+SU06,Porta-rodamiento fijo del pedestal,Casco,SU06,Acero,0.1089052,13873.2732,Cartucho de giro,1,13873.27315825,SU06
+CH131,Parachoques y anclaje delantero,Casco,CH131,Poliuretano,0.0207000,18000.0000,"Moldeo, placa posterior",1,18000.00000000,CH131
+CH132,Parachoques y anclaje delantero,Casco,CH132,Poliuretano,0.0207000,18000.0000,"Moldeo, placa posterior",1,18000.00000000,CH132
+EQ01,Batería encapsulada con BMS y asa,Equipos,EQ01,Conjunto,1.6200000,782000.0000,Reserva 24 V con desconexión trasera,1,782000.00000000,EQ01
+EQ01R1,Corredera de bandeja de batería,Equipos,EQ01R1,Al 6061-T6,0.0127332,4716.0000,Corte y atornillado,1,4716.00000000,EQ01R1
+EQ01R2,Corredera de bandeja de batería,Equipos,EQ01R2,Al 6061-T6,0.0127332,4716.0000,Corte y atornillado,1,4716.00000000,EQ01R2
+EQ02,Fusible principal y seccionador,Equipos,EQ02,Conjunto,0.1700000,31668.0000,Reserva con paso superior para bornes,1,31668.00000000,EQ02
+EQ03,Contactor y pre-carga,Equipos,EQ03,Conjunto,0.1800000,44892.0000,Reserva con carril,1,44892.00000000,EQ03
+EQ04,Convertidor 24 V a auxiliares,Equipos,EQ04,Conjunto,0.2000000,68544.0000,Placa térmica y conectores,1,68544.00000000,EQ04
+EQ05,Controlador de seguridad y aislamiento CAN,Equipos,EQ05,Conjunto,0.2000000,101898.0000,Envolvente con acceso a bornes,1,101898.00000000,EQ05
+EQ06,Distribuidor de potencia de seis ejes,Equipos,EQ06,Conjunto,0.1800000,78030.0000,Envolvente con bornes independientes,1,78030.00000000,EQ06
+EQ07,Módulo de cómputo y almacenamiento,Equipos,EQ07,Conjunto,0.3800000,296856.0000,Envolvente atornillada a soporte térmico,1,296856.00000000,EQ07
+EQ08,Conmutador de comunicaciones y radio,Equipos,EQ08,Conjunto,0.2200000,157542.0000,Módulo RF con paso a antena,1,157542.00000000,EQ08
+EQ09,Detector gamma y front-end,Equipos,EQ09,Conjunto,0.5300000,308560.0000,Reserva de instrumento con bandeja,1,308560.00000000,EQ09
+EQ10,"Hokuyo UST-10LX, cuerpo del STEP publicado",Equipos,EQ10,Conjunto,0.1300000,133767.9005,Geometría comercial con cables recortados a la salida del prensaestopa.,1,133767.90053833,EQ10
+EQ111,"Luxonis OAK-D Lite DM9095, carcasa STEP comercial",Equipos,EQ111,Conjunto,0.0610008,20049.5947,"STEP del fabricante, con masa publicada de la cámara completa.",13,20014.91772801,EQ111_S01;EQ111_S02;EQ111_S03;EQ111_S04;EQ111_S05;EQ111_S06;EQ111_S07;EQ111_S08;EQ111_S09;EQ111_S10;EQ111_S11;EQ111_S12;EQ111_S13
+EQ121,Cuerpo de pasamuros trasero,Equipos,EQ121,Conjunto,0.0240000,1077.5663,"Conector M12, referencia de montaje",1,1077.56628018,EQ121
+EQ122,Cuerpo de pasamuros trasero,Equipos,EQ122,Conjunto,0.0240000,1077.5663,"Conector M12, referencia de montaje",1,1077.56628018,EQ122
+EQ13,Parada de emergencia exterior,Equipos,EQ13,Conjunto,0.1200000,18378.3170,"Parada de emergencia, envolvente y fijación",1,18378.31702350,EQ13
+EQ14,Antena flexible y pasamuros,Equipos,EQ14,Conjunto,0.0360000,4473.6279,Reserva RF y cable posterior,1,4473.62793871,EQ14
+BS011,Separador de bandeja hacia bastidor,Equipos,BS011,Al 6061-T6,0.0004050,150.0000,Separador roscado,1,150.00000000,BS011
+BS012,Separador de bandeja hacia bastidor,Equipos,BS012,Al 6061-T6,0.0004050,150.0000,Separador roscado,1,150.00000000,BS012
+BS021,Separador de bandeja hacia bastidor,Equipos,BS021,Al 6061-T6,0.0004050,150.0000,Separador roscado,1,150.00000000,BS021
+BS022,Separador de bandeja hacia bastidor,Equipos,BS022,Al 6061-T6,0.0004050,150.0000,Separador roscado,1,150.00000000,BS022
+BT03,Bandeja desmontable de soporte,Equipos,BT03,Al 6061-T6,0.0206226,7638.0000,Chapa plegada y roscada,1,7638.00000000,BT03
+BS031,Separador de bandeja hacia bastidor,Equipos,BS031,Al 6061-T6,0.0004455,165.0000,Separador roscado,1,165.00000000,BS031
+BS032,Separador de bandeja hacia bastidor,Equipos,BS032,Al 6061-T6,0.0004455,165.0000,Separador roscado,1,165.00000000,BS032
+BT04,Bandeja desmontable de soporte,Equipos,BT04,Al 6061-T6,0.0206226,7638.0000,Chapa plegada y roscada,1,7638.00000000,BT04
+BS041,Separador de bandeja hacia bastidor,Equipos,BS041,Al 6061-T6,0.0016605,615.0000,Separador roscado,1,615.00000000,BS041
+BS042,Separador de bandeja hacia bastidor,Equipos,BS042,Al 6061-T6,0.0016605,615.0000,Separador roscado,1,615.00000000,BS042
+BT05,Bandeja desmontable de soporte,Equipos,BT05,Al 6061-T6,0.0206226,7638.0000,Chapa plegada y roscada,1,7638.00000000,BT05
+BS051,Separador de bandeja hacia bastidor,Equipos,BS051,Al 6061-T6,0.0005670,210.0000,Separador roscado,1,210.00000000,BS051
+BS052,Separador de bandeja hacia bastidor,Equipos,BS052,Al 6061-T6,0.0005670,210.0000,Separador roscado,1,210.00000000,BS052
+BT06,Bandeja desmontable de soporte,Equipos,BT06,Al 6061-T6,0.0206226,7638.0000,Chapa plegada y roscada,1,7638.00000000,BT06
+BS061,Separador de bandeja hacia bastidor,Equipos,BS061,Al 6061-T6,0.0019440,720.0000,Separador roscado,1,720.00000000,BS061
+BS062,Separador de bandeja hacia bastidor,Equipos,BS062,Al 6061-T6,0.0019440,720.0000,Separador roscado,1,720.00000000,BS062
+BT07,Bandeja desmontable de soporte,Equipos,BT07,Al 6061-T6,0.0346032,12816.0000,Chapa plegada y roscada,1,12816.00000000,BT07
+BS071,Separador de bandeja hacia bastidor,Equipos,BS071,Al 6061-T6,0.0006885,255.0000,Separador roscado,1,255.00000000,BS071
+BS072,Separador de bandeja hacia bastidor,Equipos,BS072,Al 6061-T6,0.0006885,255.0000,Separador roscado,1,255.00000000,BS072
+BT08,Bandeja desmontable de soporte,Equipos,BT08,Al 6061-T6,0.0346032,12816.0000,Chapa plegada y roscada,1,12816.00000000,BT08
+BS081,Separador de bandeja hacia bastidor,Equipos,BS081,Al 6061-T6,0.0028755,1065.0000,Separador roscado,1,1065.00000000,BS081
+BS082,Separador de bandeja hacia bastidor,Equipos,BS082,Al 6061-T6,0.0028755,1065.0000,Separador roscado,1,1065.00000000,BS082
+BT09,Bandeja desmontable de soporte,Equipos,BT09,Al 6061-T6,0.0326592,12096.0000,Chapa plegada y roscada,1,12096.00000000,BT09
+BS091,Separador de bandeja hacia bastidor,Equipos,BS091,Al 6061-T6,0.0007290,270.0000,Separador roscado,1,270.00000000,BS091
+BS092,Separador de bandeja hacia bastidor,Equipos,BS092,Al 6061-T6,0.0007290,270.0000,Separador roscado,1,270.00000000,BS092
+CA01,Bandeja pasacables de potencia,Equipos,CA01,PA66,0.0720000,36278.0000,Bandeja con radio de curvatura reservado,1,36278.00000000,CA01
+CA02,Canal separado de datos,Equipos,CA02,PA66,0.0580000,32980.0000,Bandeja de baja potencia,1,32980.00000000,CA02
+TG01I,AK70-10 · sólido para masa y colisión,OrugaI,TG01I,Conjunto,0.6210000,312050.0180,"24 V, 10:1; cuerpo según fabricante",1,312050.01795844,TG01I
+TG16I,Conector trasero de motorreductor,OrugaI,TG16I,Conjunto,0.0210000,3360.0000,Envolvente de conector CAN y potencia,1,3360.00000000,TG16I
+TG02I,Eje de tracción escalonado con salida Ø10 para cubo de freno,OrugaI,TG02I,Acero,0.2774783,35347.5586,"42CrMo4+QT. Ajuste del cubo Ø10 H7 y chaveta DIN 6885. Ranura DIN 471 de Ø9,6 × 1,10.",1,35347.55855453,TG02I
+TG03I1,Disco dentado motriz 20T,OrugaI,TG03I1,Acero,0.3694293,47061.0617,Corte y fresado,1,47061.06167697,TG03I1
+TG04I1,Rueda guía delantera con pestaña,OrugaI,TG04I1,Al 6061-T6,0.1136913,42107.8997,Torneado,1,42107.89974378,TG04I1
+TG03I2,Disco dentado motriz 20T,OrugaI,TG03I2,Acero,0.3694293,47061.0617,Corte y fresado,1,47061.06167697,TG03I2
+TG04I2,Rueda guía delantera con pestaña,OrugaI,TG04I2,Al 6061-T6,0.1136913,42107.8997,Torneado,1,42107.89974378,TG04I2
+TG05I,Eje de rueda guía,OrugaI,TG05I,Acero,0.1676982,21362.8300,Torneado,1,21362.83004441,TG05I
+TG06I1,Larguero portaejes prolongado con ventana de tensado,OrugaI,TG06I1,Al 6061-T6,0.2028674,75136.0907,Corte CNC y fresado de guía,1,75136.09071412,TG06I1
+TG07I1,Patín del eje tensor,OrugaI,TG07I1,Acero,0.0301847,3845.1816,Fresado,1,3845.18156701,TG07I1
+TG08I1,Tornillo micrométrico de tensado,OrugaI,TG08I1,Acero,0.0044861,571.4760,M5 con contratuerca,1,571.47600087,TG08I1
+TG15I1,Anclaje exterior del tornillo tensor,OrugaI,TG15I1,Acero,0.0036870,469.6845,Mecanizado y soldadura de soporte,1,469.68452689,TG15I1
+TG06I2,Larguero externo con refuerzo posterior y cuatro asientos M6 de freno,OrugaI,TG06I2,Al 6061-T6,0.2236740,82842.2341,Corte CNC y fresado de guía,1,82842.23414033,TG06I2
+TG07I2,Patín del eje tensor,OrugaI,TG07I2,Acero,0.0301847,3845.1816,Fresado,1,3845.18156701,TG07I2
+TG08I2,Tornillo micrométrico de tensado,OrugaI,TG08I2,Acero,0.0044861,571.4760,M5 con contratuerca,1,571.47600087,TG08I2
+TG15I2,Anclaje exterior del tornillo tensor,OrugaI,TG15I2,Acero,0.0037828,481.8807,Mecanizado y soldadura de soporte,1,481.88074970,TG15I2
+TG09I1,Eje de rodillo de apoyo,OrugaI,TG09I1,Acero,0.0585957,7464.4241,Eje con casquillos,1,7464.42414493,TG09I1
+TG10I11,Rodillo de apoyo con banda,OrugaI,TG10I11,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10I11
+TG10I12,Rodillo de apoyo con banda,OrugaI,TG10I12,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10I12
+TG11I11,Soporte corto de rodillo,OrugaI,TG11I11,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11I11
+TG11I12,Soporte corto de rodillo,OrugaI,TG11I12,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11I12
+TG09I2,Eje de rodillo de apoyo,OrugaI,TG09I2,Acero,0.0585957,7464.4241,Eje con casquillos,1,7464.42414493,TG09I2
+TG10I21,Rodillo de apoyo con banda,OrugaI,TG10I21,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10I21
+TG10I22,Rodillo de apoyo con banda,OrugaI,TG10I22,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10I22
+TG11I21,Soporte corto de rodillo,OrugaI,TG11I21,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11I21
+TG11I22,Soporte corto de rodillo,OrugaI,TG11I22,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11I22
+TG09I3,Eje de rodillo de apoyo,OrugaI,TG09I3,Acero,0.0585957,7464.4241,Eje con casquillos,1,7464.42414493,TG09I3
+TG10I31,Rodillo de apoyo con banda,OrugaI,TG10I31,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10I31
+TG10I32,Rodillo de apoyo con banda,OrugaI,TG10I32,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10I32
+TG11I31,Soporte corto de rodillo,OrugaI,TG11I31,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11I31
+TG11I32,Soporte corto de rodillo,OrugaI,TG11I32,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11I32
+TG09I4,Eje de rodillo de apoyo,OrugaI,TG09I4,Acero,0.0585957,7464.4241,Eje con casquillos,1,7464.42414493,TG09I4
+TG10I41,Rodillo de apoyo con banda,OrugaI,TG10I41,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10I41
+TG10I42,Rodillo de apoyo con banda,OrugaI,TG10I42,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10I42
+TG11I41,Soporte corto de rodillo,OrugaI,TG11I41,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11I41
+TG11I42,Soporte corto de rodillo,OrugaI,TG11I42,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11I42
+TG12I,Guardabarros prolongado desmontable,OrugaI,TG12I,Al 6061-T6,0.1406160,52080.0000,"Chapa plegada, acceso a piñón y tensor",1,52080.00000000,TG12I
+TG13I1,Brida superior de guardabarros,OrugaI,TG13I1,Al 6061-T6,0.0060480,2240.0000,Soporte desmontable,1,2240.00000000,TG13I1
+TG14I1,Distanciador de la placa portaejes,OrugaI,TG14I1,Al 6061-T6,0.0005020,185.9382,Junta estructural atornillada,1,185.93816559,TG14I1
+TG13I2,Brida superior de guardabarros,OrugaI,TG13I2,Al 6061-T6,0.0060480,2240.0000,Soporte desmontable,1,2240.00000000,TG13I2
+TG14I2,Distanciador de la placa portaejes,OrugaI,TG14I2,Al 6061-T6,0.0005020,185.9382,Junta estructural atornillada,1,185.93816559,TG14I2
+ELI01,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI01
+PAI01,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI01
+PEI01,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI01
+ELI02,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI02
+PAI02,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI02
+PEI02,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI02
+ELI03,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI03
+PAI03,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI03
+PEI03,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI03
+ELI04,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI04
+PAI04,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI04
+PEI04,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI04
+ELI05,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI05
+PAI05,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI05
+PEI05,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI05
+ELI06,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI06
+PAI06,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI06
+PEI06,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI06
+ELI07,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI07
+PAI07,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI07
+PEI07,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI07
+ELI08,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI08
+PAI08,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI08
+PEI08,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI08
+ELI09,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI09
+PAI09,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI09
+PEI09,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI09
+ELI10,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI10
+PAI10,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI10
+PEI10,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI10
+ELI11,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI11
+PAI11,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI11
+PEI11,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI11
+ELI12,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI12
+PAI12,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI12
+PEI12,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI12
+ELI13,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI13
+PAI13,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI13
+PEI13,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI13
+ELI14,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI14
+PAI14,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI14
+PEI14,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI14
+ELI15,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI15
+PAI15,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI15
+PEI15,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI15
+ELI16,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI16
+PAI16,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI16
+PEI16,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI16
+ELI17,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI17
+PAI17,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI17
+PEI17,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI17
+ELI18,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI18
+PAI18,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI18
+PEI18,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI18
+ELI19,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI19
+PAI19,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI19
+PEI19,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI19
+ELI20,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI20
+PAI20,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI20
+PEI20,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI20
+ELI21,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI21
+PAI21,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI21
+PEI21,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI21
+ELI22,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI22
+PAI22,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI22
+PEI22,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI22
+ELI23,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI23
+PAI23,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI23
+PEI23,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI23
+ELI24,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI24
+PAI24,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI24
+PEI24,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI24
+ELI25,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI25
+PAI25,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI25
+PEI25,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI25
+ELI26,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI26
+PAI26,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI26
+PEI26,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI26
+ELI27,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI27
+PAI27,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI27
+PEI27,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI27
+ELI28,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI28
+PAI28,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI28
+PEI28,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI28
+ELI29,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI29
+PAI29,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI29
+PEI29,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI29
+ELI30,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI30
+PAI30,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI30
+PEI30,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI30
+ELI31,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI31
+PAI31,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI31
+PEI31,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI31
+ELI32,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI32
+PAI32,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI32
+PEI32,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI32
+ELI33,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI33
+PAI33,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI33
+PEI33,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI33
+ELI34,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI34
+PAI34,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI34
+PEI34,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI34
+ELI35,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI35
+PAI35,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI35
+PEI35,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI35
+ELI36,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI36
+PAI36,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI36
+PEI36,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI36
+ELI37,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI37
+PAI37,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI37
+PEI37,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI37
+ELI38,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI38
+PAI38,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI38
+PEI38,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI38
+ELI39,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI39
+PAI39,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI39
+PEI39,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI39
+ELI40,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI40
+PAI40,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI40
+PEI40,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI40
+ELI41,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI41
+PAI41,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI41
+PEI41,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI41
+ELI42,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI42
+PAI42,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI42
+PEI42,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI42
+ELI43,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI43
+PAI43,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI43
+PEI43,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI43
+ELI44,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI44
+PAI44,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI44
+PEI44,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI44
+ELI45,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI45
+PAI45,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI45
+PEI45,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI45
+ELI46,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI46
+PAI46,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI46
+PEI46,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI46
+ELI47,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI47
+PAI47,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI47
+PEI47,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI47
+ELI48,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI48
+PAI48,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI48
+PEI48,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI48
+ELI49,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI49
+PAI49,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI49
+PEI49,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI49
+ELI50,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI50
+PAI50,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI50
+PEI50,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI50
+ELI51,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI51
+PAI51,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI51
+PEI51,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI51
+ELI52,Zapata articulada con orejetas,OrugaI,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELI52
+PAI52,Almohadilla de tracción ranurada,OrugaI,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAI52
+PEI52,Pasador del eslabón,OrugaI,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PEI52
+TG01D,AK70-10 · sólido para masa y colisión,OrugaD,TG01D,Conjunto,0.6210000,312050.0180,"24 V, 10:1; cuerpo según fabricante",1,312050.01795844,TG01D
+TG16D,Conector trasero de motorreductor,OrugaD,TG16D,Conjunto,0.0210000,3360.0000,Envolvente de conector CAN y potencia,1,3360.00000000,TG16D
+TG02D,Eje de tracción escalonado con salida Ø10 para cubo de freno,OrugaD,TG02D,Acero,0.2774783,35347.5586,"42CrMo4+QT. Ajuste del cubo Ø10 H7 y chaveta DIN 6885. Ranura DIN 471 de Ø9,6 × 1,10.",1,35347.55855453,TG02D
+TG03D1,Disco dentado motriz 20T,OrugaD,TG03D1,Acero,0.3694293,47061.0617,Corte y fresado,1,47061.06167697,TG03D1
+TG04D1,Rueda guía delantera con pestaña,OrugaD,TG04D1,Al 6061-T6,0.1136913,42107.8997,Torneado,1,42107.89974378,TG04D1
+TG03D2,Disco dentado motriz 20T,OrugaD,TG03D2,Acero,0.3694293,47061.0617,Corte y fresado,1,47061.06167697,TG03D2
+TG04D2,Rueda guía delantera con pestaña,OrugaD,TG04D2,Al 6061-T6,0.1136913,42107.8997,Torneado,1,42107.89974378,TG04D2
+TG05D,Eje de rueda guía,OrugaD,TG05D,Acero,0.1676982,21362.8300,Torneado,1,21362.83004441,TG05D
+TG06D1,Larguero portaejes prolongado con ventana de tensado,OrugaD,TG06D1,Al 6061-T6,0.2028674,75136.0907,Corte CNC y fresado de guía,1,75136.09071412,TG06D1
+TG07D1,Patín del eje tensor,OrugaD,TG07D1,Acero,0.0301847,3845.1816,Fresado,1,3845.18156701,TG07D1
+TG08D1,Tornillo micrométrico de tensado,OrugaD,TG08D1,Acero,0.0044861,571.4760,M5 con contratuerca,1,571.47600087,TG08D1
+TG15D1,Anclaje exterior del tornillo tensor,OrugaD,TG15D1,Acero,0.0036870,469.6845,Mecanizado y soldadura de soporte,1,469.68452689,TG15D1
+TG06D2,Larguero externo con refuerzo posterior y cuatro asientos M6 de freno,OrugaD,TG06D2,Al 6061-T6,0.2236740,82842.2341,Corte CNC y fresado de guía,1,82842.23414033,TG06D2
+TG07D2,Patín del eje tensor,OrugaD,TG07D2,Acero,0.0301847,3845.1816,Fresado,1,3845.18156701,TG07D2
+TG08D2,Tornillo micrométrico de tensado,OrugaD,TG08D2,Acero,0.0044861,571.4760,M5 con contratuerca,1,571.47600087,TG08D2
+TG15D2,Anclaje exterior del tornillo tensor,OrugaD,TG15D2,Acero,0.0037828,481.8807,Mecanizado y soldadura de soporte,1,481.88074970,TG15D2
+TG09D1,Eje de rodillo de apoyo,OrugaD,TG09D1,Acero,0.0585957,7464.4241,Eje con casquillos,1,7464.42414493,TG09D1
+TG10D11,Rodillo de apoyo con banda,OrugaD,TG10D11,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10D11
+TG10D12,Rodillo de apoyo con banda,OrugaD,TG10D12,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10D12
+TG11D11,Soporte corto de rodillo,OrugaD,TG11D11,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11D11
+TG11D12,Soporte corto de rodillo,OrugaD,TG11D12,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11D12
+TG09D2,Eje de rodillo de apoyo,OrugaD,TG09D2,Acero,0.0585957,7464.4241,Eje con casquillos,1,7464.42414493,TG09D2
+TG10D21,Rodillo de apoyo con banda,OrugaD,TG10D21,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10D21
+TG10D22,Rodillo de apoyo con banda,OrugaD,TG10D22,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10D22
+TG11D21,Soporte corto de rodillo,OrugaD,TG11D21,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11D21
+TG11D22,Soporte corto de rodillo,OrugaD,TG11D22,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11D22
+TG09D3,Eje de rodillo de apoyo,OrugaD,TG09D3,Acero,0.0585957,7464.4241,Eje con casquillos,1,7464.42414493,TG09D3
+TG10D31,Rodillo de apoyo con banda,OrugaD,TG10D31,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10D31
+TG10D32,Rodillo de apoyo con banda,OrugaD,TG10D32,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10D32
+TG11D31,Soporte corto de rodillo,OrugaD,TG11D31,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11D31
+TG11D32,Soporte corto de rodillo,OrugaD,TG11D32,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11D32
+TG09D4,Eje de rodillo de apoyo,OrugaD,TG09D4,Acero,0.0585957,7464.4241,Eje con casquillos,1,7464.42414493,TG09D4
+TG10D41,Rodillo de apoyo con banda,OrugaD,TG10D41,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10D41
+TG10D42,Rodillo de apoyo con banda,OrugaD,TG10D42,Al 6061-T6,0.0247005,9148.3178,Torneado con aro elastomérico,1,9148.31780725,TG10D42
+TG11D41,Soporte corto de rodillo,OrugaD,TG11D41,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11D41
+TG11D42,Soporte corto de rodillo,OrugaD,TG11D42,Al 6061-T6,0.0017666,654.3080,Fresado,1,654.30799341,TG11D42
+TG12D,Guardabarros prolongado desmontable,OrugaD,TG12D,Al 6061-T6,0.1406160,52080.0000,"Chapa plegada, acceso a piñón y tensor",1,52080.00000000,TG12D
+TG13D1,Brida superior de guardabarros,OrugaD,TG13D1,Al 6061-T6,0.0060480,2240.0000,Soporte desmontable,1,2240.00000000,TG13D1
+TG14D1,Distanciador de la placa portaejes,OrugaD,TG14D1,Al 6061-T6,0.0005020,185.9382,Junta estructural atornillada,1,185.93816559,TG14D1
+TG13D2,Brida superior de guardabarros,OrugaD,TG13D2,Al 6061-T6,0.0060480,2240.0000,Soporte desmontable,1,2240.00000000,TG13D2
+TG14D2,Distanciador de la placa portaejes,OrugaD,TG14D2,Al 6061-T6,0.0005020,185.9382,Junta estructural atornillada,1,185.93816559,TG14D2
+ELD01,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD01
+PAD01,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD01
+PED01,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED01
+ELD02,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD02
+PAD02,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD02
+PED02,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED02
+ELD03,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD03
+PAD03,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD03
+PED03,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED03
+ELD04,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD04
+PAD04,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD04
+PED04,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED04
+ELD05,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD05
+PAD05,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD05
+PED05,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED05
+ELD06,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD06
+PAD06,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD06
+PED06,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED06
+ELD07,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD07
+PAD07,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD07
+PED07,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED07
+ELD08,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD08
+PAD08,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD08
+PED08,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED08
+ELD09,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD09
+PAD09,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD09
+PED09,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED09
+ELD10,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD10
+PAD10,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD10
+PED10,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED10
+ELD11,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD11
+PAD11,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD11
+PED11,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED11
+ELD12,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD12
+PAD12,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD12
+PED12,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED12
+ELD13,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD13
+PAD13,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD13
+PED13,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED13
+ELD14,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD14
+PAD14,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD14
+PED14,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED14
+ELD15,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD15
+PAD15,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD15
+PED15,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED15
+ELD16,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD16
+PAD16,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD16
+PED16,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED16
+ELD17,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD17
+PAD17,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD17
+PED17,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED17
+ELD18,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD18
+PAD18,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD18
+PED18,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED18
+ELD19,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD19
+PAD19,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD19
+PED19,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED19
+ELD20,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD20
+PAD20,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD20
+PED20,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED20
+ELD21,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD21
+PAD21,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD21
+PED21,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED21
+ELD22,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD22
+PAD22,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD22
+PED22,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED22
+ELD23,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD23
+PAD23,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD23
+PED23,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED23
+ELD24,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD24
+PAD24,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD24
+PED24,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED24
+ELD25,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD25
+PAD25,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD25
+PED25,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED25
+ELD26,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD26
+PAD26,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD26
+PED26,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED26
+ELD27,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD27
+PAD27,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD27
+PED27,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED27
+ELD28,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD28
+PAD28,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD28
+PED28,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED28
+ELD29,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD29
+PAD29,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD29
+PED29,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED29
+ELD30,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD30
+PAD30,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD30
+PED30,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED30
+ELD31,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD31
+PAD31,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD31
+PED31,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED31
+ELD32,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD32
+PAD32,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD32
+PED32,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED32
+ELD33,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD33
+PAD33,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD33
+PED33,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED33
+ELD34,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD34
+PAD34,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD34
+PED34,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED34
+ELD35,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD35
+PAD35,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD35
+PED35,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED35
+ELD36,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD36
+PAD36,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD36
+PED36,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED36
+ELD37,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD37
+PAD37,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD37
+PED37,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED37
+ELD38,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD38
+PAD38,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD38
+PED38,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED38
+ELD39,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD39
+PAD39,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD39
+PED39,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED39
+ELD40,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD40
+PAD40,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD40
+PED40,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED40
+ELD41,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD41
+PAD41,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD41
+PED41,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED41
+ELD42,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD42
+PAD42,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD42
+PED42,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED42
+ELD43,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD43
+PAD43,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD43
+PED43,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED43
+ELD44,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD44
+PAD44,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD44
+PED44,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED44
+ELD45,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD45
+PAD45,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD45
+PED45,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED45
+ELD46,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD46
+PAD46,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD46
+PED46,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED46
+ELD47,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD47
+PAD47,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD47
+PED47,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED47
+ELD48,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD48
+PAD48,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD48
+PED48,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED48
+ELD49,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD49
+PAD49,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD49
+PED49,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED49
+ELD50,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD50
+PAD50,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD50
+PED50,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED50
+ELD51,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD51
+PAD51,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD51
+PED51,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED51
+ELD52,Zapata articulada con orejetas,OrugaD,EL,Al 6061-T6,0.0128133,4745.6837,Mecanizado o moldeo según pieza,1,4745.68374765,ELD52
+PAD52,Almohadilla de tracción ranurada,OrugaD,PA,Poliuretano,0.0037932,3298.4000,Mecanizado o moldeo según pieza,1,3298.40000000,PAD52
+PED52,Pasador del eslabón,OrugaD,PE,Acero,0.0139209,1773.3662,Mecanizado o moldeo según pieza,1,1773.36622110,PED52
+AR01,Cubo de salida y registro del aro interior,Giro,AR01,Acero,0.2407279,30665.9695,Brida de salida y paso de cables,1,30665.96946462,AR01
+AR02,Plato móvil de la horquilla,Giro,AR02,Al 6061-T6,0.1957729,72508.4984,Fresado y torneado,1,72508.49835809,AR02
+AR031,Placa motriz registrada del hombro con ocho asientos para M3,Giro,AR031,Al 6061-T6,0.2191356,81161.3180,Fresado y cajeado en corona Ø89 de acuerdo con el plano del AK80-64,1,81161.31804342,AR031
+AR032,Horquilla contralateral de hombro reforzada con brida de freno,Giro,AR032,Al 6061-T6,0.2386320,88382.2329,Alojamiento mandrinado Ø47 y casquillo solidario; hombro de 12 mm; transición mecanizada al soporte de reacción del freno,1,88382.23288070,AR032
+AR04,Travesaño bajo la horquilla,Giro,AR04,Al 6061-T6,0.1896340,70234.8056,Fresado,1,70234.80560024,AR04
+AR05,Módulo planetario AK80-64 de hombro,Giro,AR05,Conjunto,0.8373314,390753.6807,"STEP del proveedor, carcasa y rotor separados mediante corte de integración",1,390753.68072145,AR05
+AR26,Conector lateral de hombro,Giro,AR26,Conjunto,0.0220000,3528.0000,"Potencia, bus y retención de cable",1,3528.00000000,AR26
+AR06,Aro exterior 6005-2Z de apoyo del hombro,Giro,AR06,Acero,0.0388210,4945.3544,"SKF 6005-2Z, 25 × 47 × 12 mm, escudos metálicos",1,4945.35441193,AR06
+AR07,Eje de hombro Ø25 con brida de salida y toma de freno,Hombro,AR07,Acero,0.7314285,93175.6033,"Tornear en 42CrMo4+QT, pilotar el rotor y mecanizar el asiento Ø25; prolongación torneada con chavetero de seguridad",1,93175.60333475,AR07
+AR08,Cubo de primer eslabón,Hombro,AR08,Al 6061-T6,0.3496564,129502.3571,Torneado y chaveta; mandrinar Ø29 para la toma del freno,1,129502.35712873,AR08
+AR09,Terminal triangulado proximal,Hombro,AR09,Al 6061-T6,0.0973233,36045.6510,Fresado,1,36045.65099930,AR09
+AR10,Brazo con conducto interior 44×56×3,Hombro,AR10,Al 6061-T6,0.5010012,185556.0000,Corte y desbarbado,1,185556.00000000,AR10
+CA03,Paso interior de arnés del brazo,Hombro,CA03,Conjunto,0.0550000,15582.2996,Arnés flexible en canal inferior,1,15582.29956181,CA03
+AR11,Puente del codo con corona registrada del AK80-64,Hombro,AR11,Al 6061-T6,0.1616987,59888.4245,Fresado y centrado en corona Ø89; ocho asientos para tornillo M3,1,59888.42445114,AR11
+AR12,Módulo planetario de codo AK80-64,Hombro,AR12,Conjunto,0.8373314,390753.6807,"STEP del proveedor, carcasa y rotor separados mediante corte de integración",1,390753.68072145,AR12
+AR27,Conector del codo con salida lateral,Hombro,AR27,Conjunto,0.0220000,3528.0000,Arnés CAN y potencia,1,3528.00000000,AR27
+AR13,Eje de codo Ø25 con brida a piloto OEM y toma de freno,Codo,AR13,Acero,0.5786953,73719.1481,Tornear en 42CrMo4+QT; seis tornillos M4 sobre círculo Ø28; prolongación torneada con chavetero de seguridad,1,73719.14809866,AR13
+AR14,Tambor y cubo de segundo eslabón,Codo,AR14,Al 6061-T6,0.2110498,78166.6075,Torneado; mandrinar Ø29 para la toma del freno,1,78166.60751676,AR14
+AR15,Adaptador de eslabón desplazado,Codo,AR15,Al 6061-T6,0.0954773,35361.9572,Fresado,1,35361.95715260,AR15
+AR16,Antebrazo con conducto interior 40×48×3,Codo,AR16,Al 6061-T6,0.4250880,157440.0000,Corte y montaje,1,157440.00000000,AR16
+CA04,Paso interior de arnés del antebrazo,Codo,CA04,Conjunto,0.0470000,14576.9899,Arnés flexible en canal inferior,1,14576.98991266,CA04
+AR17,Adaptador de salida con desplazamiento lateral,Codo,AR17,Al 6061-T6,0.0881583,32651.2259,Fresado con paso para cable,1,32651.22588014,AR17
+AR18,Módulo planetario longitudinal J4,Codo,AR18,Conjunto,0.2600000,75568.6551,"AK45-10, 24 V; Ø53 × 43",1,75568.65508761,AR18
+AR28,Conector axial y guía del antebrazo,Codo,AR28,Conjunto,0.0160000,1696.4600,Acople axial en pasante Ø16,1,1696.46003294,AR28
+AR19,Adaptador de giro J4 con alojamiento de fijaciones y paso eléctrico,Rollo,AR19,Al 6061-T6,0.0605412,22422.6514,Torneado y cajeado desde la cara de horquilla,1,22422.65135265,AR19
+AR20,Horquilla abierta de inclinación J5 con brida de freno,Rollo,AR20,Al 6061-T6,0.1072299,39714.7662,Fresado; transición mecanizada al soporte de reacción del freno,1,39714.76624576,AR20
+AR21,Módulo transversal de muñeca J5,Rollo,AR21,Conjunto,0.2600000,83884.4508,AK45-10; envolvente y salida,1,83884.45084166,AR21
+AR29,Conector de motor transversal de muñeca,Rollo,AR29,Conjunto,0.0140000,2016.0000,Salida hacia lazo flexible,1,2016.00000000,AR29
+AR22,Eje transversal de muñeca y toma de freno,Inclinacion,AR22,Acero,0.1530503,19496.8519,Torneado; prolongación torneada con chavetero de seguridad,1,19496.85187388,AR22
+AR23,Cubo de unión a actuar J6,Inclinacion,AR23,Al 6061-T6,0.0376531,13945.6064,Torneado pasante,1,13945.60640901,AR23
+AR24,Núcleo de adaptación de muñeca,Inclinacion,AR24,Al 6061-T6,0.0074123,2745.2878,Fresado con vano,1,2745.28779492,AR24
+AR25,Módulo de brida J6,Inclinacion,AR25,Conjunto,0.1850000,68828.5009,"AK40-10; 24 V, salida de herramienta",1,68828.50088884,AR25
+AR30,Acople eléctrico interior de J6,Inclinacion,AR30,Conjunto,0.0100000,235.6194,Conector integrado en la adaptación,1,235.61944902,AR30
+PI01,Brida 7075-T651 con marco de reacción de cuatro puntos,Brida,PI01,Al 7075-T651,0.2379346,84674.2519,"Fabricar marco de una pieza. Controlar piloto Ø15,1, asentamiento y tornillos del reductor. Cuatro tubos con rosca ciega M6 × 1.",1,84674.25192283,PI01
+PI01T1,"Fijación axial M2,5 de la brida",Brida,AC-PIN-M25,Acero,0.0004930,62.8066,"ISO 4762, rosca representada por diámetro menor",1,62.80655932,PI01T1
+PI01T2,"Fijación axial M2,5 de la brida",Brida,AC-PIN-M25,Acero,0.0004930,62.8066,"ISO 4762, rosca representada por diámetro menor",1,62.80655932,PI01T2
+PI01T3,"Fijación axial M2,5 de la brida",Brida,AC-PIN-M25,Acero,0.0004930,62.8066,"ISO 4762, rosca representada por diámetro menor",1,62.80655932,PI01T3
+PI09T1,Tornillo M3 de travesaño a lengüeta de brida,Brida,AC-PIN-M3,Acero,0.0006327,80.5999,Rosca por diámetro menor y apriete desde +Z,1,80.59991572,PI09T1
+PI09T2,Tornillo M3 de travesaño a lengüeta de brida,Brida,AC-PIN-M3,Acero,0.0006327,80.5999,Rosca por diámetro menor y apriete desde +Z,1,80.59991572,PI09T2
+PI09,Travesaño rigidizador y placa de soportes,Brida,PI09,Al 6061-T6,0.0270967,10035.8126,Liberar los dos pasos de los apoyos intermedios de las guías. Mantener las fijaciones de ambos cartuchos.,1,10035.81261412,PI09
+PI03,Motorreductor Pololu 5703 · STEP original con eje D,Brida,PI03,Conjunto,0.0840000,23429.3025,"20,4:1, 24 V. Archivo oficial, reorientado sin modificar su geometría",1,23429.30251106,PI03
+PI02T1,Tornillo M2 de placa tensora a brida,Brida,AC-PIN-M2,Acero,0.0002647,33.7181,"Rosca ciega en la placa, acceso desde +Z",1,33.71807307,PI02T1
+PI02T2,Tornillo M2 de placa tensora a brida,Brida,AC-PIN-M2,Acero,0.0002647,33.7181,"Rosca ciega en la placa, acceso desde +Z",1,33.71807307,PI02T2
+PI12,"Soporte tensor · correderas del motor ±1,25 mm",Brida,PI12,Al 6061-T6,0.0105314,3900.5370,Ranurar tornillos M3 y eje para puesta en tensión,1,3900.53700112,PI12
+PI12T1,Tornillo M3 × 7 de ajuste del motor,Brida,AC-PIN-M3,Acero,0.0004656,59.3169,Cabeza baja alojada en ranura. Rosca por diámetro menor en CAD,1,59.31685072,PI12T1
+PI12T2,Tornillo M3 × 7 de ajuste del motor,Brida,AC-PIN-M3,Acero,0.0004656,59.3169,Cabeza baja alojada en ranura. Rosca por diámetro menor en CAD,1,59.31685072,PI12T2
+PI13P,Prisionero radial M2 en plano de eje,Brida,AC-PIN-PRIS-M2,Acero,0.0000619,7.8838,"Prisionero enrasado, accesible tras liberar la correa",1,7.88377975,PI13P
+PI14P,Prisionero radial M2 en plano de eje,Brida,AC-PIN-PRIS-M2,Acero,0.0000748,9.5326,"Prisionero enrasado, accesible tras liberar la correa",1,9.53260858,PI14P
+PI13,Polea motriz de 16 dientes,Brida,PI13,Al 6061-T6,0.0013400,496.2856,"2 mm de paso y ancho útil 6 mm, agujero Ø4,12",1,496.28564667,PI13
+PI14,Polea de husillo de 24 dientes,Brida,PI14,Al 6061-T6,0.0026019,963.6518,"2 mm de paso y ancho útil 6 mm, agujero Ø8,14",1,963.65182630,PI14
+PI15,Correa síncrona cerrada de 45 dientes,Brida,PI15,Poliuretano,0.0007160,622.5741,"2 mm de paso y ancho útil 6 mm, longitud primitiva 90 mm",1,622.57408275,PI15
+PI2411,Retén axial roscado de guía,Brida,AC-PIN-RETEN,Acero,0.0005916,75.3648,Tapón y tope metálico desmontable,1,75.36484426,PI2411
+PI2412,Retén axial roscado de guía,Brida,AC-PIN-RETEN,Acero,0.0005916,75.3648,Tapón y tope metálico desmontable,1,75.36484426,PI2412
+PI051,MISUMI SSFJW10-172-M3-N3 · guía bilateral Ø10 g6,Brida,GUIA-PIN-6,Acero inoxidable 440C,0.1035910,13453.3772,Acero inoxidable 440C o equivalente del catálogo. M3 en ambos extremos; CAD por cotas publicadas.,1,13453.37716444,PI051
+PI2421,Retén axial roscado de guía,Brida,AC-PIN-RETEN,Acero,0.0005916,75.3648,Tapón y tope metálico desmontable,1,75.36484426,PI2421
+PI2422,Retén axial roscado de guía,Brida,AC-PIN-RETEN,Acero,0.0005916,75.3648,Tapón y tope metálico desmontable,1,75.36484426,PI2422
+PI052,MISUMI SSFJW10-172-M3-N3 · guía bilateral Ø10 g6,Brida,GUIA-PIN-6,Acero inoxidable 440C,0.1035910,13453.3772,Acero inoxidable 440C o equivalente del catálogo. M3 en ambos extremos; CAD por cotas publicadas.,1,13453.37716444,PI052
+PI053,"Husillo TR8×1,5 bilateral · mano derecha e izquierda",Brida,PI053,Acero,0.0692910,8826.8769,"Tornear dos roscas opuestas, plano de polea y tope axial. Roscas por diámetro mayor",1,8826.87687910,PI053
+PI041,Cartucho con dos apoyos de guía reforzados,Brida,PI041,Al 7075-T651,0.0102629,3652.2787,Escariar los dos apoyos Ø10 H7. Conservar la cajera del rodamiento del husillo.,1,3652.27865645,PI041
+PI161,"Rodamiento 688-2Z Ø8/16 × 5, lado fijo",Brida,ROD-PIN-688,Acero,0.0059188,753.9822,Lado fijo con retención axial; lado flotante con recorrido de dilatación,1,753.98223686,PI161
+PI17,Anillo de retención axial del extremo fijo,Brida,PI17,Acero,0.0010162,129.4493,Collar de eje contra aro interior del rodamiento fijo,1,129.44932529,PI17
+PI17A,Anillo de retención del aro exterior fijo,Brida,PI17A,Acero,0.0006303,80.2991,"Circlip en ranura, junto al hombro del alojamiento fijo",1,80.29910823,PI17A
+PI1811,Tornillo M3 de cartucho a travesaño,Brida,AC-PIN-M3,Acero,0.0008417,107.2167,Montaje desde +Z con herramienta hexagonal,1,107.21666678,PI1811
+PI1812,Tornillo M3 de cartucho a travesaño,Brida,AC-PIN-M3,Acero,0.0008417,107.2167,Montaje desde +Z con herramienta hexagonal,1,107.21666678,PI1812
+PI042,Cartucho con dos apoyos de guía reforzados,Brida,PI042,Al 7075-T651,0.0100357,3571.4141,Escariar los dos apoyos Ø10 H7. Conservar la cajera del rodamiento del husillo.,1,3571.41405697,PI042
+PI162,"Rodamiento 688-2Z Ø8/16 × 5, lado flotante",Brida,ROD-PIN-688,Acero,0.0059188,753.9822,Lado fijo con retención axial; lado flotante con recorrido de dilatación,1,753.98223686,PI162
+PI1821,Tornillo M3 de cartucho a travesaño,Brida,AC-PIN-M3,Acero,0.0008417,107.2167,Montaje desde +Z con herramienta hexagonal,1,107.21666678,PI1821
+PI1822,Tornillo M3 de cartucho a travesaño,Brida,AC-PIN-M3,Acero,0.0008417,107.2167,Montaje desde +Z con herramienta hexagonal,1,107.21666678,PI1822
+PI19,Guarda de las poleas y de la correa,Brida,PI19,Al 6061-T6,0.0060448,2238.8296,Tapa desmontable hacia +Y retirando sus dos tornillos,1,2238.82962725,PI19
+PI19T1,Tornillo M2 de guarda a travesaño,Brida,AC-PIN-M2,Acero,0.0002938,37.4258,Retirable desde +Z,1,37.42579328,PI19T1
+PI19T2,Tornillo M2 de guarda a travesaño,Brida,AC-PIN-M2,Acero,0.0002938,37.4258,Retirable desde +Z,1,37.42579328,PI19T2
+PI201,Tuerca trapezoidal izquierda,Dedo1,PI201,Bronce CuSn12,0.0115660,1314.3223,Tuerca cuadrada de sustitución; cavidad de rosca simplificada,1,1314.32226889,PI201
+PI2111,Casquillo de bronce Ø10/12.4 × 16,Dedo1,CASQ-PIN-6,Bronce de aluminio AMPCO 18 extruido,0.0048551,651.6857,Tornear de barra extruida y comprobar Rₚ ≥270 MPa y juego diametral a la recepción.,1,651.68569688,PI2111
+PI2112,Casquillo de bronce Ø10/12.4 × 16,Dedo1,CASQ-PIN-6,Bronce de aluminio AMPCO 18 extruido,0.0048551,651.6857,Tornear de barra extruida y comprobar Rₚ ≥270 MPa y juego diametral a la recepción.,1,651.68569688,PI2112
+PI071,Dedo y corredera integrales de 17-4PH con llave positiva,Dedo1,PI071,Acero inoxidable 17-4PH H1150,0.1698541,21776.1609,"Fresar de bloque. Escariar asientos de bronce, controlar transición, rectificar lengua 22 × 19 de salida nominal 4 mm.",1,21776.16092606,PI071
+PI202,Tuerca trapezoidal derecha,Dedo2,PI202,Bronce CuSn12,0.0115660,1314.3223,Tuerca cuadrada de sustitución; cavidad de rosca simplificada,1,1314.32226889,PI202
+PI2121,Casquillo de bronce Ø10/12.4 × 16,Dedo2,CASQ-PIN-6,Bronce de aluminio AMPCO 18 extruido,0.0048551,651.6857,Tornear de barra extruida y comprobar Rₚ ≥270 MPa y juego diametral a la recepción.,1,651.68569688,PI2121
+PI2122,Casquillo de bronce Ø10/12.4 × 16,Dedo2,CASQ-PIN-6,Bronce de aluminio AMPCO 18 extruido,0.0048551,651.6857,Tornear de barra extruida y comprobar Rₚ ≥270 MPa y juego diametral a la recepción.,1,651.68569688,PI2122
+PI072,Dedo y corredera integrales de 17-4PH con llave positiva,Dedo2,PI072,Acero inoxidable 17-4PH H1150,0.1698541,21776.1609,"Fresar de bloque. Escariar asientos de bronce, controlar transición, rectificar lengua 22 × 19 de salida nominal 4 mm.",1,21776.16092606,PI072
+Pieza,Carcasa 17-4PH con alojamientos de las llaves R07,Carga,Pieza,Acero inoxidable 17-4PH H1150,0.9292934,119140.1761,"Mecanizar cajeras de 22.8 × 19.7 y paso de llave 5,5 mm. Recalcular lastre tras fabricación.",1,119140.17605107,Pieza
+PC01,Tapa 316L con dos vigas integrales de reparto axial,Carga,PC01,Acero inoxidable 316L,0.2780020,34750.2477,Rectificar la cara hacia el asiento. Vigas de 16 mm y respaldo de 6 mm en dos filas.,1,34750.24774354,PC01
+PC021,Tornillo M3 enrasado de la tapa,Carga,TOR-PORTACARGA-M3,Acero inoxidable 316L,0.0004510,56.3808,"Rosca por diámetro de núcleo, acceso exterior",1,56.38083446,PC021
+PC022,Tornillo M3 enrasado de la tapa,Carga,TOR-PORTACARGA-M3,Acero inoxidable 316L,0.0004510,56.3808,"Rosca por diámetro de núcleo, acceso exterior",1,56.38083446,PC022
+PC023,Tornillo M3 enrasado de la tapa,Carga,TOR-PORTACARGA-M3,Acero inoxidable 316L,0.0004510,56.3808,"Rosca por diámetro de núcleo, acceso exterior",1,56.38083446,PC023
+PC024,Tornillo M3 enrasado de la tapa,Carga,TOR-PORTACARGA-M3,Acero inoxidable 316L,0.0004510,56.3808,"Rosca por diámetro de núcleo, acceso exterior",1,56.38083446,PC024
+PC03,Lastre inerte de ajuste de masa,Carga,PC03,Acero inoxidable 316L,0.7722487,96531.0892,Dimensiones del lastre recalculadas para la masa total de misión,1,96531.08924662,PC03
+PC041,Separador axial del lastre,Carga,PC041,Acero inoxidable 316L,0.0093259,1165.7340,Ajuste de largo para retener el lastre entre piso y tapa,1,1165.73401111,PC041
+PC042,Separador axial del lastre,Carga,PC042,Acero inoxidable 316L,0.0093259,1165.7340,Ajuste de largo para retener el lastre entre piso y tapa,1,1165.73401111,PC042
+BC04T,Travesaño bajo el vano de batería,Casco,BC04T,Al 6061-T6,0.0264384,9792.0000,"Perfil cerrado de 13 × 9 × 2, anclado al fondo de casco",1,9792.00000000,BC04T
+TG09I5,Eje de rodillos de apoyo del extremo,OrugaI,TG09I5,Acero,0.0585957,7464.4241,Eje rectificado Ø12 con apoyo a ambos lados,1,7464.42414493,TG09I5
+TG10I51,Rodillo soporte de ramal inferior,OrugaI,TG10I51,Al 6061-T6,0.0065314,2419.0263,"Rodillo Ø23, torneado y banda reemplazable",1,2419.02634326,TG10I51
+TG10I52,Rodillo soporte de ramal inferior,OrugaI,TG10I52,Al 6061-T6,0.0065314,2419.0263,"Rodillo Ø23, torneado y banda reemplazable",1,2419.02634326,TG10I52
+TG11I51,Soporte lateral del rodillo extremo,OrugaI,TG11I51,Al 6061-T6,0.0039698,1470.3080,Alojamiento de eje y apoyo contra larguero,1,1470.30799341,TG11I51
+TG11I52,Soporte lateral del rodillo extremo,OrugaI,TG11I52,Al 6061-T6,0.0039698,1470.3080,Alojamiento de eje y apoyo contra larguero,1,1470.30799341,TG11I52
+TG09I6,Eje de rodillos de apoyo del extremo,OrugaI,TG09I6,Acero,0.0585957,7464.4241,Eje rectificado Ø12 con apoyo a ambos lados,1,7464.42414493,TG09I6
+TG10I61,Rodillo soporte de ramal inferior,OrugaI,TG10I61,Al 6061-T6,0.0065314,2419.0263,"Rodillo Ø23, torneado y banda reemplazable",1,2419.02634326,TG10I61
+TG10I62,Rodillo soporte de ramal inferior,OrugaI,TG10I62,Al 6061-T6,0.0065314,2419.0263,"Rodillo Ø23, torneado y banda reemplazable",1,2419.02634326,TG10I62
+TG11I61,Soporte lateral del rodillo extremo,OrugaI,TG11I61,Al 6061-T6,0.0039698,1470.3080,Alojamiento de eje y apoyo contra larguero,1,1470.30799341,TG11I61
+TG11I62,Soporte lateral del rodillo extremo,OrugaI,TG11I62,Al 6061-T6,0.0039698,1470.3080,Alojamiento de eje y apoyo contra larguero,1,1470.30799341,TG11I62
+TRI01,Adaptador de salida · piloto y seis pasos M3,OrugaI,TRI01,Acero,0.0266313,3392.5169,Torneado. Cara frontal AK70: PCD 25 mm,1,3392.51690327,TRI01
+TRI021,Chaveta de flanco 3 × 5,OrugaI,TRI021,Acero,0.0005652,72.0000,Chaveta de montaje,1,72.00000000,TRI021
+TRI022,Chaveta de flanco 3 × 5,OrugaI,TRI022,Acero,0.0005652,72.0000,Chaveta de montaje,1,72.00000000,TRI022
+TRI03,Casquillo separador de los piñones dobles,OrugaI,TRI03,Acero,0.0702853,8953.5391,Torneado y rectificado de caras,1,8953.53906273,TRI03
+TRI041,Cartucho revisable para rodamiento,OrugaI,TRI041,Acero,0.0274068,3491.3147,Torneado. Alojamiento nominal Ø42,1,3491.31474779,TRI041
+TRI051,Aro exterior del 6004,OrugaI,TRI051,Acero,0.0346247,4410.7961,"Rodamiento de referencia 6004-2Z, 20 × 42 × 12",1,4410.79608564,TRI051
+TRI061,Aro interior del 6004,OrugaI,TRI061,Acero,0.0204197,2601.2387,Apoyo independiente del actuador,1,2601.23871717,TRI061
+TRI071,Blindaje metálico del rodamiento,OrugaI,TRI071,Acero,0.0036373,463.3456,Escudo de referencia. Mantener holgura axial,1,463.34564650,TRI071
+TRI042,Cartucho revisable para rodamiento,OrugaI,TRI042,Acero,0.0274068,3491.3147,Torneado. Alojamiento nominal Ø42,1,3491.31474779,TRI042
+TRI052,Aro exterior del 6004,OrugaI,TRI052,Acero,0.0346247,4410.7961,"Rodamiento de referencia 6004-2Z, 20 × 42 × 12",1,4410.79608564,TRI052
+TRI062,Aro interior del 6004,OrugaI,TRI062,Acero,0.0204197,2601.2387,Apoyo independiente del actuador,1,2601.23871717,TRI062
+TRI072,Blindaje metálico del rodamiento,OrugaI,TRI072,Acero,0.0036373,463.3456,Escudo de referencia. Mantener holgura axial,1,463.34564650,TRI072
+TRI08,Anillo de apoyo de salida,OrugaI,TRI08,Acero,0.0017016,216.7699,Asiento axial desmontable,1,216.76989310,TRI08
+TRI09,Anillo terminal de retención con paso Ø10,OrugaI,TRI09,Acero,0.0029273,372.9042,Tapa de retención atornillada,1,372.90422055,TRI09
+TRI10,"Placa de apoyo, salida de arnés y cuatro tirantes",OrugaI,TRI10,Al 6061-T6,0.0212022,7852.6568,Fresado. Reserva de adaptación al patrón de estator,1,7852.65680258,TRI10
+TRI111,Tirante de unión M4,OrugaI,TRI111,Acero,0.0073245,933.0530,Espárrago roscado en extremos,1,933.05301812,TRI111
+TRI121,Tuerca exterior M4 del registro,OrugaI,TRI121,Acero,0.0003210,40.8894,Tuerca hexagonal; bloqueo mecánico,1,40.88936625,TRI121
+TRI112,Tirante de unión M4,OrugaI,TRI112,Acero,0.0073245,933.0530,Espárrago roscado en extremos,1,933.05301812,TRI112
+TRI122,Tuerca exterior M4 del registro,OrugaI,TRI122,Acero,0.0003210,40.8894,Tuerca hexagonal; bloqueo mecánico,1,40.88936625,TRI122
+TRI113,Tirante de unión M4,OrugaI,TRI113,Acero,0.0073245,933.0530,Espárrago roscado en extremos,1,933.05301812,TRI113
+TRI123,Tuerca exterior M4 del registro,OrugaI,TRI123,Acero,0.0003210,40.8894,Tuerca hexagonal; bloqueo mecánico,1,40.88936625,TRI123
+TRI114,Tirante de unión M4,OrugaI,TRI114,Acero,0.0073245,933.0530,Espárrago roscado en extremos,1,933.05301812,TRI114
+TRI124,Tuerca exterior M4 del registro,OrugaI,TRI124,Acero,0.0003210,40.8894,Tuerca hexagonal; bloqueo mecánico,1,40.88936625,TRI124
+TRI131,Tornillo M3 en el rotor,OrugaI,TRI131,Acero,0.0006311,80.3930,ISO 4762. Longitud efectiva por cerrar con proveedor,1,80.39295580,TRI131
+TRI132,Tornillo M3 en el rotor,OrugaI,TRI132,Acero,0.0006311,80.3930,ISO 4762. Longitud efectiva por cerrar con proveedor,1,80.39295580,TRI132
+TRI133,Tornillo M3 en el rotor,OrugaI,TRI133,Acero,0.0006311,80.3930,ISO 4762. Longitud efectiva por cerrar con proveedor,1,80.39295580,TRI133
+TRI134,Tornillo M3 en el rotor,OrugaI,TRI134,Acero,0.0006311,80.3930,ISO 4762. Longitud efectiva por cerrar con proveedor,1,80.39295580,TRI134
+TRI135,Tornillo M3 en el rotor,OrugaI,TRI135,Acero,0.0006311,80.3930,ISO 4762. Longitud efectiva por cerrar con proveedor,1,80.39295580,TRI135
+TRI136,Tornillo M3 en el rotor,OrugaI,TRI136,Acero,0.0006311,80.3930,ISO 4762. Longitud efectiva por cerrar con proveedor,1,80.39295580,TRI136
+BC04IP1,Tornillo pasante M5 de montaje de oruga,OrugaI,BC04IP1,Acero,0.0044215,563.2433,"ISO 4762, 5 × 16, montaje exterior con par por calificar",1,563.24333573,BC04IP1
+BC04IN1,Tuerca hexagonal interior M5 de anclaje,Casco,BC04IN1,Acero,0.0010354,131.9044,Retención mecánica y acceso con tapas de casco abiertas,1,131.90435678,BC04IN1
+BC04IP2,Tornillo pasante M5 de montaje de oruga,OrugaI,BC04IP2,Acero,0.0044215,563.2433,"ISO 4762, 5 × 16, montaje exterior con par por calificar",1,563.24333573,BC04IP2
+BC04IN2,Tuerca hexagonal interior M5 de anclaje,Casco,BC04IN2,Acero,0.0010354,131.9044,Retención mecánica y acceso con tapas de casco abiertas,1,131.90435678,BC04IN2
+TG14I3,Suplemento de anclaje central del módulo,OrugaI,TG14I3,Al 6061-T6,0.0005020,185.9382,"Chapa calibrada con paso Ø5,3",1,185.93816559,TG14I3
+BC04IP3,Tornillo pasante M5 de montaje de oruga,OrugaI,BC04IP3,Acero,0.0044215,563.2433,"ISO 4762, 5 × 16, montaje exterior con par por calificar",1,563.24333573,BC04IP3
+BC04IN3,Tuerca hexagonal interior M5 de anclaje,Casco,BC04IN3,Acero,0.0010354,131.9044,Retención mecánica y acceso con tapas de casco abiertas,1,131.90435678,BC04IN3
+TG09D5,Eje de rodillos de apoyo del extremo,OrugaD,TG09D5,Acero,0.0585957,7464.4241,Eje rectificado Ø12 con apoyo a ambos lados,1,7464.42414493,TG09D5
+TG10D51,Rodillo soporte de ramal inferior,OrugaD,TG10D51,Al 6061-T6,0.0065314,2419.0263,"Rodillo Ø23, torneado y banda reemplazable",1,2419.02634326,TG10D51
+TG10D52,Rodillo soporte de ramal inferior,OrugaD,TG10D52,Al 6061-T6,0.0065314,2419.0263,"Rodillo Ø23, torneado y banda reemplazable",1,2419.02634326,TG10D52
+TG11D51,Soporte lateral del rodillo extremo,OrugaD,TG11D51,Al 6061-T6,0.0039698,1470.3080,Alojamiento de eje y apoyo contra larguero,1,1470.30799341,TG11D51
+TG11D52,Soporte lateral del rodillo extremo,OrugaD,TG11D52,Al 6061-T6,0.0039698,1470.3080,Alojamiento de eje y apoyo contra larguero,1,1470.30799341,TG11D52
+TG09D6,Eje de rodillos de apoyo del extremo,OrugaD,TG09D6,Acero,0.0585957,7464.4241,Eje rectificado Ø12 con apoyo a ambos lados,1,7464.42414493,TG09D6
+TG10D61,Rodillo soporte de ramal inferior,OrugaD,TG10D61,Al 6061-T6,0.0065314,2419.0263,"Rodillo Ø23, torneado y banda reemplazable",1,2419.02634326,TG10D61
+TG10D62,Rodillo soporte de ramal inferior,OrugaD,TG10D62,Al 6061-T6,0.0065314,2419.0263,"Rodillo Ø23, torneado y banda reemplazable",1,2419.02634326,TG10D62
+TG11D61,Soporte lateral del rodillo extremo,OrugaD,TG11D61,Al 6061-T6,0.0039698,1470.3080,Alojamiento de eje y apoyo contra larguero,1,1470.30799341,TG11D61
+TG11D62,Soporte lateral del rodillo extremo,OrugaD,TG11D62,Al 6061-T6,0.0039698,1470.3080,Alojamiento de eje y apoyo contra larguero,1,1470.30799341,TG11D62
+TRD01,Adaptador de salida · piloto y seis pasos M3,OrugaD,TRD01,Acero,0.0266313,3392.5169,Torneado. Cara frontal AK70: PCD 25 mm,1,3392.51690327,TRD01
+TRD021,Chaveta de flanco 3 × 5,OrugaD,TRD021,Acero,0.0005652,72.0000,Chaveta de montaje,1,72.00000000,TRD021
+TRD022,Chaveta de flanco 3 × 5,OrugaD,TRD022,Acero,0.0005652,72.0000,Chaveta de montaje,1,72.00000000,TRD022
+TRD03,Casquillo separador de los piñones dobles,OrugaD,TRD03,Acero,0.0702853,8953.5391,Torneado y rectificado de caras,1,8953.53906273,TRD03
+TRD041,Cartucho revisable para rodamiento,OrugaD,TRD041,Acero,0.0274068,3491.3147,Torneado. Alojamiento nominal Ø42,1,3491.31474779,TRD041
+TRD051,Aro exterior del 6004,OrugaD,TRD051,Acero,0.0346247,4410.7961,"Rodamiento de referencia 6004-2Z, 20 × 42 × 12",1,4410.79608564,TRD051
+TRD061,Aro interior del 6004,OrugaD,TRD061,Acero,0.0204197,2601.2387,Apoyo independiente del actuador,1,2601.23871717,TRD061
+TRD071,Blindaje metálico del rodamiento,OrugaD,TRD071,Acero,0.0036373,463.3456,Escudo de referencia. Mantener holgura axial,1,463.34564650,TRD071
+TRD042,Cartucho revisable para rodamiento,OrugaD,TRD042,Acero,0.0274068,3491.3147,Torneado. Alojamiento nominal Ø42,1,3491.31474779,TRD042
+TRD052,Aro exterior del 6004,OrugaD,TRD052,Acero,0.0346247,4410.7961,"Rodamiento de referencia 6004-2Z, 20 × 42 × 12",1,4410.79608564,TRD052
+TRD062,Aro interior del 6004,OrugaD,TRD062,Acero,0.0204197,2601.2387,Apoyo independiente del actuador,1,2601.23871717,TRD062
+TRD072,Blindaje metálico del rodamiento,OrugaD,TRD072,Acero,0.0036373,463.3456,Escudo de referencia. Mantener holgura axial,1,463.34564650,TRD072
+TRD08,Anillo de apoyo de salida,OrugaD,TRD08,Acero,0.0017016,216.7699,Asiento axial desmontable,1,216.76989310,TRD08
+TRD09,Anillo terminal de retención con paso Ø10,OrugaD,TRD09,Acero,0.0029273,372.9042,Tapa de retención atornillada,1,372.90422055,TRD09
+TRD10,"Placa de apoyo, salida de arnés y cuatro tirantes",OrugaD,TRD10,Al 6061-T6,0.0212022,7852.6568,Fresado. Reserva de adaptación al patrón de estator,1,7852.65680258,TRD10
+TRD111,Tirante de unión M4,OrugaD,TRD111,Acero,0.0073245,933.0530,Espárrago roscado en extremos,1,933.05301812,TRD111
+TRD121,Tuerca exterior M4 del registro,OrugaD,TRD121,Acero,0.0003210,40.8894,Tuerca hexagonal; bloqueo mecánico,1,40.88936625,TRD121
+TRD112,Tirante de unión M4,OrugaD,TRD112,Acero,0.0073245,933.0530,Espárrago roscado en extremos,1,933.05301812,TRD112
+TRD122,Tuerca exterior M4 del registro,OrugaD,TRD122,Acero,0.0003210,40.8894,Tuerca hexagonal; bloqueo mecánico,1,40.88936625,TRD122
+TRD113,Tirante de unión M4,OrugaD,TRD113,Acero,0.0073245,933.0530,Espárrago roscado en extremos,1,933.05301812,TRD113
+TRD123,Tuerca exterior M4 del registro,OrugaD,TRD123,Acero,0.0003210,40.8894,Tuerca hexagonal; bloqueo mecánico,1,40.88936625,TRD123
+TRD114,Tirante de unión M4,OrugaD,TRD114,Acero,0.0073245,933.0530,Espárrago roscado en extremos,1,933.05301812,TRD114
+TRD124,Tuerca exterior M4 del registro,OrugaD,TRD124,Acero,0.0003210,40.8894,Tuerca hexagonal; bloqueo mecánico,1,40.88936625,TRD124
+TRD131,Tornillo M3 en el rotor,OrugaD,TRD131,Acero,0.0006311,80.3930,ISO 4762. Longitud efectiva por cerrar con proveedor,1,80.39295580,TRD131
+TRD132,Tornillo M3 en el rotor,OrugaD,TRD132,Acero,0.0006311,80.3930,ISO 4762. Longitud efectiva por cerrar con proveedor,1,80.39295580,TRD132
+TRD133,Tornillo M3 en el rotor,OrugaD,TRD133,Acero,0.0006311,80.3930,ISO 4762. Longitud efectiva por cerrar con proveedor,1,80.39295580,TRD133
+TRD134,Tornillo M3 en el rotor,OrugaD,TRD134,Acero,0.0006311,80.3930,ISO 4762. Longitud efectiva por cerrar con proveedor,1,80.39295580,TRD134
+TRD135,Tornillo M3 en el rotor,OrugaD,TRD135,Acero,0.0006311,80.3930,ISO 4762. Longitud efectiva por cerrar con proveedor,1,80.39295580,TRD135
+TRD136,Tornillo M3 en el rotor,OrugaD,TRD136,Acero,0.0006311,80.3930,ISO 4762. Longitud efectiva por cerrar con proveedor,1,80.39295580,TRD136
+BC04DP1,Tornillo pasante M5 de montaje de oruga,OrugaD,BC04DP1,Acero,0.0044215,563.2433,"ISO 4762, 5 × 16, montaje exterior con par por calificar",1,563.24333573,BC04DP1
+BC04DN1,Tuerca hexagonal interior M5 de anclaje,Casco,BC04DN1,Acero,0.0010354,131.9044,Retención mecánica y acceso con tapas de casco abiertas,1,131.90435678,BC04DN1
+BC04DP2,Tornillo pasante M5 de montaje de oruga,OrugaD,BC04DP2,Acero,0.0044215,563.2433,"ISO 4762, 5 × 16, montaje exterior con par por calificar",1,563.24333573,BC04DP2
+BC04DN2,Tuerca hexagonal interior M5 de anclaje,Casco,BC04DN2,Acero,0.0010354,131.9044,Retención mecánica y acceso con tapas de casco abiertas,1,131.90435678,BC04DN2
+TG14D3,Suplemento de anclaje central del módulo,OrugaD,TG14D3,Al 6061-T6,0.0005020,185.9382,"Chapa calibrada con paso Ø5,3",1,185.93816559,TG14D3
+BC04DP3,Tornillo pasante M5 de montaje de oruga,OrugaD,BC04DP3,Acero,0.0044215,563.2433,"ISO 4762, 5 × 16, montaje exterior con par por calificar",1,563.24333573,BC04DP3
+BC04DN3,Tuerca hexagonal interior M5 de anclaje,Casco,BC04DN3,Acero,0.0010354,131.9044,Retención mecánica y acceso con tapas de casco abiertas,1,131.90435678,BC04DN3
+JF01,Aro exterior RA 7008,Casco,JF01,Acero,0.0631709,8047.2524,"Rodamiento de rodillos cruzados, Ø70/86 × 8",1,8047.25241402,JF01
+JG01,Aro interior RA 7008,Giro,JG01,Acero,0.0507534,6465.3977,"Aro solidario a la salida, cota de montaje",1,6465.39768109,JG01
+JG0200,Rodillo del cojinete de giro,Giro,JG0200,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0200
+JG0201,Rodillo del cojinete de giro,Giro,JG0201,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0201
+JG0202,Rodillo del cojinete de giro,Giro,JG0202,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0202
+JG0203,Rodillo del cojinete de giro,Giro,JG0203,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0203
+JG0204,Rodillo del cojinete de giro,Giro,JG0204,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0204
+JG0205,Rodillo del cojinete de giro,Giro,JG0205,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0205
+JG0206,Rodillo del cojinete de giro,Giro,JG0206,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0206
+JG0207,Rodillo del cojinete de giro,Giro,JG0207,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0207
+JG0208,Rodillo del cojinete de giro,Giro,JG0208,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0208
+JG0209,Rodillo del cojinete de giro,Giro,JG0209,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0209
+JG0210,Rodillo del cojinete de giro,Giro,JG0210,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0210
+JG0211,Rodillo del cojinete de giro,Giro,JG0211,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0211
+JG0212,Rodillo del cojinete de giro,Giro,JG0212,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0212
+JG0213,Rodillo del cojinete de giro,Giro,JG0213,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0213
+JG0214,Rodillo del cojinete de giro,Giro,JG0214,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0214
+JG0215,Rodillo del cojinete de giro,Giro,JG0215,Acero,0.0000043,0.5498,Representación de espacio entre aros,1,0.54977871,JG0215
+JF03,Aro inferior de soporte del cojinete,Casco,JF03,Acero,0.0510907,6508.3747,Torneado con hombro de apoyo,1,6508.37466859,JF03
+JF041,Pilar exterior de reacción del pedestal,Casco,JF041,Acero,0.0093290,1188.4017,Pilar y anclaje fijados en el plato,1,1188.40166900,JF041
+JF042,Pilar exterior de reacción del pedestal,Casco,JF042,Acero,0.0093290,1188.4017,Pilar y anclaje fijados en el plato,1,1188.40166900,JF042
+JF043,Pilar exterior de reacción del pedestal,Casco,JF043,Acero,0.0093290,1188.4017,Pilar y anclaje fijados en el plato,1,1188.40166900,JF043
+JF044,Pilar exterior de reacción del pedestal,Casco,JF044,Acero,0.0093290,1188.4017,Pilar y anclaje fijados en el plato,1,1188.40166900,JF044
+JF05,Retén superior del aro fijo,Casco,JF05,Acero,0.0814800,10379.6211,Retención axial desmontable,1,10379.62106553,JF05
+JG031,Tornillo M3 de salida del pedestal,Giro,JG031,Acero,0.0008838,112.5805,Salida AK70 nominal PCD 25,1,112.58048286,JG031
+JG032,Tornillo M3 de salida del pedestal,Giro,JG032,Acero,0.0008838,112.5805,Salida AK70 nominal PCD 25,1,112.58048286,JG032
+JG033,Tornillo M3 de salida del pedestal,Giro,JG033,Acero,0.0008838,112.5805,Salida AK70 nominal PCD 25,1,112.58048286,JG033
+JG034,Tornillo M3 de salida del pedestal,Giro,JG034,Acero,0.0008838,112.5805,Salida AK70 nominal PCD 25,1,112.58048286,JG034
+JG035,Tornillo M3 de salida del pedestal,Giro,JG035,Acero,0.0008838,112.5805,Salida AK70 nominal PCD 25,1,112.58048286,JG035
+JG036,Tornillo M3 de salida del pedestal,Giro,JG036,Acero,0.0008838,112.5805,Salida AK70 nominal PCD 25,1,112.58048286,JG036
+JF06,Bandeja lateral del lazo de J1,Casco,JF06,Al 6061-T6,0.0017496,648.0000,Alivio de giro y retención de arnés. Ajustar curvatura en prototipo,1,648.00000000,JF06
+AB2F01,Tornillo de unión M3,Giro,AB2F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB2F01
+AB2F02,Tornillo de unión M3,Giro,AB2F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB2F02
+AB2F03,Tornillo de unión M3,Giro,AB2F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB2F03
+AB2F04,Tornillo de unión M3,Giro,AB2F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB2F04
+AB2F05,Tornillo de unión M3,Giro,AB2F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB2F05
+AB2F06,Tornillo de unión M3,Giro,AB2F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB2F06
+AB2F07,Tornillo de unión M3,Giro,AB2F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB2F07
+AB2F08,Tornillo de unión M3,Giro,AB2F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB2F08
+AB2I,Aro interior 6005-2Z del hombro,Hombro,AB2I,Acero,0.0246754,3143.3670,Aro endurecido,1,3143.36702512,AB2I
+AB2B01,Bola del rodamiento J2,Giro,AB2_BOLAS,Acero,0.0005215,66.4318,Disposición interna representativa,1,66.43175206,AB2B01
+AB2B02,Bola del rodamiento J2,Giro,AB2_BOLAS,Acero,0.0005215,66.4318,Disposición interna representativa,1,66.43175206,AB2B02
+AB2B03,Bola del rodamiento J2,Giro,AB2_BOLAS,Acero,0.0005215,66.4318,Disposición interna representativa,1,66.43175206,AB2B03
+AB2B04,Bola del rodamiento J2,Giro,AB2_BOLAS,Acero,0.0005215,66.4318,Disposición interna representativa,1,66.43175206,AB2B04
+AB2B05,Bola del rodamiento J2,Giro,AB2_BOLAS,Acero,0.0005215,66.4318,Disposición interna representativa,1,66.43175206,AB2B05
+AB2B06,Bola del rodamiento J2,Giro,AB2_BOLAS,Acero,0.0005215,66.4318,Disposición interna representativa,1,66.43175206,AB2B06
+AB2B07,Bola del rodamiento J2,Giro,AB2_BOLAS,Acero,0.0005215,66.4318,Disposición interna representativa,1,66.43175206,AB2B07
+AB2B08,Bola del rodamiento J2,Giro,AB2_BOLAS,Acero,0.0005215,66.4318,Disposición interna representativa,1,66.43175206,AB2B08
+AB2Z1,Escudo metálico del apoyo libre J2,Giro,AB2Z1,Acero,0.0021586,274.9792,Protector sin contacto con el aro móvil,1,274.97920674,AB2Z1
+AB2Z2,Escudo metálico del apoyo libre J2,Giro,AB2Z2,Acero,0.0021586,274.9792,Protector sin contacto con el aro móvil,1,274.97920674,AB2Z2
+AB2U01,Tornillo de unión M4,Hombro,AB2U_TORN,Acero,0.0011374,144.8922,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,144.89224937,AB2U01
+AB2U02,Tornillo de unión M4,Hombro,AB2U_TORN,Acero,0.0011374,144.8922,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,144.89224937,AB2U02
+AB2U03,Tornillo de unión M4,Hombro,AB2U_TORN,Acero,0.0011374,144.8922,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,144.89224937,AB2U03
+AB2U04,Tornillo de unión M4,Hombro,AB2U_TORN,Acero,0.0011374,144.8922,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,144.89224937,AB2U04
+AB2U05,Tornillo de unión M4,Hombro,AB2U_TORN,Acero,0.0011374,144.8922,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,144.89224937,AB2U05
+AB2U06,Tornillo de unión M4,Hombro,AB2U_TORN,Acero,0.0011374,144.8922,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,144.89224937,AB2U06
+AB2OEM,Cara giratoria y piloto del accionamiento de catálogo,Hombro,AB2OEM,Conjunto,0.0126686,5912.0192,STEP de fabricante; porción frontal separada para movimiento,1,5912.01922520,AB2OEM
+AB2R,Arandela axial de apoyo J2,Hombro,AB2R,Acero,0.0029149,371.3268,Arandela de bloqueo y regulación axial,1,371.32682688,AB2R
+AB2N,"Tuerca ranurada de retención M25×1,5 del hombro",Hombro,AB2N,Acero,0.0346800,4417.8305,"Rosca nominal omitida en CAD, bloqueo mecánico con arandela",1,4417.83048121,AB2N
+AB2K,Chaveta paralela de transmisión,Hombro,AB2K,Acero,0.0158256,2016.0000,Chaveta 8×7 de acero con asientos mecanizados en árbol y cubo,1,2016.00000000,AB2K
+AB3F01,Tornillo de unión M3,Hombro,AB3F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB3F01
+AB3F02,Tornillo de unión M3,Hombro,AB3F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB3F02
+AB3F03,Tornillo de unión M3,Hombro,AB3F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB3F03
+AB3F04,Tornillo de unión M3,Hombro,AB3F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB3F04
+AB3F05,Tornillo de unión M3,Hombro,AB3F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB3F05
+AB3F06,Tornillo de unión M3,Hombro,AB3F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB3F06
+AB3F07,Tornillo de unión M3,Hombro,AB3F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB3F07
+AB3F08,Tornillo de unión M3,Hombro,AB3F_TORN,Acero,0.0009873,125.7708,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,125.77081165,AB3F08
+AB3P,Horquilla reforzada y portarrodamientos del codo con brida de freno,Hombro,AB3P,Al 6061-T6,0.2208992,81814.5189,Cartucho 6005-2Z Ø25 × Ø47 × 12 mm; puente de doble apoyo; transición mecanizada al soporte de reacción del freno,1,81814.51894403,AB3P
+AB3CE,Aro exterior del rodamiento,Hombro,AB3CE,Acero,0.0388210,4945.3544,Aro endurecido con dimensiones nominales de alojamiento,1,4945.35441193,AB3CE
+AB3CI,Aro interior del rodamiento,Codo,AB3CI,Acero,0.0246754,3143.3670,Aro endurecido con dimensiones nominales de alojamiento,1,3143.36702512,AB3CI
+AB3CB01,Elemento rodante del cartucho,Hombro,AB3C_BOLAS,Acero,0.0005215,66.4318,"Bola endurecida, geometría representativa",1,66.43175206,AB3CB01
+AB3CB02,Elemento rodante del cartucho,Hombro,AB3C_BOLAS,Acero,0.0005215,66.4318,"Bola endurecida, geometría representativa",1,66.43175206,AB3CB02
+AB3CB03,Elemento rodante del cartucho,Hombro,AB3C_BOLAS,Acero,0.0005215,66.4318,"Bola endurecida, geometría representativa",1,66.43175206,AB3CB03
+AB3CB04,Elemento rodante del cartucho,Hombro,AB3C_BOLAS,Acero,0.0005215,66.4318,"Bola endurecida, geometría representativa",1,66.43175206,AB3CB04
+AB3CB05,Elemento rodante del cartucho,Hombro,AB3C_BOLAS,Acero,0.0005215,66.4318,"Bola endurecida, geometría representativa",1,66.43175206,AB3CB05
+AB3CB06,Elemento rodante del cartucho,Hombro,AB3C_BOLAS,Acero,0.0005215,66.4318,"Bola endurecida, geometría representativa",1,66.43175206,AB3CB06
+AB3CB07,Elemento rodante del cartucho,Hombro,AB3C_BOLAS,Acero,0.0005215,66.4318,"Bola endurecida, geometría representativa",1,66.43175206,AB3CB07
+AB3CB08,Elemento rodante del cartucho,Hombro,AB3C_BOLAS,Acero,0.0005215,66.4318,"Bola endurecida, geometría representativa",1,66.43175206,AB3CB08
+AB3CZ1,Blindaje metálico del rodamiento,Hombro,AB3CZ1,Acero,0.0017269,219.9834,Escudo metálico con holgura frente al aro móvil,1,219.98336539,AB3CZ1
+AB3CZ2,Blindaje metálico del rodamiento,Hombro,AB3CZ2,Acero,0.0017269,219.9834,Escudo metálico con holgura frente al aro móvil,1,219.98336539,AB3CZ2
+AB3U01,Tornillo de unión M4,Codo,AB3U_TORN,Acero,0.0011374,144.8922,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,144.89224937,AB3U01
+AB3U02,Tornillo de unión M4,Codo,AB3U_TORN,Acero,0.0011374,144.8922,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,144.89224937,AB3U02
+AB3U03,Tornillo de unión M4,Codo,AB3U_TORN,Acero,0.0011374,144.8922,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,144.89224937,AB3U03
+AB3U04,Tornillo de unión M4,Codo,AB3U_TORN,Acero,0.0011374,144.8922,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,144.89224937,AB3U04
+AB3U05,Tornillo de unión M4,Codo,AB3U_TORN,Acero,0.0011374,144.8922,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,144.89224937,AB3U05
+AB3U06,Tornillo de unión M4,Codo,AB3U_TORN,Acero,0.0011374,144.8922,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,144.89224937,AB3U06
+AB3OEM,Cara giratoria y piloto del accionamiento de catálogo,Codo,AB3OEM,Conjunto,0.0126686,5912.0192,STEP de fabricante; porción frontal separada para movimiento,1,5912.01922520,AB3OEM
+AB3K,Chaveta paralela de transmisión,Codo,AB3K,Acero,0.0140672,1792.0000,Chaveta 8×7 de acero con asientos mecanizados en árbol y cubo,1,1792.00000000,AB3K
+AB3R,Arandela axial del codo,Codo,AB3R,Acero,0.0029149,371.3268,Arandela de bloqueo y regulación axial,1,371.32682688,AB3R
+AB3N,"Tuerca ranurada de retención M25×1,5 del codo",Codo,AB3N,Acero,0.0346800,4417.8305,Rosca nominal omitida en CAD; bloqueo con arandela,1,4417.83048121,AB3N
+AB4F01,Tornillo de unión M2.5,Codo,AB4F_TORN,Acero,0.0007145,91.0198,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,91.01981233,AB4F01
+AB4F02,Tornillo de unión M2.5,Codo,AB4F_TORN,Acero,0.0007145,91.0198,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,91.01981233,AB4F02
+AB4F03,Tornillo de unión M2.5,Codo,AB4F_TORN,Acero,0.0007145,91.0198,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,91.01981233,AB4F03
+AB4F04,Tornillo de unión M2.5,Codo,AB4F_TORN,Acero,0.0007145,91.0198,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,91.01981233,AB4F04
+AB4R,Disco de salida registrado J4,Rollo,AB4R,Acero,0.0471383,6004.8795,Piloto ajustado con paso para el conector y roscas M3,1,6004.87946798,AB4R
+AB4U01,Tornillo de unión M3,Rollo,AB4U_TORN,Acero,0.0011444,145.7851,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,145.78506827,AB4U01
+AB4U02,Tornillo de unión M3,Rollo,AB4U_TORN,Acero,0.0011444,145.7851,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,145.78506827,AB4U02
+AB4U03,Tornillo de unión M3,Rollo,AB4U_TORN,Acero,0.0011444,145.7851,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,145.78506827,AB4U03
+AB4U04,Tornillo de unión M3,Rollo,AB4U_TORN,Acero,0.0011444,145.7851,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,145.78506827,AB4U04
+AB5F01,Tornillo de unión M2.5,Rollo,AB5F_TORN,Acero,0.0004833,61.5674,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,61.56738120,AB5F01
+AB5F02,Tornillo de unión M2.5,Rollo,AB5F_TORN,Acero,0.0004833,61.5674,"Cabeza cilíndrica, rosca nominal y caras de asiento",1,61.56738120,AB5F02
+AB5CE,Aro exterior del rodamiento,Rollo,AB5CE,Acero,0.0014404,183.4891,Aro endurecido con dimensiones nominales de alojamiento,1,183.48911716,AB5CE
+AB5CI,Aro interior del rodamiento,Inclinacion,AB5CI,Acero,0.0011165,142.2312,Aro endurecido con dimensiones nominales de alojamiento,1,142.23120916,AB5CI
+AB5CB01,Elemento rodante del cartucho,Rollo,AB5C_BOLAS,Acero,0.0000155,1.9700,"Bola endurecida, geometría representativa",1,1.96996220,AB5CB01
+AB5CB02,Elemento rodante del cartucho,Rollo,AB5C_BOLAS,Acero,0.0000155,1.9700,"Bola endurecida, geometría representativa",1,1.96996220,AB5CB02
+AB5CB03,Elemento rodante del cartucho,Rollo,AB5C_BOLAS,Acero,0.0000155,1.9700,"Bola endurecida, geometría representativa",1,1.96996220,AB5CB03
+AB5CB04,Elemento rodante del cartucho,Rollo,AB5C_BOLAS,Acero,0.0000155,1.9700,"Bola endurecida, geometría representativa",1,1.96996220,AB5CB04
+AB5CB05,Elemento rodante del cartucho,Rollo,AB5C_BOLAS,Acero,0.0000155,1.9700,"Bola endurecida, geometría representativa",1,1.96996220,AB5CB05
+AB5CB06,Elemento rodante del cartucho,Rollo,AB5C_BOLAS,Acero,0.0000155,1.9700,"Bola endurecida, geometría representativa",1,1.96996220,AB5CB06
+AB5CB07,Elemento rodante del cartucho,Rollo,AB5C_BOLAS,Acero,0.0000155,1.9700,"Bola endurecida, geometría representativa",1,1.96996220,AB5CB07
+AB5CB08,Elemento rodante del cartucho,Rollo,AB5C_BOLAS,Acero,0.0000155,1.9700,"Bola endurecida, geometría representativa",1,1.96996220,AB5CB08
+AB5CZ1,Blindaje metálico del rodamiento,Rollo,AB5CZ1,Acero,0.0002453,31.2495,Escudo metálico con holgura frente al aro móvil,1,31.24954779,AB5CZ1
+AB5CZ2,Blindaje metálico del rodamiento,Rollo,AB5CZ2,Acero,0.0002453,31.2495,Escudo metálico con holgura frente al aro móvil,1,31.24954779,AB5CZ2
+AB5R,Arandela exterior de la muñeca,Inclinacion,AB5R,Acero,0.0008745,111.3980,Regulación axial nominal,1,111.39804806,AB5R
+AB5N,Tuerca del eje transversal de muñeca,Inclinacion,AB5N,Acero,0.0027931,355.8037,Retención con rosca nominal M15×1 omitida en CAD,1,355.80373196,AB5N
+AB6R,Salida registrada del motor de brida,Brida,AB6R,Acero,0.0383616,4886.8239,Acoplamiento de giro directo; piloto de la brida de herramienta,1,4886.82394898,AB6R
+CU04IA,Placa desmontable de cuna secundaria,Casco,CU04IA,Al 6061-T6,0.0140923,5219.3817,Mecanizado. Acceso exterior por frente,1,5219.38165590,CU04IA
+CU04IB,Larguero voladizo de cuna secundaria,Casco,CU04IB,Al 6061-T6,0.0080594,2984.9762,Perfil hueco de 14 × 16 × 2 soldado a la placa,1,2984.97624680,CU04IB
+CU04IC,Pie lateral de cuna secundaria,Casco,CU04IC,Al 6061-T6,0.0198225,7341.6734,Perfil cerrado. Montaje fuera de las cámaras delanteras,1,7341.67339611,CU04IC
+CU04ID,Asiento secundario del portacarga,Casco,CU04ID,Al 6061-T6,0.0413424,15312.0000,Dos apoyos libres de contacto en traslación nominal,1,15312.00000000,CU04ID
+CU04IP1,Tornillo de montaje M5 de cuna secundaria,Casco,CU04IP1,Acero,0.0041132,523.9734,Montaje desmontable y acceso exterior,1,523.97342757,CU04IP1
+CU04IN1,Tuerca interior M5 de cuna secundaria,Casco,CU04IN1,Acero,0.0010354,131.9044,Retención interior por la tapa delantera,1,131.90435678,CU04IN1
+CU04IP2,Tornillo de montaje M5 de cuna secundaria,Casco,CU04IP2,Acero,0.0041132,523.9734,Montaje desmontable y acceso exterior,1,523.97342757,CU04IP2
+CU04IN2,Tuerca interior M5 de cuna secundaria,Casco,CU04IN2,Acero,0.0010354,131.9044,Retención interior por la tapa delantera,1,131.90435678,CU04IN2
+CU04DA,Placa desmontable de cuna secundaria,Casco,CU04DA,Al 6061-T6,0.0140923,5219.3817,Mecanizado. Acceso exterior por frente,1,5219.38165590,CU04DA
+CU04DB,Larguero voladizo de cuna secundaria,Casco,CU04DB,Al 6061-T6,0.0080594,2984.9762,Perfil hueco de 14 × 16 × 2 soldado a la placa,1,2984.97624680,CU04DB
+CU04DC,Pie lateral de cuna secundaria,Casco,CU04DC,Al 6061-T6,0.0198225,7341.6734,Perfil cerrado. Montaje fuera de las cámaras delanteras,1,7341.67339611,CU04DC
+CU04DD,Asiento secundario del portacarga,Casco,CU04DD,Al 6061-T6,0.0413424,15312.0000,Dos apoyos libres de contacto en traslación nominal,1,15312.00000000,CU04DD
+CU04DP1,Tornillo de montaje M5 de cuna secundaria,Casco,CU04DP1,Acero,0.0041132,523.9734,Montaje desmontable y acceso exterior,1,523.97342757,CU04DP1
+CU04DN1,Tuerca interior M5 de cuna secundaria,Casco,CU04DN1,Acero,0.0010354,131.9044,Retención interior por la tapa delantera,1,131.90435678,CU04DN1
+CU04DP2,Tornillo de montaje M5 de cuna secundaria,Casco,CU04DP2,Acero,0.0041132,523.9734,Montaje desmontable y acceso exterior,1,523.97342757,CU04DP2
+CU04DN2,Tuerca interior M5 de cuna secundaria,Casco,CU04DN2,Acero,0.0010354,131.9044,Retención interior por la tapa delantera,1,131.90435678,CU04DN2
+AF2C,Cubo estriado de arrastre del freno,Hombro,FRENO_J2,Acero,0.0403991,5146.3799,"Cubo chaveteado, seis guías axiales y retén cerca del árbol",1,5146.37993135,AF2C
+AF2K,Chaveta de seguridad del cubo,Hombro,FRENO_J2,Acero,0.0038465,490.0000,Chaveta longitudinal ajustada de acero para servicio de emergencia,1,490.00000000,AF2K
+AF2F,Plato fijo de reacción de discos,Giro,FRENO_J2,Acero,0.1188254,15136.9914,Superficie rectificada y unión desmontable a la brida,1,15136.99136953,AF2F
+AF2D1,Portaforro móvil estriado,Hombro,FRENO_J2,Acero,0.0798475,10171.6600,"Disco rectificado, guiado al cubo y libre para moverse axialmente",1,10171.65997293,AF2D1
+AF2Z11,Forro seco de fricción,Hombro,FRENO_J2,Conjunto,0.0052272,2090.8870,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",1,2090.88699060,AF2Z11
+AF2Z12,Forro seco de fricción,Hombro,FRENO_J2,Conjunto,0.0052272,2090.8870,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",1,2090.88699060,AF2Z12
+AF2D2,Portaforro móvil estriado,Hombro,FRENO_J2,Acero,0.0798475,10171.6600,"Disco rectificado, guiado al cubo y libre para moverse axialmente",1,10171.65997293,AF2D2
+AF2Z21,Forro seco de fricción,Hombro,FRENO_J2,Conjunto,0.0052272,2090.8870,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",1,2090.88699060,AF2Z21
+AF2Z22,Forro seco de fricción,Hombro,FRENO_J2,Conjunto,0.0052272,2090.8870,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",1,2090.88699060,AF2Z22
+AF2E,Disco intermedio solidario a los pasadores,Giro,FRENO_J2,Acero,0.1138831,14507.4028,Plato plano guiado axialmente; no gira con el árbol,1,14507.40281857,AF2E
+AF2A,Armadura axial móvil por muelles,Giro,FRENO_J2,Acero,0.1952282,24869.8334,"Se aproxima al núcleo con 24 V; carrera útil de liberación 0,25 mm",1,24869.83340326,AF2A
+AF2N,Núcleo anular de electroimán 24 V,Giro,FRENO_J2,Acero,0.5831862,74291.2307,"Acero magnético, polos axiales y fondo de flujo; especificación de diseño",1,74291.23070449,AF2N
+AF2B,Bobina anular de liberación,Giro,FRENO_J2,Conjunto,0.0913502,25867.6163,Bobinado sobre carrete aislante con factor de llenado representativo,1,25867.61629906,AF2B
+AF2M1,Paquete precargado de muelles de platillo,Giro,FRENO_J2,Acero,0.0006497,150.4828,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,150.48279076,AF2M1
+AF2M2,Paquete precargado de muelles de platillo,Giro,FRENO_J2,Acero,0.0006497,150.4828,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,150.48279076,AF2M2
+AF2M3,Paquete precargado de muelles de platillo,Giro,FRENO_J2,Acero,0.0006497,150.4828,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,150.48279076,AF2M3
+AF2M4,Paquete precargado de muelles de platillo,Giro,FRENO_J2,Acero,0.0006497,150.4828,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,150.48279076,AF2M4
+AF2M5,Paquete precargado de muelles de platillo,Giro,FRENO_J2,Acero,0.0006497,150.4828,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,150.48279076,AF2M5
+AF2M6,Paquete precargado de muelles de platillo,Giro,FRENO_J2,Acero,0.0006497,150.4828,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,150.48279076,AF2M6
+AF2G1,Pasador guía axial templado,Giro,FRENO_J2,Acero,0.0008061,102.6863,Ajuste en el plato fijo y holgura deslizante en armadura,1,102.68634880,AF2G1
+AF2G2,Pasador guía axial templado,Giro,FRENO_J2,Acero,0.0008061,102.6863,Ajuste en el plato fijo y holgura deslizante en armadura,1,102.68634880,AF2G2
+AF2G3,Pasador guía axial templado,Giro,FRENO_J2,Acero,0.0008061,102.6863,Ajuste en el plato fijo y holgura deslizante en armadura,1,102.68634880,AF2G3
+AF2G4,Pasador guía axial templado,Giro,FRENO_J2,Acero,0.0008061,102.6863,Ajuste en el plato fijo y holgura deslizante en armadura,1,102.68634880,AF2G4
+AF2G5,Pasador guía axial templado,Giro,FRENO_J2,Acero,0.0008061,102.6863,Ajuste en el plato fijo y holgura deslizante en armadura,1,102.68634880,AF2G5
+AF2G6,Pasador guía axial templado,Giro,FRENO_J2,Acero,0.0008061,102.6863,Ajuste en el plato fijo y holgura deslizante en armadura,1,102.68634880,AF2G6
+AF2T,Guarda de polvo y tapa de revisión,Giro,FRENO_J2,Al 6061-T6,0.0587841,21771.8835,Envolvente seca con tapa; estanqueidad por calificar,1,21771.88347207,AF2T
+AF2U1,Espárrago M3 de plato fijo,Giro,FRENO_J2,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF2U1
+AF2U2,Espárrago M3 de plato fijo,Giro,FRENO_J2,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF2U2
+AF2U3,Espárrago M3 de plato fijo,Giro,FRENO_J2,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF2U3
+AF2U4,Espárrago M3 de plato fijo,Giro,FRENO_J2,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF2U4
+AF2U5,Espárrago M3 de plato fijo,Giro,FRENO_J2,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF2U5
+AF2U6,Espárrago M3 de plato fijo,Giro,FRENO_J2,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF2U6
+AF2X,Pasacables para bobina y sensor de freno,Giro,FRENO_J2,Conjunto,0.0080000,111.1601,Empalme protegido y reserva de testigo de aplicación,1,111.16012567,AF2X
+AF3C,Cubo estriado de arrastre del freno,Codo,FRENO_J3,Acero,0.0403991,5146.3799,"Cubo chaveteado, seis guías axiales y retén cerca del árbol",1,5146.37993135,AF3C
+AF3K,Chaveta de seguridad del cubo,Codo,FRENO_J3,Acero,0.0038465,490.0000,Chaveta longitudinal ajustada de acero para servicio de emergencia,1,490.00000000,AF3K
+AF3F,Plato fijo de reacción de discos,Hombro,FRENO_J3,Acero,0.0865089,11020.2484,Superficie rectificada y unión desmontable a la brida,1,11020.24835627,AF3F
+AF3D1,Portaforro móvil estriado,Codo,FRENO_J3,Acero,0.0564043,7185.2620,"Disco rectificado, guiado al cubo y libre para moverse axialmente",1,7185.26199642,AF3D1
+AF3Z11,Forro seco de fricción,Codo,FRENO_J3,Conjunto,0.0039761,1590.4313,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",1,1590.43128088,AF3Z11
+AF3Z12,Forro seco de fricción,Codo,FRENO_J3,Conjunto,0.0039761,1590.4313,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",1,1590.43128088,AF3Z12
+AF3D2,Portaforro móvil estriado,Codo,FRENO_J3,Acero,0.0564043,7185.2620,"Disco rectificado, guiado al cubo y libre para moverse axialmente",1,7185.26199642,AF3D2
+AF3Z21,Forro seco de fricción,Codo,FRENO_J3,Conjunto,0.0039761,1590.4313,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",1,1590.43128088,AF3Z21
+AF3Z22,Forro seco de fricción,Codo,FRENO_J3,Conjunto,0.0039761,1590.4313,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",1,1590.43128088,AF3Z22
+AF3E,Disco intermedio solidario a los pasadores,Hombro,FRENO_J3,Acero,0.0822572,10478.6244,Plato plano guiado axialmente; no gira con el árbol,1,10478.62439960,AF3E
+AF3A,Armadura axial móvil por muelles,Hombro,FRENO_J3,Acero,0.1410123,17963.3561,"Se aproxima al núcleo con 24 V; carrera útil de liberación 0,25 mm",1,17963.35611360,AF3A
+AF3N,Núcleo anular de electroimán 24 V,Hombro,FRENO_J3,Acero,0.4090020,52102.1618,"Acero magnético, polos axiales y fondo de flujo; especificación de diseño",1,52102.16179219,AF3N
+AF3B,Bobina anular de liberación,Hombro,FRENO_J3,Conjunto,0.0818592,19529.6667,Bobinado sobre carrete aislante con factor de llenado representativo,1,19529.66674874,AF3B
+AF3M1,Paquete precargado de muelles de platillo,Hombro,FRENO_J3,Acero,0.0006497,150.4828,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,150.48279076,AF3M1
+AF3M2,Paquete precargado de muelles de platillo,Hombro,FRENO_J3,Acero,0.0006497,150.4828,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,150.48279076,AF3M2
+AF3M3,Paquete precargado de muelles de platillo,Hombro,FRENO_J3,Acero,0.0006497,150.4828,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,150.48279076,AF3M3
+AF3M4,Paquete precargado de muelles de platillo,Hombro,FRENO_J3,Acero,0.0006497,150.4828,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,150.48279076,AF3M4
+AF3M5,Paquete precargado de muelles de platillo,Hombro,FRENO_J3,Acero,0.0006497,150.4828,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,150.48279076,AF3M5
+AF3M6,Paquete precargado de muelles de platillo,Hombro,FRENO_J3,Acero,0.0006497,150.4828,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,150.48279076,AF3M6
+AF3G1,Pasador guía axial templado,Hombro,FRENO_J3,Acero,0.0008061,102.6863,Ajuste en el plato fijo y holgura deslizante en armadura,1,102.68634880,AF3G1
+AF3G2,Pasador guía axial templado,Hombro,FRENO_J3,Acero,0.0008061,102.6863,Ajuste en el plato fijo y holgura deslizante en armadura,1,102.68634880,AF3G2
+AF3G3,Pasador guía axial templado,Hombro,FRENO_J3,Acero,0.0008061,102.6863,Ajuste en el plato fijo y holgura deslizante en armadura,1,102.68634880,AF3G3
+AF3G4,Pasador guía axial templado,Hombro,FRENO_J3,Acero,0.0008061,102.6863,Ajuste en el plato fijo y holgura deslizante en armadura,1,102.68634880,AF3G4
+AF3G5,Pasador guía axial templado,Hombro,FRENO_J3,Acero,0.0008061,102.6863,Ajuste en el plato fijo y holgura deslizante en armadura,1,102.68634880,AF3G5
+AF3G6,Pasador guía axial templado,Hombro,FRENO_J3,Acero,0.0008061,102.6863,Ajuste en el plato fijo y holgura deslizante en armadura,1,102.68634880,AF3G6
+AF3T,Guarda de polvo y tapa de revisión,Hombro,FRENO_J3,Al 6061-T6,0.0458435,16979.0697,Envolvente seca con tapa; estanqueidad por calificar,1,16979.06971975,AF3T
+AF3U1,Espárrago M3 de plato fijo,Hombro,FRENO_J3,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF3U1
+AF3U2,Espárrago M3 de plato fijo,Hombro,FRENO_J3,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF3U2
+AF3U3,Espárrago M3 de plato fijo,Hombro,FRENO_J3,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF3U3
+AF3U4,Espárrago M3 de plato fijo,Hombro,FRENO_J3,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF3U4
+AF3U5,Espárrago M3 de plato fijo,Hombro,FRENO_J3,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF3U5
+AF3U6,Espárrago M3 de plato fijo,Hombro,FRENO_J3,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF3U6
+AF3X,Pasacables para bobina y sensor de freno,Hombro,FRENO_J3,Conjunto,0.0080000,111.2148,Empalme protegido y reserva de testigo de aplicación,1,111.21482486,AF3X
+AF5C,Cubo estriado de arrastre del freno,Inclinacion,FRENO_J5,Acero,0.0091071,1160.1354,"Cubo chaveteado, seis guías axiales y retén cerca del árbol",1,1160.13537855,AF5C
+AF5K,Chaveta de seguridad del cubo,Inclinacion,FRENO_J5,Acero,0.0014424,183.7500,Chaveta longitudinal ajustada de acero para servicio de emergencia,1,183.75000000,AF5K
+AF5F,Plato fijo de reacción de discos,Rollo,FRENO_J5,Acero,0.0267356,3405.8132,Superficie rectificada y unión desmontable a la brida,1,3405.81316213,AF5F
+AF5D1,Portaforro móvil estriado,Inclinacion,FRENO_J5,Acero,0.0115821,1475.4228,"Disco rectificado, guiado al cubo y libre para moverse axialmente",1,1475.42275202,AF5D1
+AF5Z11,Forro seco de fricción,Inclinacion,FRENO_J5,Conjunto,0.0012405,496.2146,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",1,496.21455963,AF5Z11
+AF5Z12,Forro seco de fricción,Inclinacion,FRENO_J5,Conjunto,0.0012405,496.2146,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",1,496.21455963,AF5Z12
+AF5D2,Portaforro móvil estriado,Inclinacion,FRENO_J5,Acero,0.0115821,1475.4228,"Disco rectificado, guiado al cubo y libre para moverse axialmente",1,1475.42275202,AF5D2
+AF5Z21,Forro seco de fricción,Inclinacion,FRENO_J5,Conjunto,0.0012405,496.2146,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",1,496.21455963,AF5Z21
+AF5Z22,Forro seco de fricción,Inclinacion,FRENO_J5,Conjunto,0.0012405,496.2146,"Material sinterizado con μ de diseño 0,25; cualificar desgaste y ambiente",1,496.21455963,AF5Z22
+AF5E,Disco intermedio solidario a los pasadores,Rollo,FRENO_J5,Acero,0.0245555,3128.0830,Plato plano guiado axialmente; no gira con el árbol,1,3128.08298837,AF5E
+AF5A,Armadura axial móvil por muelles,Rollo,FRENO_J5,Acero,0.0315713,4021.8210,"Se aproxima al núcleo con 24 V; carrera útil de liberación 0,25 mm",1,4021.82098504,AF5A
+AF5N,Núcleo anular de electroimán 24 V,Rollo,FRENO_J5,Acero,0.0779342,9927.9285,"Acero magnético, polos axiales y fondo de flujo; especificación de diseño",1,9927.92849725,AF5N
+AF5B,Bobina anular de liberación,Rollo,FRENO_J5,Conjunto,0.0199672,4720.0042,Bobinado sobre carrete aislante con factor de llenado representativo,1,4720.00420098,AF5B
+AF5M1,Paquete precargado de muelles de platillo,Rollo,FRENO_J5,Acero,0.0001598,37.0111,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,37.01110305,AF5M1
+AF5M2,Paquete precargado de muelles de platillo,Rollo,FRENO_J5,Acero,0.0001598,37.0111,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,37.01110305,AF5M2
+AF5M3,Paquete precargado de muelles de platillo,Rollo,FRENO_J5,Acero,0.0001598,37.0111,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,37.01110305,AF5M3
+AF5M4,Paquete precargado de muelles de platillo,Rollo,FRENO_J5,Acero,0.0001598,37.0111,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,37.01110305,AF5M4
+AF5M5,Paquete precargado de muelles de platillo,Rollo,FRENO_J5,Acero,0.0001598,37.0111,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,37.01110305,AF5M5
+AF5M6,Paquete precargado de muelles de platillo,Rollo,FRENO_J5,Acero,0.0001598,37.0111,"Envolvente anular de arandelas DIN 2093, precarga y tolerancias por ensayo",1,37.01110305,AF5M6
+AF5G1,Pasador guía axial templado,Rollo,FRENO_J5,Acero,0.0006283,80.0387,Ajuste en el plato fijo y holgura deslizante en armadura,1,80.03873303,AF5G1
+AF5G2,Pasador guía axial templado,Rollo,FRENO_J5,Acero,0.0006283,80.0387,Ajuste en el plato fijo y holgura deslizante en armadura,1,80.03873303,AF5G2
+AF5G3,Pasador guía axial templado,Rollo,FRENO_J5,Acero,0.0006283,80.0387,Ajuste en el plato fijo y holgura deslizante en armadura,1,80.03873303,AF5G3
+AF5G4,Pasador guía axial templado,Rollo,FRENO_J5,Acero,0.0006283,80.0387,Ajuste en el plato fijo y holgura deslizante en armadura,1,80.03873303,AF5G4
+AF5G5,Pasador guía axial templado,Rollo,FRENO_J5,Acero,0.0006283,80.0387,Ajuste en el plato fijo y holgura deslizante en armadura,1,80.03873303,AF5G5
+AF5G6,Pasador guía axial templado,Rollo,FRENO_J5,Acero,0.0006283,80.0387,Ajuste en el plato fijo y holgura deslizante en armadura,1,80.03873303,AF5G6
+AF5T,Guarda de polvo y tapa de revisión,Rollo,FRENO_J5,Al 6061-T6,0.0168405,6237.2230,Envolvente seca con tapa; estanqueidad por calificar,1,6237.22302126,AF5T
+AF5U1,Espárrago M3 de plato fijo,Rollo,FRENO_J5,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF5U1
+AF5U2,Espárrago M3 de plato fijo,Rollo,FRENO_J5,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF5U2
+AF5U3,Espárrago M3 de plato fijo,Rollo,FRENO_J5,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF5U3
+AF5U4,Espárrago M3 de plato fijo,Rollo,FRENO_J5,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF5U4
+AF5U5,Espárrago M3 de plato fijo,Rollo,FRENO_J5,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF5U5
+AF5U6,Espárrago M3 de plato fijo,Rollo,FRENO_J5,Acero,0.0001972,25.1169,Con precarga y control de aflojamiento; diámetro nominal,1,25.11690760,AF5U6
+AF5X,Pasacables para bobina y sensor de freno,Rollo,FRENO_J5,Conjunto,0.0080000,111.4085,Empalme protegido y reserva de testigo de aplicación,1,111.40853290,AF5X
+FA1L,Forro de fricción de J1,Casco,FRENO_J1,Forro de freno seco,0.0001438,57.5235,Cara seca protegida; la dispersión de fricción requiere ensayo,1,57.52352362,FA1L
+FA1R,Forro de fricción de J1,Casco,FRENO_J1,Forro de freno seco,0.0001438,57.5235,Cara seca protegida; la dispersión de fricción requiere ensayo,1,57.52352362,FA1R
+FA1E,Bobina de liberación 24 V y armadura J1,Casco,FRENO_J1,Conjunto,0.0250000,80.1493,"Envolvente de electroliberación, precarga 120 N",1,80.14926297,FA1E
+FA1C,Soporte y puente fijo del freno J1,Casco,FRENO_J1,Acero,0.0084833,1080.6745,Ménsula desmontable con reacción al estator,1,1080.67452128,FA1C
+FA4L,Forro de fricción de J4,Codo,FRENO_J4,Forro de freno seco,0.0000784,31.3551,Cara seca protegida; la dispersión de fricción requiere ensayo,1,31.35510868,FA4L
+FA4R,Forro de fricción de J4,Codo,FRENO_J4,Forro de freno seco,0.0000784,31.3551,Cara seca protegida; la dispersión de fricción requiere ensayo,1,31.35510868,FA4R
+FA4E,Bobina de liberación 24 V y armadura J4,Codo,FRENO_J4,Conjunto,0.0250000,48.1870,"Envolvente de electroliberación, precarga 278 N",1,48.18695720,FA4E
+FA4C,Soporte y puente fijo del freno J4,Codo,FRENO_J4,Acero,0.0058487,745.0585,Ménsula desmontable con reacción al estator,1,745.05854321,FA4C
+FA6L,Forro de fricción de J6,Inclinacion,FRENO_J6,Forro de freno seco,0.0000708,28.3214,Cara seca protegida; la dispersión de fricción requiere ensayo,1,28.32139622,FA6L
+FA6R,Forro de fricción de J6,Inclinacion,FRENO_J6,Forro de freno seco,0.0000708,28.3214,Cara seca protegida; la dispersión de fricción requiere ensayo,1,28.32139622,FA6R
+FA6E,Bobina de liberación 24 V y armadura J6,Inclinacion,FRENO_J6,Conjunto,0.0250000,41.6340,"Envolvente de electroliberación, precarga 145 N",1,41.63400887,FA6E
+FA6C,Soporte y puente fijo del freno J6,Inclinacion,FRENO_J6,Acero,0.0050169,639.0958,Ménsula desmontable con reacción al estator,2,639.09579734,FA6C_S01;FA6C_S02
+PS01,Disco de 12 índices con cubo pasante,Brida,PS01,Acero inoxidable 17-4PH H1025,0.0070834,908.1314,"Escariar 12 alojamientos Ø2,75 sobre círculo primitivo Ø14,5 y pasador de cubo Ø2,4",1,908.13143189,PS01
+PS02,Pasador de arrastre de cubo y husillo,Brida,PS02,Acero inoxidable 17-4PH H1025,0.0003987,51.1200,"Asegurar axialmente dentro del diámetro del cubo, orificio en el tramo liso",1,51.11999566,PS02
+PS041,"Tornillo pasante M2,5 de la ménsula",Brida,PS041,Acero,0.0005221,66.5093,"Fijación a travesaño PI09, rosca nominal omitida",1,66.50933860,PS041
+PS042,"Tornillo pasante M2,5 de la ménsula",Brida,PS042,Acero,0.0005221,66.5093,"Fijación a travesaño PI09, rosca nominal omitida",1,66.50933860,PS042
+PS05,Casquillo guía del pestillo axial,Brida,PS05,Bronce CuSn12,0.0006515,74.0296,"Montaje en la ménsula, escariar Ø2,66",1,74.02955743,PS05
+PS121,Tornillo M2 de la abrazadera,Brida,PS121,Acero,0.0002838,36.1537,Montaje lateral de abrazadera a la ménsula,1,36.15369958,PS121
+PS122,Tornillo M2 de la abrazadera,Brida,PS122,Acero,0.0002838,36.1537,Montaje lateral de abrazadera a la ménsula,1,36.15369958,PS122
+PS03,Ménsula y apoyo del casquillo del pasador,Brida,PS03,Al 6061-T6,0.0106926,3960.2178,Fresar de bloque o chapa plegada con escuadra atornillada,1,3960.21778614,PS03
+PS06,"Kendrion H1686-R, envolvente 24 V y resorte de retorno",Brida,PS06,Conjunto,0.0480000,8910.8439,"Liberación eléctrica 4 mm nominal, representar cuerpo por ficha",1,8910.84393826,PS06
+PS07,Abrazadera desmontable del solenoide,Brida,PS07,Al 6061-T6,0.0013548,501.7841,"Fleje de aluminio con ajuste desde el lateral, fijación solidaria a PS03",1,501.78413510,PS07
+PS08,Pestillo axial y cruceta de accionamiento,Brida,PS08,Acero inoxidable 17-4PH H1025,0.0022432,287.5958,"Ø2,5 rectificado, 2,35 mm de entrada nominal. Retirar 3,1 mm antes de mover las mordazas",1,287.59583132,PS08
+PS09,Émbolo del solenoide con retorno integrado,Brida,PS09,Conjunto,0.0140000,163.3628,Movimiento de tracción en +Y. Sin energía presiona el pestillo hacia el disco,1,163.36281799,PS09
+PS10,Detector de posición insertada,Brida,PS10,Conjunto,0.0030000,210.0000,Reserva de sensor sin contacto. Inhibir el permiso de elevación sin confirmación,1,210.00000000,PS10
+PS11,Detector de posición retirada,Brida,PS11,Conjunto,0.0030000,203.0000,Reserva de sensor sin contacto. Liberar solo con apoyo confirmado,1,203.00000000,PS11
+NV02,Bandeja extraíble y disipadora frontal,Casco,NV02,Al 6061-T6,0.0253092,9373.7881,Puente térmico al mamparo y ranura para Ethernet y alimentación.,1,9373.78805600,NV02
+NV031,Tornillo M4 del registro de sensores,Casco,NV031,Acero,0.0017699,225.4644,Extraíble desde delante tras desconectar las dos señales,1,225.46440785,NV031
+NV041,Nervio vertical portabandeja,Casco,NV041,Al 6061-T6,0.0012150,450.0000,Apoyo local de chapa plegada,1,450.00000000,NV041
+NV032,Tornillo M4 del registro de sensores,Casco,NV032,Acero,0.0017699,225.4644,Extraíble desde delante tras desconectar las dos señales,1,225.46440785,NV032
+NV042,Nervio vertical portabandeja,Casco,NV042,Al 6061-T6,0.0012150,450.0000,Apoyo local de chapa plegada,1,450.00000000,NV042
+NV03,Pestaña de fijación del soporte frontal,Casco,NV03,Al 6061-T6,0.0159861,5920.7655,Montaje al frente del casco con dos M4.,1,5920.76549753,NV03
+NV051,Bloque de apriete de cámara inclinada,Casco,NV051,Al 6061-T6,0.0013122,486.0000,Montura lateral separada del campo óptico.,1,486.00000000,NV051
+NV052,Bloque de apriete de cámara inclinada,Casco,NV052,Al 6061-T6,0.0013122,486.0000,Montura lateral separada del campo óptico.,1,486.00000000,NV052
+NV06,"Reserva USB-C, flexión de cable y prensaestopa",Equipos,NV06,Conjunto,0.0120000,2304.0000,Alojamiento posterior removible. Verificar curva de cable comprado.,1,2304.00000000,NV06
+ETIS1,Perno M6 de anclaje de apoyo,Casco,ETIS1,Acero,0.0029075,370.3858,"Clase 8.8, refuerzo posterior del mamparo a comprobar.",1,370.38583191,ETIS1
+ETIS2,Perno M6 de anclaje de apoyo,Casco,ETIS2,Acero,0.0029075,370.3858,"Clase 8.8, refuerzo posterior del mamparo a comprobar.",1,370.38583191,ETIS2
+ETIB,Camisa fija y alas de la horquilla,Casco,ETIB,Acero,0.0960399,12234.3865,Placa soldada con dos alas; asiento de eje Ø8.,1,12234.38647617,ETIB
+ETIE,Pasador fijo Ø8 de bisagra,Casco,ETIE,Acero,0.0094700,1206.3716,Eje con retención axial en ambos extremos.,1,1206.37157898,ETIE
+ETIC,Brazo plegable de estabilización,ApoyoI,ETIC,Acero,0.1373733,17499.7795,"42CrMo4+QT, perfil 14 × 16 × 2 mm y buje integrado.",1,17499.77950492,ETIC
+ETIT,Guía de husillo de nivelación y pie,ApoyoI,ETIT,Acero,0.0844278,10755.1325,Casquillo ajustable; verificar arrastre y bloqueo axial.,1,10755.13249382,ETIT
+ETIP,Husillo y zapata antideslizante,ApoyoI,ETIP,Acero,0.0800708,10200.1073,Rosca trapezoidal nominal y articulación de zapata por detallar.,1,10200.10731971,ETIP
+ETIF,Pasador Ø8 de bloqueo de posición desplegada,Casco,ETIF,Acero,0.0094700,1206.3716,Inserción tras desplegar. Confirmar posición y contacto antes de liberar el manipulador.,1,1206.37157898,ETIF
+ETDS1,Perno M6 de anclaje de apoyo,Casco,ETDS1,Acero,0.0029075,370.3858,"Clase 8.8, refuerzo posterior del mamparo a comprobar.",1,370.38583191,ETDS1
+ETDS2,Perno M6 de anclaje de apoyo,Casco,ETDS2,Acero,0.0029075,370.3858,"Clase 8.8, refuerzo posterior del mamparo a comprobar.",1,370.38583191,ETDS2
+ETDB,Camisa fija y alas de la horquilla,Casco,ETDB,Acero,0.0960399,12234.3865,Placa soldada con dos alas; asiento de eje Ø8.,1,12234.38647617,ETDB
+ETDE,Pasador fijo Ø8 de bisagra,Casco,ETDE,Acero,0.0094700,1206.3716,Eje con retención axial en ambos extremos.,1,1206.37157898,ETDE
+ETDC,Brazo plegable de estabilización,ApoyoD,ETDC,Acero,0.1373733,17499.7795,"42CrMo4+QT, perfil 14 × 16 × 2 mm y buje integrado.",1,17499.77950492,ETDC
+ETDT,Guía de husillo de nivelación y pie,ApoyoD,ETDT,Acero,0.0844278,10755.1325,Casquillo ajustable; verificar arrastre y bloqueo axial.,1,10755.13249382,ETDT
+ETDP,Husillo y zapata antideslizante,ApoyoD,ETDP,Acero,0.0800708,10200.1073,Rosca trapezoidal nominal y articulación de zapata por detallar.,1,10200.10731971,ETDP
+ETDF,Pasador Ø8 de bloqueo de posición desplegada,Casco,ETDF,Acero,0.0094700,1206.3716,Inserción tras desplegar. Confirmar posición y contacto antes de liberar el manipulador.,1,1206.37157898,ETDF
+NV071,Tornillo de fijación M3 del LiDAR,Casco,NV071,Acero,0.0007752,98.7513,Dos roscas diagonales del cuerpo Hokuyo.,1,98.75133436,NV071
+NV072,Tornillo de fijación M3 del LiDAR,Casco,NV072,Acero,0.0007752,98.7513,Dos roscas diagonales del cuerpo Hokuyo.,1,98.75133436,NV072
+FOIP1,Separador de acero de apoyo del contraplato,OrugaI,FOIP1,Acero,0.0044992,573.1434,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",1,573.14336726,FOIP1
+FOIT1,DamenCNC 2798 · tornillo de cabeza baja M6 × 30,OrugaI,FOIT1,Acero,0.0079848,1017.1767,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",1,1017.17666444,FOIT1
+FOIP2,Separador de acero de apoyo del contraplato,OrugaI,FOIP2,Acero,0.0044992,573.1434,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",1,573.14336726,FOIP2
+FOIT2,DamenCNC 2798 · tornillo de cabeza baja M6 × 30,OrugaI,FOIT2,Acero,0.0079848,1017.1767,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",1,1017.17666444,FOIT2
+FOIP3,Separador de acero de apoyo del contraplato,OrugaI,FOIP3,Acero,0.0044992,573.1434,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",1,573.14336726,FOIP3
+FOIT3,DamenCNC 2798 · tornillo de cabeza baja M6 × 30,OrugaI,FOIT3,Acero,0.0079848,1017.1767,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",1,1017.17666444,FOIT3
+FOIP4,Separador de acero de apoyo del contraplato,OrugaI,FOIP4,Acero,0.0044992,573.1434,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",1,573.14336726,FOIP4
+FOIT4,DamenCNC 2798 · tornillo de cabeza baja M6 × 30,OrugaI,FOIT4,Acero,0.0079848,1017.1767,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",1,1017.17666444,FOIT4
+FOIA,Contraplato fijo y superficie de fricción del freno,OrugaI,FOIA,Acero,0.4882718,62200.2339,"S235JR, Rz6, planitud <0,06 mm, batimiento axial ≤0,03 mm. Taladros M4 PCD 72 mm.",1,62200.23390844,FOIA
+FOIC,Chaveta comercial 3 × 3 × 18 del cubo,OrugaI,FOIC,Acero,0.0012118,154.3640,"DIN 6885 A, ancho nominal 3 mm, fijación axial separada.",1,154.36400000,FOIC
+FOIR,American Ring DIN471-010 para eje Ø10,OrugaI,FOIR,Acero,0.0005590,71.2095,"Acero de resorte, geometría de integración a partir de ficha comercial.",1,71.20950047,FOIR
+FOID,Kendrion BFK458-06N · Rotor y placa de armadura,OrugaI,FOID,Conjunto,0.1450000,35497.4102,"STEP original Kendrion, 24 V DC, módulo normal, talla 06.",1,35497.41021736,FOID
+FOIE,"Kendrion BFK458-06N · Estator, tornillería suministrada y cable",OrugaI,FOIE,Conjunto,0.5550000,114708.1452,"STEP original Kendrion, 24 V DC, módulo normal, talla 06.",1,114708.14519172,FOIE
+FOIH,Kendrion BFK458-06N · Cubo de freno Ø10 H7,OrugaI,FOIH,Conjunto,0.0500000,6433.6692,"STEP original Kendrion, 24 V DC, módulo normal, talla 06.",1,6433.66923863,FOIH
+FODP1,Separador de acero de apoyo del contraplato,OrugaD,FODP1,Acero,0.0044992,573.1434,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",1,573.14336726,FODP1
+FODT1,DamenCNC 2798 · tornillo de cabeza baja M6 × 30,OrugaD,FODT1,Acero,0.0079848,1017.1767,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",1,1017.17666444,FODT1
+FODP2,Separador de acero de apoyo del contraplato,OrugaD,FODP2,Acero,0.0044992,573.1434,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",1,573.14336726,FODP2
+FODT2,DamenCNC 2798 · tornillo de cabeza baja M6 × 30,OrugaD,FODT2,Acero,0.0079848,1017.1767,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",1,1017.17666444,FODT2
+FODP3,Separador de acero de apoyo del contraplato,OrugaD,FODP3,Acero,0.0044992,573.1434,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",1,573.14336726,FODP3
+FODT3,DamenCNC 2798 · tornillo de cabeza baja M6 × 30,OrugaD,FODT3,Acero,0.0079848,1017.1767,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",1,1017.17666444,FODT3
+FODP4,Separador de acero de apoyo del contraplato,OrugaD,FODP4,Acero,0.0044992,573.1434,"C45, Ø10 × 12 mm, paso M6; caras rectificadas.",1,573.14336726,FODP4
+FODT4,DamenCNC 2798 · tornillo de cabeza baja M6 × 30,OrugaD,FODT4,Acero,0.0079848,1017.1767,"ISO 7380-1 clase 10.9, STEP original DamenCNC, cabeza Ø10,5 × 3,3 mm.",1,1017.17666444,FODT4
+FODA,Contraplato fijo y superficie de fricción del freno,OrugaD,FODA,Acero,0.4882718,62200.2339,"S235JR, Rz6, planitud <0,06 mm, batimiento axial ≤0,03 mm. Taladros M4 PCD 72 mm.",1,62200.23390844,FODA
+FODC,Chaveta comercial 3 × 3 × 18 del cubo,OrugaD,FODC,Acero,0.0012118,154.3640,"DIN 6885 A, ancho nominal 3 mm, fijación axial separada.",1,154.36400000,FODC
+FODR,American Ring DIN471-010 para eje Ø10,OrugaD,FODR,Acero,0.0005590,71.2095,"Acero de resorte, geometría de integración a partir de ficha comercial.",1,71.20950047,FODR
+FODD,Kendrion BFK458-06N · Rotor y placa de armadura,OrugaD,FODD,Conjunto,0.1450000,35497.4102,"STEP original Kendrion, 24 V DC, módulo normal, talla 06.",1,35497.41021736,FODD
+FODE,"Kendrion BFK458-06N · Estator, tornillería suministrada y cable",OrugaD,FODE,Conjunto,0.5550000,114708.1452,"STEP original Kendrion, 24 V DC, módulo normal, talla 06.",1,114708.14519172,FODE
+FODH,Kendrion BFK458-06N · Cubo de freno Ø10 H7,OrugaD,FODH,Conjunto,0.0500000,6433.6692,"STEP original Kendrion, 24 V DC, módulo normal, talla 06.",1,6433.66923863,FODH
+R7TDA,DamenCNC 2798 M6 × 30 de retención del asiento,Brida,R7-ASIENTO-M6,Acero,0.0079848,1017.1767,ISO 7380-1 clase 10.9. Original STEP sin modificar.,1,1017.17666444,R7TDA
+R7ADA,Aro plano de asiento axial del portacarga,Brida,R7-ASIENTO-INOX,Acero inoxidable 17-4PH H1150,0.0023898,306.3807,"Rectificar cara portante y ajustar coplanaridad ≤0,05 mm. Ø15/10,8 × 3,6.",1,306.38068195,R7ADA
+R7TDB,DamenCNC 2798 M6 × 30 de retención del asiento,Brida,R7-ASIENTO-M6,Acero,0.0079848,1017.1767,ISO 7380-1 clase 10.9. Original STEP sin modificar.,1,1017.17666444,R7TDB
+R7ADB,Aro plano de asiento axial del portacarga,Brida,R7-ASIENTO-INOX,Acero inoxidable 17-4PH H1150,0.0023898,306.3807,"Rectificar cara portante y ajustar coplanaridad ≤0,05 mm. Ø15/10,8 × 3,6.",1,306.38068195,R7ADB
+R7TIA,DamenCNC 2798 M6 × 30 de retención del asiento,Brida,R7-ASIENTO-M6,Acero,0.0079848,1017.1767,ISO 7380-1 clase 10.9. Original STEP sin modificar.,1,1017.17666444,R7TIA
+R7AIA,Aro plano de asiento axial del portacarga,Brida,R7-ASIENTO-INOX,Acero inoxidable 17-4PH H1150,0.0023898,306.3807,"Rectificar cara portante y ajustar coplanaridad ≤0,05 mm. Ø15/10,8 × 3,6.",1,306.38068195,R7AIA
+R7TIB,DamenCNC 2798 M6 × 30 de retención del asiento,Brida,R7-ASIENTO-M6,Acero,0.0079848,1017.1767,ISO 7380-1 clase 10.9. Original STEP sin modificar.,1,1017.17666444,R7TIB
+R7AIB,Aro plano de asiento axial del portacarga,Brida,R7-ASIENTO-INOX,Acero inoxidable 17-4PH H1150,0.0023898,306.3807,"Rectificar cara portante y ajustar coplanaridad ≤0,05 mm. Ø15/10,8 × 3,6.",1,306.38068195,R7AIB

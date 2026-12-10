@@ -1,0 +1,45 @@
+\begingroup
+\definecolor{drlPlotAzul}{HTML}{007887}
+\definecolor{drlPlotCobre}{HTML}{9C491E}
+\definecolor{drlPlotVioleta}{HTML}{59417A}
+\pgfplotsset{drl curvas/.style={
+  width=.46\linewidth,height=32mm,scale only axis=false,
+  xmin=0,xmax=900,xtick={0,450,900},tick align=outside,
+  axis lines=left,grid=major,grid style={line width=.23pt,black!15},
+  title style={font=\normalfont\bfseries,yshift=-1pt},
+  tick label style={font=\normalfont},
+  ylabel style={font=\normalfont}, legend style={font=\normalfont},
+  every axis plot/.append style={line width=.85pt,no marks}
+}}
+\newcommand{\drlTrazo}[3]{%
+  \addplot[#1] table[col sep=comma,x=ep,y=#3] {literatura/drl_m26/datos/#2.csv};}
+\begin{tikzpicture}
+\begin{groupplot}[drl curvas,group style={group size=2 by 2,horizontal sep=14mm,vertical sep=10mm,
+      xlabels at=edge bottom,xticklabels at=edge bottom}]
+  \nextgroupplot[title={A. Retorno medio},ylabel={Recompensa},ytick={0,20,40},ymin=0,ymax=48,
+    legend to name=drlsemillas,legend columns=3,legend style={draw=none,column sep=5pt}]
+    \drlTrazo{drlPlotAzul}{entrenamiento}{r13}
+    \addlegendentry{Semilla 13}
+    \drlTrazo{drlPlotCobre,dashed}{entrenamiento}{r29}
+    \addlegendentry{Semilla 29}
+    \drlTrazo{drlPlotVioleta,densely dotted}{entrenamiento}{r47}
+    \addlegendentry{Semilla 47}
+  \nextgroupplot[title={B. Pérdida Huber},ymin=0,ytick={0,.1,.2,.3,.4},ymax=.45,
+    yticklabel={\pgfmathprintnumber[use comma,fixed]{\tick}}]
+    \drlTrazo{drlPlotAzul}{entrenamiento}{h13}
+    \drlTrazo{drlPlotCobre,dashed}{entrenamiento}{h29}
+    \drlTrazo{drlPlotVioleta,densely dotted}{entrenamiento}{h47}
+  \nextgroupplot[title={C. Éxito en validación},xlabel={Episodio},ylabel={Éxito [\%]},
+    ymin=0,ymax=105,ytick={0,50,100}]
+    \drlTrazo{drlPlotAzul,mark=*,mark size=1.5pt}{validacion}{v13}
+    \drlTrazo{drlPlotCobre,dashed,mark=square*,mark size=1.3pt}{validacion}{v29}
+    \drlTrazo{drlPlotVioleta,densely dotted,mark=triangle*,mark size=1.6pt}{validacion}{v47}
+  \nextgroupplot[title={D. Exploración $\epsilon$ [\%]},xlabel={Episodio},
+    ymin=0,ymax=105,ytick={0,50,100}]
+    \addplot[black!77] coordinates {(1,100) (635.5,6) (900,6)};
+    \node[anchor=south east,text=black!75] at (axis cs:895,8) {Mínimo 6\%};
+\end{groupplot}
+\node[anchor=north] at ($(group c1r2.south west)!.5!(group c2r2.south east)+(0,-11.3mm)$)
+  {\ref{drlsemillas}};
+\end{tikzpicture}
+\endgroup

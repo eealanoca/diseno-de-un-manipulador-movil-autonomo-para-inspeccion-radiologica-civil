@@ -1,0 +1,32 @@
+[
+  {
+    "archivo": "bastidor_m24.png",
+    "caso": "cruce_cercano",
+    "t_s": 68.2,
+    "t_rgb_s": 68.0,
+    "t_nube_s": 68.0,
+    "campos": {
+      "indicacion_Sv_h": "77.52683981766138",
+      "indicacion_acumulada_parcial_Sv": "1.723673605880637",
+      "cota_camara_Gy": "1.8837128782645585",
+      "retorno_camara_Gy": "2.9616756873291337",
+      "utilizacion_prevista": "0.8363197251075124",
+      "estado_lectura": "operativo"
+    }
+  },
+  {
+    "archivo": "lectura_maxima_m24.png",
+    "caso": "cruce_cercano",
+    "t_s": 90.4,
+    "t_rgb_s": 90.2,
+    "t_nube_s": 90.2,
+    "campos": {
+      "indicacion_Sv_h": "572.1173945000927",
+      "indicacion_acumulada_parcial_Sv": "3.0257884971862308",
+      "cota_camara_Gy": "3.5547971808065415",
+      "retorno_camara_Gy": "0.8120792831164438",
+      "utilizacion_prevista": "0.7278127439871641",
+      "estado_lectura": "operativo"
+    }
+  }
+]

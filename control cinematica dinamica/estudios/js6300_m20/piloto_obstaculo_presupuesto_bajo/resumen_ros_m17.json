@@ -1,0 +1,8 @@
+{
+  "consignas": 220,
+  "fase_final": 12,
+  "t_final_s": 44.2,
+  "motivo": "regreso_sin_paso",
+  "fallo_dosimetro_s": null,
+  "ultima_lectura_s": 44.0
+}

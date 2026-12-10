@@ -1,0 +1,99 @@
+{
+  "recinto": "escenarios/gamma_iv/recinto.json",
+  "fuente_virtual": {
+    "xyz_m": [
+      11.58,
+      5.0,
+      1.16
+    ],
+    "energia_eV": [
+      1173200,
+      1332500
+    ],
+    "normalizacion_fotones_s": 1e+17
+  },
+  "malla": {
+    "nx": 52,
+    "ny": 40,
+    "z_bordes_m": [
+      0,
+      0.12,
+      0.24,
+      0.38,
+      0.56,
+      0.8,
+      1.05,
+      1.35,
+      1.7,
+      2.1,
+      2.55,
+      3.2
+    ]
+  },
+  "planificacion": {
+    "paso_m": 0.125,
+    "margen_base_m": 0.045,
+    "v_m_s": 0.52,
+    "a_m_s2": 0.55,
+    "w_rad_s": 0.85,
+    "dt_s": 0.05,
+    "peso_radiacion_s_uGy": 3e-06
+  },
+  "presupuestos_virtuales_uGy": {
+    "computadora": 100,
+    "convertidor": 100,
+    "lidar": 100,
+    "camara": 100,
+    "supervisor": 100,
+    "logica_5V": 100,
+    "adaptador_can": 100,
+    "driver_pinza": 100
+  },
+  "componentes": {
+    "computadora": {
+      "referencia": "Raspberry Pi 5",
+      "componente_e02": "U3",
+      "TID_calificado_Gy": null
+    },
+    "convertidor": {
+      "referencia": "Cincon CHB500W-24S24N",
+      "componente_e04": "U1",
+      "TID_calificado_Gy": null
+    },
+    "lidar": {
+      "referencia": "Hokuyo UST-10LX",
+      "junta_fija": "fijo_lidar_link",
+      "TID_calificado_Gy": null
+    },
+    "camara": {
+      "referencia": "Luxonis OAK-D Lite DM9095",
+      "junta_fija": "fijo_camera_link",
+      "TID_calificado_Gy": null
+    },
+    "supervisor": {
+      "referencia": "PJRC Teensy 4.1",
+      "componente_e02": "U4",
+      "TID_calificado_Gy": null
+    },
+    "logica_5V": {
+      "referencia": "Mean Well DDR-30G-5",
+      "componente_e02": "U2",
+      "TID_calificado_Gy": null
+    },
+    "adaptador_can": {
+      "referencia": "PEAK PCAN-USB opto",
+      "componente_e02": "U5",
+      "TID_calificado_Gy": null
+    },
+    "driver_pinza": {
+      "referencia": "Pololu G2 24v13",
+      "componente_e02": "U6",
+      "TID_calificado_Gy": null
+    }
+  },
+  "fuente_y_presupuestos_sinteticos": true,
+  "presupuesto_reducido_virtual_uGy": 6,
+  "factor_reserva_TID": 2,
+  "factor_reserva_analogos": 2,
+  "fraccion_residual_sensibilidad": 0.05
+}

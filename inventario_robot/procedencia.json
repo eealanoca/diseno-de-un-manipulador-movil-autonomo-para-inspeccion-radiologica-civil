@@ -1,0 +1,187 @@
+{
+  "fuentes_root_repo": {
+    "ensamble": "mechanical system/estudios/fase9_e04/AETHER-R07-E04.FCStd",
+    "bom_mecanica": "mechanical system/estudios/retencion_r07/bom_r07.csv",
+    "indice_planos_mecanicos": "mechanical system/estudios/retencion_r07/indice_planos_r07.csv",
+    "redes_placa": "electrical system/estudios/e03/redes.xml",
+    "planos_termicos": "mechanical system/estudios/fase9_e04/planos_termicos_e04.pdf"
+  },
+  "sha256_ensamble": "d0889727073579d6051709c01c39fa2cd9aef024002f004a5694a090b65018c9",
+  "registros_posiciones": 1077,
+  "conteos_capas": {
+    "posición": 1047,
+    "reserva": 18,
+    "OEM auxiliar": 6,
+    "ruta": 6
+  },
+  "posiciones_con_solido": 1047,
+  "solidos_cad_en_posiciones": 1074,
+  "familias_catalogo": 371,
+  "subconjuntos": [
+    {
+      "grupo": "apoyos",
+      "subconjunto": "D",
+      "posiciones_y_rutas": 3,
+      "familias": 3
+    },
+    {
+      "grupo": "apoyos",
+      "subconjunto": "I",
+      "posiciones_y_rutas": 3,
+      "familias": 3
+    },
+    {
+      "grupo": "brazo",
+      "subconjunto": "J1",
+      "posiciones_y_rutas": 74,
+      "familias": 24
+    },
+    {
+      "grupo": "brazo",
+      "subconjunto": "J2",
+      "posiciones_y_rutas": 72,
+      "familias": 33
+    },
+    {
+      "grupo": "brazo",
+      "subconjunto": "J3",
+      "posiciones_y_rutas": 35,
+      "familias": 22
+    },
+    {
+      "grupo": "brazo",
+      "subconjunto": "J4",
+      "posiciones_y_rutas": 47,
+      "familias": 20
+    },
+    {
+      "grupo": "brazo",
+      "subconjunto": "J5",
+      "posiciones_y_rutas": 20,
+      "familias": 15
+    },
+    {
+      "grupo": "brazo",
+      "subconjunto": "J6",
+      "posiciones_y_rutas": 9,
+      "familias": 3
+    },
+    {
+      "grupo": "casco",
+      "subconjunto": "Estructura",
+      "posiciones_y_rutas": 83,
+      "familias": 43
+    },
+    {
+      "grupo": "control",
+      "subconjunto": "Arnés",
+      "posiciones_y_rutas": 6,
+      "familias": 6
+    },
+    {
+      "grupo": "control",
+      "subconjunto": "Interfaces y procesadores",
+      "posiciones_y_rutas": 13,
+      "familias": 12
+    },
+    {
+      "grupo": "control",
+      "subconjunto": "Portadora",
+      "posiciones_y_rutas": 1,
+      "familias": 1
+    },
+    {
+      "grupo": "orugas",
+      "subconjunto": "Freno D",
+      "posiciones_y_rutas": 14,
+      "familias": 8
+    },
+    {
+      "grupo": "orugas",
+      "subconjunto": "Freno I",
+      "posiciones_y_rutas": 14,
+      "familias": 8
+    },
+    {
+      "grupo": "orugas",
+      "subconjunto": "Tracción D",
+      "posiciones_y_rutas": 240,
+      "familias": 38
+    },
+    {
+      "grupo": "orugas",
+      "subconjunto": "Tracción I",
+      "posiciones_y_rutas": 240,
+      "familias": 38
+    },
+    {
+      "grupo": "pinza",
+      "subconjunto": "Fijación",
+      "posiciones_y_rutas": 14,
+      "familias": 12
+    },
+    {
+      "grupo": "pinza",
+      "subconjunto": "Lastre",
+      "posiciones_y_rutas": 9,
+      "familias": 5
+    },
+    {
+      "grupo": "pinza",
+      "subconjunto": "Mordazas",
+      "posiciones_y_rutas": 46,
+      "familias": 27
+    },
+    {
+      "grupo": "potencia",
+      "subconjunto": "BMS y protecciones",
+      "posiciones_y_rutas": 18,
+      "familias": 18
+    },
+    {
+      "grupo": "potencia",
+      "subconjunto": "Celdas y bandeja",
+      "posiciones_y_rutas": 53,
+      "familias": 7
+    },
+    {
+      "grupo": "sensores",
+      "subconjunto": "Soportes y sensores",
+      "posiciones_y_rutas": 14,
+      "familias": 10
+    },
+    {
+      "grupo": "termico",
+      "subconjunto": "Conversión",
+      "posiciones_y_rutas": 1,
+      "familias": 1
+    },
+    {
+      "grupo": "termico",
+      "subconjunto": "Disipador",
+      "posiciones_y_rutas": 1,
+      "familias": 1
+    },
+    {
+      "grupo": "termico",
+      "subconjunto": "Interfaz de gabinete",
+      "posiciones_y_rutas": 13,
+      "familias": 6
+    },
+    {
+      "grupo": "termico",
+      "subconjunto": "Ventilación",
+      "posiciones_y_rutas": 10,
+      "familias": 7
+    }
+  ],
+  "criterios": {
+    "objeto": "Nombre interno único de FreeCAD y clave para conectar con la malla.",
+    "codigo_cad": "Código registrado en el objeto. PC01 lo usan la tapa mecánica (PC01) y la placa (PC043).",
+    "familias": "Coincidencia de subconjunto, denominación original sin el código, material y representación. Son familias de visualización, no equivalencias de fabricación.",
+    "malla": "Sólidos del objeto CAD y, por separado, sólidos, caras y triángulos de la representación exportada. Para las rutas solo se malló una visualización del eje.",
+    "hojas": "El plano mecánico se enlaza por posición. Las hojas térmicas se numeran en su propio expediente.",
+    "unidades": "Una posición codificada puede ser un volumen nominal, una pieza o un conjunto. U7 es una posición que documenta cinco controladores; W01–W06 son rutas de servicio. Las reservas auxiliares y los volúmenes OEM alternativos no se suman.",
+    "placa": "Las referencias eléctricas proceden de KiCad. La geometría de placa en el ensamble conserva taladros y contorno; sus huellas no equivalen a componentes 3D individuales."
+  }
+}

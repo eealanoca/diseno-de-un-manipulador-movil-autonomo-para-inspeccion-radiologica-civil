@@ -1,0 +1,18 @@
+{
+  "estado": "atascado",
+  "version": "0.16.0",
+  "historias": 450000,
+  "lotes": 18,
+  "semilla": 481122,
+  "malla": [
+    59,
+    54,
+    12
+  ],
+  "factor_virtual_fotones_s": 5e+16,
+  "max_Gy_h": 191764.3901465364,
+  "mediana_relativa_pct": 9.120903910278313,
+  "fraccion_sin_puntaje": 0.3767263025737602,
+  "xml_sha256": "20ecc66194d9b08bb13c7a9acd81d66c9b647479a8d7fc713c40908ea0a5b5f3",
+  "biblioteca_sha256": "335422df8b98e3ed1ef42bde0db4e37fc5e15e0fcffcd4c981d7e34703ee2352"
+}

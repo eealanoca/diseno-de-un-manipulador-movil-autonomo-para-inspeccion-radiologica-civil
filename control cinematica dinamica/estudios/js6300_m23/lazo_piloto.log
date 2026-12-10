@@ -1,0 +1,4 @@
+Iniciando cruce_cercano con actuación Simulink.
+Secuencia terminada en t=18 fase=11
+Iniciando cruce_anticipado con actuación Simulink.
+/aether/control cinematica dinamica/software/mision_m23/compilar_cruce.sh: line 13: unexpected EOF while looking for matching `"'

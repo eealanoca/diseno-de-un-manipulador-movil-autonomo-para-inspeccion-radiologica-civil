@@ -1,0 +1,33 @@
+{
+  "manual_limitado": true,
+  "v_max_m_s": 0.22,
+  "w_max_rad_s": 0.6,
+  "vigencia_ms": 250,
+  "paro_enclavado": true,
+  "rearme_en_pausa": true,
+  "estiba_obligatoria": true,
+  "margen_colision_m": 0.045,
+  "reanudacion_validada": true,
+  "fuente": {
+    "estado_elevado_m": [
+      7.215,
+      5.95,
+      1.75
+    ],
+    "estado_sumergido_m": [
+      7.215,
+      5.95,
+      -5.02
+    ],
+    "distancia_a_centros_fila_m": [
+      0.665,
+      0.665
+    ],
+    "separacion_cara_a_caja_nominal_m": [
+      0.385,
+      0.385
+    ],
+    "eje": "Y",
+    "desviacion_centro_m": 0.0
+  }
+}

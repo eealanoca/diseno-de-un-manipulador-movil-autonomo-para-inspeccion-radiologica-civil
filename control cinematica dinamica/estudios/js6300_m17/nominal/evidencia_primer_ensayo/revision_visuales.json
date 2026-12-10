@@ -1,0 +1,11 @@
+{
+  "mallas_preexistentes_suprimidas": 20,
+  "sha256_sdf_previo": "9f723affbfb06447505c2dbe605ed33e74aebbcdfb55bdc51f4d6e33926d3ffd",
+  "sha256_sdf_final": "52d394b57c3709376ddd79d2f2c72f7683de78886c1eda2970c757e19a3f3fe5",
+  "sha256_sdf_revisado_sin_mallas_suprimidas": "4335bf78cda2461224e1e66a2c4a47c97d733ea5d6ea242965b4e597544c988e",
+  "solo_visual": true,
+  "camara_min_x_visible_m": 0.2913086679221002,
+  "mallas_suprimidas_max_x_m": 0.26600000262260437,
+  "lidar_rango_min_m": 0.04,
+  "mallas_suprimidas_max_radio_lidar_m": 0.021342785596847547
+}

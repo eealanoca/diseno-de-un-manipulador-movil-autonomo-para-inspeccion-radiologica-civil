@@ -1,0 +1,9 @@
+{
+  "revision": "AETHER-M07-R07",
+  "version": "25.2.0.2998904 (R2025b)",
+  "error_precarga_V": 7.7597876568802349E-7,
+  "error_bobina_A": 6.10040930137945E-6,
+  "precarga_t95_s": 0.66182493470458015,
+  "corriente_bobina_en_regimen_A": 2.7630732879605588,
+  "tiempo_bajo_corriente_minima_s": 0.0007088197953024622
+}

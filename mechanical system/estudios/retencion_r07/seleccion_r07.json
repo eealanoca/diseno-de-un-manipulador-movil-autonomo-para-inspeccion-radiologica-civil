@@ -1,0 +1,131 @@
+{
+  "revision": "AETHER-M07-R07",
+  "factor_servicio": 1.5,
+  "catalogo_sha256": "35fd41546ce62e6eba7b202d9592401c826743a862b24be4d7599ccba4fca8e4",
+  "resultados": {
+    "OG_I": {
+      "referencia": "CubeMars AK70-10 KV100 V2",
+      "step": "ak70-10.step",
+      "par_pico_Nm": 5.036586224642158,
+      "par_rms_Nm": null,
+      "par_diseño_Nm": 7.554879336963237,
+      "rpm_pico": 107.88837965138583,
+      "par_cotejo_Nm": 8.3,
+      "rpm_cotejo": 148,
+      "utilizacion_par": 0.910226426140149,
+      "utilizacion_rpm": 0.7289755381850395,
+      "pasa_cotejo": true
+    },
+    "OG_D": {
+      "referencia": "CubeMars AK70-10 KV100 V2",
+      "step": "ak70-10.step",
+      "par_pico_Nm": 5.036586224642158,
+      "par_rms_Nm": null,
+      "par_diseño_Nm": 7.554879336963237,
+      "rpm_pico": 107.88837965138583,
+      "par_cotejo_Nm": 8.3,
+      "rpm_cotejo": 148,
+      "utilizacion_par": 0.910226426140149,
+      "utilizacion_rpm": 0.7289755381850395,
+      "pasa_cotejo": true
+    },
+    "J1": {
+      "referencia": "CubeMars AK70-10 KV100 V2",
+      "step": "ak70-10.step",
+      "par_pico_Nm": 0.31555068193256713,
+      "par_rms_Nm": 0.006728345266885077,
+      "par_diseño_Nm": 0.47332602289885073,
+      "rpm_pico": 2.0943951023931953,
+      "par_cotejo_Nm": 8.3,
+      "rpm_cotejo": 148,
+      "utilizacion_par": 0.05702723167456032,
+      "utilizacion_rpm": 0.014151318259413482,
+      "pasa_cotejo": true
+    },
+    "J2": {
+      "referencia": "CubeMars AK80-64 KV80",
+      "step": "ak80-64.step",
+      "par_pico_Nm": 29.412456572852467,
+      "par_rms_Nm": 16.89339997001407,
+      "par_diseño_Nm": 44.1186848592787,
+      "rpm_pico": 4.5806790801278074,
+      "par_cotejo_Nm": 48,
+      "rpm_cotejo": 23,
+      "utilizacion_par": 0.9191392679016396,
+      "utilizacion_rpm": 0.19915996000555686,
+      "pasa_cotejo": true
+    },
+    "J3": {
+      "referencia": "CubeMars AK80-64 KV80",
+      "step": "ak80-64.step",
+      "par_pico_Nm": 24.510682668589983,
+      "par_rms_Nm": 22.835754637788135,
+      "par_diseño_Nm": 36.766024002884976,
+      "rpm_pico": 4.580679080127841,
+      "par_cotejo_Nm": 48,
+      "rpm_cotejo": 23,
+      "utilizacion_par": 0.765958833393437,
+      "utilizacion_rpm": 0.1991599600055583,
+      "pasa_cotejo": true
+    },
+    "J4": {
+      "referencia": "CubeMars AK45-10 KV75",
+      "step": "ak45-10.step",
+      "par_pico_Nm": 0.8295764443956826,
+      "par_rms_Nm": 0.016525424829854626,
+      "par_diseño_Nm": 1.244364666593524,
+      "rpm_pico": 2.7911907951095447,
+      "par_cotejo_Nm": 2.5,
+      "rpm_cotejo": 120,
+      "utilizacion_par": 0.4977458666374096,
+      "utilizacion_rpm": 0.02325992329257954,
+      "pasa_cotejo": true
+    },
+    "J5": {
+      "referencia": "CubeMars AK45-10 KV75",
+      "step": "ak45-10.step",
+      "par_pico_Nm": 1.0830220041024605,
+      "par_rms_Nm": 0.04567628433533169,
+      "par_diseño_Nm": 1.624533006153691,
+      "rpm_pico": 4.580679080127824,
+      "par_cotejo_Nm": 2.5,
+      "rpm_cotejo": 120,
+      "utilizacion_par": 0.6498132024614763,
+      "utilizacion_rpm": 0.03817232566773187,
+      "pasa_cotejo": true
+    },
+    "J6": {
+      "referencia": "CubeMars AK40-10 KV170",
+      "step": "ak40-10.step",
+      "par_pico_Nm": 0.004459750024577318,
+      "par_rms_Nm": 2.0569329840387255e-05,
+      "par_diseño_Nm": 0.006689625036865977,
+      "rpm_pico": 2.094225308961373,
+      "par_cotejo_Nm": 1.3,
+      "rpm_cotejo": 370,
+      "utilizacion_par": 0.005145865412973828,
+      "utilizacion_rpm": 0.005660068402598306,
+      "pasa_cotejo": true
+    },
+    "Pinza": {
+      "referencia": "Pololu 5703 25D 20.4:1",
+      "step": "pololu-5703.step",
+      "par_pico_Nm": 0.033703399713577845,
+      "par_rms_Nm": null,
+      "par_diseño_Nm": 0.05055509957036677,
+      "rpm_pico": 225.0,
+      "par_cotejo_Nm": 0.10787315,
+      "rpm_cotejo": 430,
+      "utilizacion_par": 0.4686532243692408,
+      "utilizacion_rpm": 0.5232558139534884,
+      "pasa_cotejo": true
+    }
+  },
+  "comprobaciones_basicas": {
+    "eje_oruga_torsion_MPa_D20": 4.809585563762079,
+    "chaveta_oruga_corte_MPa_una_chaveta_3x5": 45.7871474967469,
+    "chaveta_oruga_aplastamiento_MPa_area_5x2": 68.68072124512034,
+    "rotor_oruga_fuerza_media_por_tornillo_N_6": 100.73172449284316,
+    "pinza_diferencia_max_tensiones_N": 6.617647058823531
+  }
+}

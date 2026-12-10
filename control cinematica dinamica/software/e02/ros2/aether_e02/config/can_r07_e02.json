@@ -1,0 +1,17 @@
+{
+  "revision": "R07-E02",
+  "perfil": "CubeMars AK 2.0, manual V1.0.18",
+  "confirmado": false,
+  "edad_max_ms": 100,
+  "unidades_limites_mando": ["rad", "rad", "rad/s", "N m"],
+  "actuadores": {
+    "og_i": {"modelo": "AK70-10", "id_motor": 1, "id_rx": 1, "longitud_rx": 8, "sentido": 1, "cero_rad": 0, "limites_mando": [0, 0, 11.29, 8.3]},
+    "og_d": {"modelo": "AK70-10", "id_motor": 2, "id_rx": 2, "longitud_rx": 8, "sentido": 1, "cero_rad": 0, "limites_mando": [0, 0, 11.29, 8.3]},
+    "j1": {"modelo": "AK70-10", "id_motor": 3, "id_rx": 3, "longitud_rx": 8, "sentido": 1, "cero_rad": 0, "limites_mando": [-2.7052603405912, 2.7052603405912, 0.48, 8.3]},
+    "j2": {"modelo": "AK80-64", "id_motor": 4, "id_rx": 4, "longitud_rx": 8, "sentido": 1, "cero_rad": 0, "limites_mando": [-0.78539816339745, 2.3038346126325, 0.48, 48]},
+    "j3": {"modelo": "AK80-64", "id_motor": 5, "id_rx": 5, "longitud_rx": 8, "sentido": 1, "cero_rad": 0, "limites_mando": [-2.9845130209103, 0.20943951023932, 0.48, 48]},
+    "j4": {"modelo": "AK45-10", "id_motor": 6, "id_rx": 6, "longitud_rx": 8, "sentido": 1, "cero_rad": 0, "limites_mando": [-2.9670597283904, 2.9670597283904, 0.48, 2.5]},
+    "j5": {"modelo": "AK45-10", "id_motor": 7, "id_rx": 7, "longitud_rx": 8, "sentido": 1, "cero_rad": 0, "limites_mando": [-2.3038346126325, 2.3038346126325, 0.48, 2.5]},
+    "j6": {"modelo": "AK40-10", "id_motor": 8, "id_rx": 8, "longitud_rx": 8, "sentido": 1, "cero_rad": 0, "limites_mando": [-3.0543261909901, 3.0543261909901, 0.48, 1.3]}
+  }
+}

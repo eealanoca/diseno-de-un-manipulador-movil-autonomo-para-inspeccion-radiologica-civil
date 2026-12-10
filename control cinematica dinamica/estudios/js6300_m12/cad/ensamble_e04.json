@@ -1,0 +1,17 @@
+{
+  "cad_sha256": "d0889727073579d6051709c01c39fa2cd9aef024002f004a5694a090b65018c9",
+  "componentes_y_rutas": 1053,
+  "subconjuntos": 26,
+  "grupos": [
+    "apoyos",
+    "brazo",
+    "casco",
+    "control",
+    "orugas",
+    "pinza",
+    "potencia",
+    "sensores",
+    "termico"
+  ],
+  "triangulos": 3572175
+}

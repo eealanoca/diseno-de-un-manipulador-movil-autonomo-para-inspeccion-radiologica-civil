@@ -1,0 +1,50 @@
+{
+  "ensayo": "sensibilidad_cierre_lento_mesa_rigida",
+  "t_s": 0.0860212358427545,
+  "q_deg": [
+    0.007628324562512436,
+    82.80566907453205,
+    -75.52292445389625,
+    -0.024352517824580637,
+    -101.16767095490053,
+    0.0020346324244710804
+  ],
+  "masa_total_cad_kg": 40.03458381521155,
+  "masa_portacarga_kg": 2.0,
+  "ejes": {
+    "x": "avance",
+    "y": "izquierda",
+    "z": "vertical ascendente"
+  },
+  "gravedad_m_s2": [
+    0,
+    0,
+    -9.80665
+  ],
+  "definicion": "Instantánea geométrica del pico de fuerza medido en J6",
+  "torsor_J6": {
+    "destino": "AR23 en el modelo proximal condensado",
+    "F_N": [
+      -309.6187475430646,
+      -3.5439013720692647,
+      778.9628745624208
+    ],
+    "M_Nm": [
+      1.2753458428195736,
+      -12.874577396568649,
+      0.6575272318851495
+    ],
+    "origen_mm": [
+      614.3652301207336,
+      0.05295867034417612,
+      871.1266168084663
+    ]
+  },
+  "normales_mesa_N": {
+    "normal_mesa_I_N": 0.0,
+    "normal_mesa_D_N": 0.0,
+    "normal_mesa_carga_N": 1403.11369091573
+  },
+  "archivo_traza": "traza_simscape_impacto_r07.csv",
+  "sha256_traza_impacto": "48b5e9324026785add81c7ed647a297d0e7033af59197b1497b46f4aa2e84e93"
+}

@@ -1,0 +1,227 @@
+{
+  "revision": "M05",
+  "marco": "world",
+  "limites_m": [
+    13,
+    10
+  ],
+  "altura_m": 3.2,
+  "envolvente_m": 0.4,
+  "cajas": {
+    "muro_laberinto_1": {
+      "xmin_ymin_xmax_ymax_m": [
+        4.25,
+        0,
+        4.95,
+        7.75
+      ],
+      "altura_m": 3.2,
+      "material": "concreto"
+    },
+    "muro_laberinto_2": {
+      "xmin_ymin_xmax_ymax_m": [
+        6.65,
+        2.25,
+        7.35,
+        10
+      ],
+      "altura_m": 3.2,
+      "material": "concreto"
+    },
+    "armario_control": {
+      "xmin_ymin_xmax_ymax_m": [
+        0.7,
+        6.35,
+        1.45,
+        7.5
+      ],
+      "altura_m": 1.9,
+      "material": "acero_efectivo"
+    },
+    "mesa_destino": {
+      "xmin_ymin_xmax_ymax_m": [
+        1.8,
+        6.3,
+        3.05,
+        7.0
+      ],
+      "altura_m": 0.75,
+      "material": "aluminio",
+      "zmin_m": 0.71
+    },
+    "mesa_origen": {
+      "xmin_ymin_xmax_ymax_m": [
+        9.75,
+        3.65,
+        11.3,
+        4.25
+      ],
+      "altura_m": 0.75,
+      "material": "aluminio",
+      "zmin_m": 0.71
+    },
+    "transportador": {
+      "xmin_ymin_xmax_ymax_m": [
+        8.7,
+        5.75,
+        11.8,
+        6.5
+      ],
+      "altura_m": 0.88,
+      "material": "acero_efectivo",
+      "zmin_m": 0.6
+    },
+    "banco_servicio": {
+      "xmin_ymin_xmax_ymax_m": [
+        11.4,
+        7.85,
+        12.35,
+        8.7
+      ],
+      "altura_m": 1.2,
+      "material": "acero_efectivo"
+    },
+    "resguardo_piscina": {
+      "xmin_ymin_xmax_ymax_m": [
+        10.7,
+        4.47,
+        12.55,
+        5.56
+      ],
+      "altura_m": 1.05,
+      "material": "reserva"
+    }
+  },
+  "estaciones": {
+    "base": {
+      "pose_xy_yaw": [
+        1.75,
+        1.5,
+        0
+      ]
+    },
+    "reconocimiento": {
+      "pose_xy_yaw": [
+        5.75,
+        2.5,
+        -1.5707963267948966
+      ]
+    },
+    "umbral": {
+      "pose_xy_yaw": [
+        7.75,
+        1.625,
+        0
+      ]
+    },
+    "aproximacion": {
+      "pose_xy_yaw": [
+        9.25,
+        2.5,
+        0
+      ]
+    },
+    "recogida": {
+      "pose_xy_yaw": [
+        10.5,
+        3.25,
+        1.5707963267948966
+      ],
+      "equipo": "mesa_origen"
+    },
+    "entrega": {
+      "pose_xy_yaw": [
+        2.5,
+        5.875,
+        1.5707963267948966
+      ],
+      "equipo": "mesa_destino"
+    }
+  },
+  "pieza": {
+    "id": "portacarga_inerte_2kg",
+    "masa_kg": 2,
+    "dimensiones_m": [
+      0.08,
+      0.12,
+      0.06
+    ],
+    "origen_xy_m": [
+      10.5,
+      3.86
+    ],
+    "destino_xy_m": [
+      2.5,
+      6.485
+    ]
+  },
+  "variantes": {
+    "S02": {
+      "cajas_adicionales": {
+        "obstaculo_sur": {
+          "xmin_ymin_xmax_ymax_m": [
+            4.25,
+            8.8,
+            4.95,
+            9.1
+          ],
+          "altura_m": 0.5
+        }
+      }
+    }
+  },
+  "conductos": {
+    "impulsion": {
+      "x_m": 0,
+      "y_m": [
+        1.25,
+        2.25
+      ],
+      "z_m": [
+        2.2,
+        2.95
+      ]
+    },
+    "extraccion": {
+      "x_m": 13,
+      "y_m": [
+        4.75,
+        5.75
+      ],
+      "z_m": [
+        2.2,
+        2.95
+      ]
+    },
+    "caudal_m3_s": 0.65
+  },
+  "tipo": "Irradiador gamma panorámico, categoría IV de SSG-8",
+  "piscina": {
+    "huella_m": [
+      10.79,
+      4.55,
+      12.46,
+      5.48
+    ],
+    "superficie_m": 0,
+    "fondo_m": -5.1,
+    "espesor_visual_m": 0.08
+  },
+  "portafuente": {
+    "elevado_m": [
+      11.58,
+      5.0,
+      1.16
+    ],
+    "sumergido_m": [
+      11.58,
+      5.0,
+      -4.6
+    ],
+    "dimensiones_m": [
+      0.18,
+      0.28,
+      0.55
+    ]
+  }
+}

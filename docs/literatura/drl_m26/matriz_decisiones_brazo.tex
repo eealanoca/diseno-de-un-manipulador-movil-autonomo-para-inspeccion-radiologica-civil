@@ -1,0 +1,126 @@
+\begingroup
+\definecolor{drlMapaTinta}{HTML}{203442}
+\definecolor{drlMapaSuave}{HTML}{50616F}
+\definecolor{drlMapaLinea}{HTML}{BAC8CE}
+\definecolor{drlMapaFase}{HTML}{EDF2F3}
+\pgfplotstableread[col sep=comma]{literatura/drl_m26/datos/q_maniobra.csv}\drlMapaDatos
+\input{literatura/drl_m26/datos/cronograma_brazo}
+
+% Cada frontera horizontal se deriva de la primera fila de su fase.
+\pgfplotstablegetrowsof{\drlMapaDatos}
+\edef\drlMapaTotal{\pgfplotsretval}
+\pgfmathtruncatemacro{\drlMapaUltima}{\drlMapaTotal-1}
+\pgfplotsforeachungrouped \drlMapaFila in {0,...,\drlMapaUltima}{%
+  \pgfplotstablegetelem{\drlMapaFila}{fase}\of\drlMapaDatos
+  \ifcsname drlMapaInicio\pgfplotsretval\endcsname\else
+    \expandafter\edef\csname drlMapaInicio\pgfplotsretval\endcsname{\drlMapaFila}%
+  \fi
+}
+\expandafter\edef\csname drlMapaInicio6\endcsname{\drlMapaTotal}
+\newcommand{\drlMapaInicio}[1]{\csname drlMapaInicio#1\endcsname}
+\pgfmathsetmacro{\drlMapaAnchoCelda}{136/max(\drlMapaInicio{3},\drlMapaTotal-\drlMapaInicio{3})}
+\def\drlMapaAltoCelda{4.65}
+\def\drlMapaQMin{3}
+\def\drlMapaQMax{19}
+\def\drlMapaCargarTiempo#1,#2,#3,#4,#5,#6,#7\relax{%
+  \def\drlMapaTiempos{{#1,#2,#3,#4,#5,#6,#7}}}
+\expandafter\drlMapaCargarTiempo\drlFronterasBrazo\relax
+\newcommand{\drlMapaNombre}[1]{%
+  \ifcase#1\relax Aproximación\or Agarre\or Elevación\or Traslado\or Depósito\or Retirada\fi}
+
+\newcommand{\drlMapaColor}[1]{%
+  \pgfplotscolormapfind[\drlMapaQMin:\drlMapaQMax]{#1}{viridis}%
+  \definecolor{drlMapaCelda}{rgb}{\pgfmathresult}}
+
+% El relleno comunica Q. Las marcas blancas con contorno oscuro conservan
+% contraste sobre toda la escala, incluidos los valores Q más altos.
+\newcommand{\drlMapaMarca}[1]{%
+  \ifcase#1\relax
+  \or
+    \draw[drlMapaTinta,line width=.95pt] (0,0) circle[radius=.80mm];
+    \draw[white,line width=.47pt] (0,0) circle[radius=.80mm];
+  \or
+    \path[draw=drlMapaTinta,fill=white,line width=.48pt]
+      (0,1.19) -- (1.04,0) -- (0,-1.19) -- (-1.04,0) -- cycle;
+  \or
+    \draw[drlMapaTinta,line cap=round,line width=1.24pt]
+      (-.84,-.84) -- (.84,.84) (-.84,.84) -- (.84,-.84);
+    \draw[white,line cap=round,line width=.63pt]
+      (-.84,-.84) -- (.84,.84) (-.84,.84) -- (.84,-.84);
+  \fi}
+
+\newcommand{\drlMapaPanel}[4]{%
+  \begin{scope}[yshift=#4mm]
+    \edef\drlMapaPrimeraFila{\drlMapaInicio{#1}}%
+    \pgfmathtruncatemacro{\drlMapaSiguiente}{#2+1}%
+    \pgfmathtruncatemacro{\drlMapaUltimaFila}{\drlMapaInicio{\drlMapaSiguiente}-1}%
+    \foreach \drlMapaFila in {\drlMapaPrimeraFila,...,\drlMapaUltimaFila}{%
+      \pgfmathsetmacro{\drlMapaX}{(\drlMapaFila-\drlMapaPrimeraFila)*\drlMapaAnchoCelda}%
+      \foreach \drlMapaEje in {0,...,5}{%
+        \pgfplotstablegetelem{\drlMapaFila}{q\drlMapaEje}\of\drlMapaDatos
+        \drlMapaColor{\pgfplotsretval}%
+        \pgfmathsetmacro{\drlMapaY}{-\drlMapaEje*\drlMapaAltoCelda}%
+        \path[fill=drlMapaCelda,draw=white,line width=.20pt]
+          (\drlMapaX,\drlMapaY) rectangle ++(\drlMapaAnchoCelda,-\drlMapaAltoCelda);
+        \pgfplotstablegetelem{\drlMapaFila}{e\drlMapaEje}\of\drlMapaDatos
+        \begin{scope}[shift={({\drlMapaX+.5*\drlMapaAnchoCelda},{\drlMapaY-.5*\drlMapaAltoCelda})}]
+          \drlMapaMarca{\pgfplotsretval}%
+        \end{scope}
+      }%
+    }%
+    \foreach[count=\drlMapaFila from 0] \drlMapaDireccion in {+X,-X,+Y,-Y,+Z,-Z}{%
+      \node[anchor=east,inner sep=0pt] at (-2.1,{-\drlMapaAltoCelda*(\drlMapaFila+.5)}) {$\drlMapaDireccion$};
+    }%
+    \node[anchor=east,inner sep=0pt,text=drlMapaSuave] at (-2.1,-32.1) {$k$};
+    \foreach \drlMapaIndice in {#3}{%
+      \pgfmathsetmacro{\drlMapaX}{(\drlMapaIndice-\drlMapaPrimeraFila-.5)*\drlMapaAnchoCelda}%
+      \draw[drlMapaLinea,line width=.45pt] (\drlMapaX,-28) -- (\drlMapaX,-29.35);
+      \node[text=drlMapaSuave,inner sep=0pt] at (\drlMapaX,-32.1) {\drlMapaIndice};
+    }%
+    \foreach \drlMapaFase in {#1,...,#2}{%
+      \pgfmathtruncatemacro{\drlMapaSiguiente}{\drlMapaFase+1}%
+      \pgfmathsetmacro{\drlMapaIzq}{(\drlMapaInicio{\drlMapaFase}-\drlMapaPrimeraFila)*\drlMapaAnchoCelda}%
+      \pgfmathsetmacro{\drlMapaDer}{(\drlMapaInicio{\drlMapaSiguiente}-\drlMapaPrimeraFila)*\drlMapaAnchoCelda}%
+      \pgfmathsetmacro{\drlMapaCentro}{.5*(\drlMapaIzq+\drlMapaDer)}%
+      \pgfmathparse{\drlMapaTiempos[\drlMapaFase]}\edef\drlMapaTiempoIzq{\pgfmathresult}%
+      \pgfmathparse{\drlMapaTiempos[\drlMapaSiguiente]}\edef\drlMapaTiempoDer{\pgfmathresult}%
+      \path[fill=drlMapaFase] ({\drlMapaIzq+.20},1.6) rectangle ({\drlMapaDer-.20},11.95);
+      \node[font=\normalfont\bfseries,inner sep=0pt] at (\drlMapaCentro,8.55) {\drlMapaNombre{\drlMapaFase}};
+      \node[text=drlMapaSuave,inner sep=0pt] at (\drlMapaCentro,4.55) {%
+        \pgfmathprintnumber[fixed,precision=2,fixed zerofill,use comma]{\drlMapaTiempoIzq}--%
+        \pgfmathprintnumber[fixed,precision=2,fixed zerofill,use comma]{\drlMapaTiempoDer}};
+      \ifnum\drlMapaFase>#1\relax
+        \draw[white,line width=.95pt] (\drlMapaIzq,0) -- (\drlMapaIzq,-27.9);
+      \fi
+    }%
+  \end{scope}}
+
+\begin{tikzpicture}[x=1mm,y=1mm,text=drlMapaTinta,font=\normalfont\normalsize]
+  \drlMapaPanel{0}{2}{1,7,14,19,24}{0}
+  \drlMapaPanel{3}{5}{25,32,41,46,51}{-50}
+
+  \node[anchor=west,inner sep=0pt] at (0,-91.5) {\textbf{Valor $Q$}};
+  \foreach \drlMapaPaso in {0,...,79}{%
+    \pgfmathsetmacro{\drlMapaValor}{\drlMapaQMin+(\drlMapaQMax-\drlMapaQMin)*(\drlMapaPaso+.5)/80}%
+    \drlMapaColor{\drlMapaValor}%
+    \path[fill=drlMapaCelda] ({24+\drlMapaPaso},-90.1) rectangle ++(1.025,-3.45);
+  }%
+  \foreach \drlMapaValor in {3,7,11,15,19}{%
+    \pgfmathsetmacro{\drlMapaX}{24+80*(\drlMapaValor-\drlMapaQMin)/(\drlMapaQMax-\drlMapaQMin)}%
+    \draw[drlMapaLinea,line width=.42pt] (\drlMapaX,-93.6) -- (\drlMapaX,-94.75);
+    \node[inner sep=0pt,text=drlMapaSuave] at (\drlMapaX,-97.5) {\drlMapaValor};
+  }%
+
+  \foreach \drlMapaX/\drlMapaEstado/\drlMapaEtiqueta in
+      {0/0/Vetada,28/1/Otra admisible,60/2/Elegida,88/3/Máximo bruto vetado}{%
+    \begin{scope}[shift={(\drlMapaX,-105.6)}]
+      \drlMapaColor{10}%
+      \path[fill=drlMapaCelda] (-1.8,1.80) rectangle (1.8,-1.80);
+      \drlMapaMarca{\drlMapaEstado}%
+      \node[anchor=west,inner sep=0pt] at (3.55,0) {\drlMapaEtiqueta};
+    \end{scope}
+  }%
+  \node[anchor=west,inner sep=0pt,text=drlMapaSuave] at (0,-112.3)
+    {$k$ identifica la decisión. Los intervalos de fase se indican en segundos.};
+\end{tikzpicture}%
+\endgroup

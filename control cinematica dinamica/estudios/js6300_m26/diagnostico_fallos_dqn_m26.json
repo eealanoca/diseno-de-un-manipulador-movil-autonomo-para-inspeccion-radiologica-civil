@@ -1,0 +1,110 @@
+{
+  "200028": {
+    "doble_dqn": {
+      "fase_final": 3,
+      "pasos": 120,
+      "visitas_repetidas": 76,
+      "ultimas_direcciones_traslado": [
+        "-X",
+        "+X",
+        "-X",
+        "+X",
+        "-X",
+        "+X",
+        "-X",
+        "+X",
+        "-X",
+        "+X"
+      ]
+    },
+    "convencional": {
+      "fase_final": 6,
+      "pasos": 52,
+      "visitas_repetidas": 0,
+      "ultimas_direcciones_traslado": [
+        "-Y",
+        "-Y",
+        "-X",
+        "-Y",
+        "-X",
+        "-Y",
+        "+Z",
+        "-X",
+        "-Y",
+        "+Z"
+      ]
+    }
+  },
+  "200031": {
+    "doble_dqn": {
+      "fase_final": 3,
+      "pasos": 120,
+      "visitas_repetidas": 78,
+      "ultimas_direcciones_traslado": [
+        "-X",
+        "+X",
+        "-X",
+        "+X",
+        "-X",
+        "+X",
+        "-X",
+        "+X",
+        "-X",
+        "+X"
+      ]
+    },
+    "convencional": {
+      "fase_final": 3,
+      "pasos": 120,
+      "visitas_repetidas": 77,
+      "ultimas_direcciones_traslado": [
+        "-X",
+        "+X",
+        "-X",
+        "+X",
+        "-X",
+        "+X",
+        "-X",
+        "+X",
+        "-X",
+        "+X"
+      ]
+    }
+  },
+  "200063": {
+    "doble_dqn": {
+      "fase_final": 3,
+      "pasos": 120,
+      "visitas_repetidas": 71,
+      "ultimas_direcciones_traslado": [
+        "+X",
+        "-X",
+        "+X",
+        "-X",
+        "+X",
+        "-X",
+        "+X",
+        "-X",
+        "+X",
+        "-X"
+      ]
+    },
+    "convencional": {
+      "fase_final": 6,
+      "pasos": 59,
+      "visitas_repetidas": 0,
+      "ultimas_direcciones_traslado": [
+        "-X",
+        "-Y",
+        "-Y",
+        "-Y",
+        "-Y",
+        "-X",
+        "-Y",
+        "-X",
+        "-Y",
+        "+Z"
+      ]
+    }
+  }
+}

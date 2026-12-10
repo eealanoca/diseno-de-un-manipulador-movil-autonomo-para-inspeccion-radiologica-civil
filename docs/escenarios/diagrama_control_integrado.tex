@@ -1,0 +1,65 @@
+\begingroup
+\definecolor{integradoAzul}{HTML}{233D55}
+\definecolor{integradoTurq}{HTML}{225854}
+\definecolor{integradoGris}{HTML}{525C67}
+\begin{tikzpicture}[
+  x=1mm,y=1mm, font=\normalfont\normalsize,
+  bloque/.style={draw,rounded corners=1.15mm,line width=.52pt,
+    align=center,text width=57mm,inner xsep=1.55mm,
+    inner ysep=1mm,minimum height=11mm},
+  entrada/.style={bloque,draw=integradoGris,fill=integradoGris!6},
+  supervisor/.style={bloque,draw=integradoAzul,fill=integradoAzul,
+    text=white,text width=66mm,minimum height=13mm},
+  base/.style={bloque,draw=integradoAzul,fill=integradoAzul!7},
+  brazo/.style={bloque,draw=integradoTurq,fill=integradoTurq!8},
+  señal/.style={-{Stealth[length=2.05mm]},line width=.65pt,draw=integradoGris},
+  mando_base/.style={señal,draw=integradoAzul},
+  mando_brazo/.style={señal,draw=integradoTurq},
+  retorno/.style={señal,dash pattern=on 1.7pt off 1.3pt}]
+
+\node[entrada] (sensores) at (36,0)
+  {\textbf{Percepción en Gazebo}\\LiDAR, cámara y odometría};
+\node[entrada] (dosis) at (115,0)
+  {\textbf{Dosimetría de misión}\\Sonda, mapa OpenMC y reserva};
+\node[supervisor] (supervisor) at (75.5,-20)
+  {\textbf{Supervisor ROS~2}\\Modo, vigencia y permisos};
+
+\node[base] (ruta) at (36,-42)
+  {\textbf{Seguimiento de ruta}\\Referencia de avance y giro};
+\node[base] (compuerta) at (36,-58)
+  {\textbf{Compuerta en Simulink}\\Límites y acuse de velocidad};
+\node[base] (orugas) at (36,-74)
+  {\textbf{Base en Gazebo}\\Tracción y contacto con el suelo};
+
+\node[brazo] (drl) at (115,-42)
+  {\textbf{Planificación Double DQN}\\Estado del TCP y acciones válidas};
+\node[brazo] (ik) at (115,-58)
+  {\textbf{Referencia articular}\\Inversa y perfil temporal};
+\node[brazo] (pd) at (115,-74)
+  {\textbf{Control articular en Simulink}\\PD, par anticipado y saturación};
+\node[brazo] (planta) at (115,-90)
+  {\textbf{Brazo en Simscape}\\Dinámica por par y estado de pinza};
+
+\draw[señal] (sensores.south) -- (36,-10) -- (60,-10) -- (60,-13.5);
+\draw[señal] (dosis.south) -- (115,-10) -- (91,-10) -- (91,-13.5);
+\draw[mando_base] (56,-26.5) -- (56,-31) -- (36,-31) -- (ruta.north);
+\draw[mando_brazo] (95,-26.5) -- (95,-31) -- (115,-31) -- (drl.north);
+\draw[mando_base] (ruta.south) -- (compuerta.north);
+\draw[mando_base] (compuerta.south) -- (orugas.north);
+\draw[mando_brazo] (drl.south) -- (ik.north);
+\draw[mando_brazo] (ik.south) -- (pd.north);
+\draw[mando_brazo] (pd.south) -- (planta.north);
+
+\draw[retorno,draw=integradoAzul] (orugas.west) -- (2,-74)
+  -- (2,0) -- (sensores.west);
+\draw[retorno,draw=integradoTurq] (planta.east) -- (150,-90)
+  -- (150,-42) -- (drl.east);
+\draw[retorno,draw=integradoTurq] (150,-74) -- (pd.east);
+\draw[retorno] (planta.west) -- (75.5,-90) -- (75.5,-26.5);
+
+\draw[retorno] (6,-106) -- (15,-106);
+\node[anchor=west,align=left,inner sep=0pt,text width=131mm] at (18,-106)
+  {Realimentación de base y brazo. El supervisor recibe fase,\\
+   seguimiento articular y estado de retención para cambiar de modo.};
+\end{tikzpicture}
+\endgroup

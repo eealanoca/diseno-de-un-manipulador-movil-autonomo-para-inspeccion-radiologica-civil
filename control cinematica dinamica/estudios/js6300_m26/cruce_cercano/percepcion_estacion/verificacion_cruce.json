@@ -1,0 +1,11 @@
+{
+  "max_error_verdad_replay_m": 0.0,
+  "nubes": 769,
+  "nubes_con_respaldo": 107,
+  "nubes_con_respaldo_durante_cruce": 18,
+  "dominio_x_verificado_m": [
+    0.22500000000000006,
+    1.2450000000000003
+  ],
+  "criterio_respaldo": "Al menos cuatro retornos sobre Z=.035 m dentro de AABB verdad + .015 m."
+}

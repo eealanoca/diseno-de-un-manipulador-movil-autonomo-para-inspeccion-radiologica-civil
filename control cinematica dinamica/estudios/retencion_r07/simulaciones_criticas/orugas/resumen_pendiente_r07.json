@@ -1,0 +1,407 @@
+{
+  "revision": "AETHER-M07-R07",
+  "modelo": "aether_pendiente_r07.slx",
+  "version_matlab": "25.2.0.2998904 (R2025b)",
+  "masa_traslado_kg": 40.034583815211683,
+  "centro_masa_estiba_m": [
+    -0.0027404382318185188,
+    0.002004844646697011,
+    0.24071961400416128
+  ],
+  "masa_banda_por_oruga_kg": [
+    1.5874247999999993,
+    1.5874247999999993
+  ],
+  "inercia_rotante_por_oruga_kg_m2": [
+    0.00934301310698173,
+    0.00934301310698173
+  ],
+  "radio_m": 0.057532078993496952,
+  "via_m": 0.348,
+  "capacidad_dinamica_por_freno_Nm": 3.2,
+  "capacidad_estatica_por_freno_Nm": 3.2,
+  "velocidad_nominal_rpm": 107.88837965138583,
+  "velocidad_en_punto_catalogo_m_s": 0.6024745223723923,
+  "umbral_velocidad_parada_m_s": 0.003,
+  "umbral_deriva_ultimo_segundo_m": 0.003,
+  "corte_al_inicio": true,
+  "par_motriz_Nm": 0,
+  "criterios": {
+    "detencion_nominal_ambos_sentidos": true,
+    "detencion_cierre_lento": true,
+    "detencion_en_punto_catalogo": true,
+    "detencion_con_par_reducido_y_cierre_lento": true,
+    "reserva_apoyo_en_ensayos_nominales_y_cierre_lento": true
+  },
+  "casos": [
+    {
+      "caso": "bajada_nominal",
+      "pendiente_deg": 5,
+      "v_inicial_m_s": 0.65,
+      "retardo_s": 0.05,
+      "rampa_s": 0.04,
+      "coef_rodadura": 0,
+      "mu_estatica": 0.55,
+      "mu_cinetica": 0.44,
+      "frenos_activos": [
+        true,
+        true
+      ],
+      "velocidad_final_m_s": 0.00011679825286298073,
+      "desplazamiento_final_m": 0.1939086494757728,
+      "se_detiene_longitudinalmente": true,
+      "tiempo_parada_s": 0.485,
+      "distancia_parada_m": 0.19349605042860446,
+      "deriva_ultimo_segundo_m": 0.00011679825286103895,
+      "velocidad_max_m_s": 0.6920535005706554,
+      "deslizamiento_pico_m_s": [
+        0.00025345247343974394,
+        0.0002604737801845346
+      ],
+      "velocidad_pico_eje_rpm": [
+        114.85469511808266,
+        114.85436718840826
+      ],
+      "par_dinamico_disponible_Nm": 3.2,
+      "par_estatico_disponible_Nm": 3.2,
+      "par_pico_freno_Nm": [
+        3.2,
+        3.2
+      ],
+      "margen_minimo_apoyo_mm": 80.131789388685021,
+      "momento_guinada_restringida_pico_Nm": 0.047949650624587538,
+      "energia_por_freno_J": [
+        8.1324109304391463,
+        8.1321804184677244
+      ],
+      "energia_deslizamiento_J": 0.020361461667564498,
+      "error_balance_energia_J": 7.5396677208659085E-5,
+      "capacidad_estatica_N": 111.24228625083084,
+      "demanda_pendiente_N": 34.217793574335111,
+      "factor_retencion_estatica": 3.251006994625965
+    },
+    {
+      "caso": "subida_nominal",
+      "pendiente_deg": -5,
+      "v_inicial_m_s": 0.65,
+      "retardo_s": 0.05,
+      "rampa_s": 0.04,
+      "coef_rodadura": 0,
+      "mu_estatica": 0.55,
+      "mu_cinetica": 0.44,
+      "frenos_activos": [
+        true,
+        true
+      ],
+      "velocidad_final_m_s": -0.00011679837989886013,
+      "desplazamiento_final_m": 0.099139540569091342,
+      "se_detiene_longitudinalmente": true,
+      "tiempo_parada_s": 0.257,
+      "distancia_parada_m": 0.099575498021121714,
+      "deriva_ultimo_segundo_m": 0.00011679827320433545,
+      "velocidad_max_m_s": 0.65,
+      "deslizamiento_pico_m_s": [
+        0.00022912222606692473,
+        0.00023527719950774159
+      ],
+      "velocidad_pico_eje_rpm": [
+        107.88837965138583,
+        107.88837965138583
+      ],
+      "par_dinamico_disponible_Nm": 3.2,
+      "par_estatico_disponible_Nm": 3.2,
+      "par_pico_freno_Nm": [
+        3.2,
+        3.2
+      ],
+      "margen_minimo_apoyo_mm": 85.337415344480348,
+      "momento_guinada_restringida_pico_Nm": 0.046389165028323381,
+      "energia_por_freno_J": [
+        3.1217404740060628,
+        3.1216035628179548
+      ],
+      "energia_deslizamiento_J": 0.014169681219783736,
+      "error_balance_energia_J": 5.201491954026638E-5,
+      "capacidad_estatica_N": 111.24228625083084,
+      "demanda_pendiente_N": 34.217793574335111,
+      "factor_retencion_estatica": 3.251006994625965
+    },
+    {
+      "caso": "bajada_cierre_lento",
+      "pendiente_deg": 5,
+      "v_inicial_m_s": 0.65,
+      "retardo_s": 0.1,
+      "rampa_s": 0.06,
+      "coef_rodadura": 0,
+      "mu_estatica": 0.55,
+      "mu_cinetica": 0.44,
+      "frenos_activos": [
+        true,
+        true
+      ],
+      "velocidad_final_m_s": 0.00011679834761216417,
+      "desplazamiento_final_m": 0.25651307958596614,
+      "se_detiene_longitudinalmente": true,
+      "tiempo_parada_s": 0.57200000000000006,
+      "distancia_parada_m": 0.25611141162927459,
+      "deriva_ultimo_segundo_m": 0.00011679826131749671,
+      "velocidad_max_m_s": 0.73182223253968315,
+      "deslizamiento_pico_m_s": [
+        0.00025345115530945895,
+        0.00026047288180393942
+      ],
+      "velocidad_pico_eje_rpm": [
+        121.45590845559694,
+        121.45558818050934
+      ],
+      "par_dinamico_disponible_Nm": 3.2,
+      "par_estatico_disponible_Nm": 3.2,
+      "par_pico_freno_Nm": [
+        3.2,
+        3.2
+      ],
+      "margen_minimo_apoyo_mm": 80.132043840854777,
+      "momento_guinada_restringida_pico_Nm": 0.046471902207425218,
+      "energia_por_freno_J": [
+        9.203330889926054,
+        9.20309315374816
+      ],
+      "energia_deslizamiento_J": 0.020741994865937176,
+      "error_balance_energia_J": 4.7635060517546568E-5,
+      "capacidad_estatica_N": 111.24228625083084,
+      "demanda_pendiente_N": 34.217793574335111,
+      "factor_retencion_estatica": 3.251006994625965
+    },
+    {
+      "caso": "bajada_fallo_un_freno",
+      "pendiente_deg": 5,
+      "v_inicial_m_s": 0.65,
+      "retardo_s": 0.05,
+      "rampa_s": 0.04,
+      "coef_rodadura": 0,
+      "mu_estatica": 0.55,
+      "mu_cinetica": 0.44,
+      "frenos_activos": [
+        true,
+        false
+      ],
+      "velocidad_final_m_s": 0.00024530723747656988,
+      "desplazamiento_final_m": 0.57441019828821582,
+      "se_detiene_longitudinalmente": true,
+      "tiempo_parada_s": 1.563,
+      "distancia_parada_m": 0.57380468379350369,
+      "deriva_ultimo_segundo_m": 0.00024530726804194991,
+      "velocidad_max_m_s": 0.69667679695255669,
+      "deslizamiento_pico_m_s": [
+        0.00027407306426921506,
+        9.9453669491369432E-6
+      ],
+      "velocidad_pico_eje_rpm": [
+        115.60845575721599,
+        115.63591804780259
+      ],
+      "par_dinamico_disponible_Nm": 3.2,
+      "par_estatico_disponible_Nm": 3.2,
+      "par_pico_freno_Nm": [
+        3.2,
+        0
+      ],
+      "margen_minimo_apoyo_mm": 110.13466206230434,
+      "momento_guinada_restringida_pico_Nm": 9.6781704072628454,
+      "energia_por_freno_J": [
+        29.269166154678633,
+        0
+      ],
+      "energia_deslizamiento_J": 0.035759820278825211,
+      "error_balance_energia_J": 2.4662027323180125E-5,
+      "capacidad_estatica_N": 55.621143125415422,
+      "demanda_pendiente_N": 34.217793574335111,
+      "factor_retencion_estatica": 1.6255034973129825
+    },
+    {
+      "caso": "bajada_baja_adherencia",
+      "pendiente_deg": 5,
+      "v_inicial_m_s": 0.65,
+      "retardo_s": 0.1,
+      "rampa_s": 0.06,
+      "coef_rodadura": 0,
+      "mu_estatica": 0.07,
+      "mu_cinetica": 0.055,
+      "frenos_activos": [
+        true,
+        true
+      ],
+      "velocidad_final_m_s": 1.9637814397969804,
+      "desplazamiento_final_m": 5.3137383406823666,
+      "se_detiene_longitudinalmente": false,
+      "tiempo_parada_s": null,
+      "distancia_parada_m": null,
+      "deriva_ultimo_segundo_m": 1.8050850386595525,
+      "velocidad_max_m_s": 1.9637814397969804,
+      "deslizamiento_pico_m_s": [
+        1.9637586394699387,
+        1.9637591721251979
+      ],
+      "velocidad_pico_eje_rpm": [
+        121.27535843144472,
+        121.26329815108065
+      ],
+      "par_dinamico_disponible_Nm": 3.2,
+      "par_estatico_disponible_Nm": 3.2,
+      "par_pico_freno_Nm": [
+        3.2,
+        3.2
+      ],
+      "margen_minimo_apoyo_mm": 125.98400147994838,
+      "momento_guinada_restringida_pico_Nm": 0.0782160409054421,
+      "energia_por_freno_J": [
+        1.1842315111296282,
+        1.1726672589704785
+      ],
+      "energia_deslizamiento_J": 111.92176432299503,
+      "error_balance_energia_J": 0.00020487152320924906,
+      "capacidad_estatica_N": 27.3777819167819,
+      "demanda_pendiente_N": 34.217793574335111,
+      "factor_retencion_estatica": 0.80010366119329424
+    },
+    {
+      "caso": "bajada_sin_frenos",
+      "pendiente_deg": 5,
+      "v_inicial_m_s": 0.65,
+      "retardo_s": 0.05,
+      "rampa_s": 0.04,
+      "coef_rodadura": 0.0702,
+      "mu_estatica": 0.55,
+      "mu_cinetica": 0.44,
+      "frenos_activos": [
+        false,
+        false
+      ],
+      "velocidad_final_m_s": 1.2421007463045117,
+      "desplazamiento_final_m": 3.784201972783181,
+      "se_detiene_longitudinalmente": false,
+      "tiempo_parada_s": null,
+      "distancia_parada_m": null,
+      "deriva_ultimo_segundo_m": 1.1680881179564433,
+      "velocidad_max_m_s": 1.2421007463045117,
+      "deslizamiento_pico_m_s": [
+        1.9202933501774533E-6,
+        1.9650639839010778E-6
+      ],
+      "velocidad_pico_eje_rpm": [
+        206.1661995475846,
+        206.16619211694217
+      ],
+      "par_dinamico_disponible_Nm": 3.2,
+      "par_estatico_disponible_Nm": 3.2,
+      "par_pico_freno_Nm": [
+        0,
+        0
+      ],
+      "margen_minimo_apoyo_mm": 125.32758727074119,
+      "momento_guinada_restringida_pico_Nm": 1.0195687762726279E-7,
+      "energia_por_freno_J": [
+        0,
+        0
+      ],
+      "energia_deslizamiento_J": 6.4928767974607433E-6,
+      "error_balance_energia_J": 4.06090805427084E-9,
+      "capacidad_estatica_N": 0,
+      "demanda_pendiente_N": 34.217793574335111,
+      "factor_retencion_estatica": 0
+    },
+    {
+      "caso": "bajada_punto_catalogo",
+      "pendiente_deg": 5,
+      "v_inicial_m_s": 0.6024745223723923,
+      "retardo_s": 0.05,
+      "rampa_s": 0.04,
+      "coef_rodadura": 0,
+      "mu_estatica": 0.55,
+      "mu_cinetica": 0.44,
+      "frenos_activos": [
+        true,
+        true
+      ],
+      "velocidad_final_m_s": 0.00011679825286298075,
+      "desplazamiento_final_m": 0.171455524896023,
+      "se_detiene_longitudinalmente": true,
+      "tiempo_parada_s": 0.457,
+      "distancia_parada_m": 0.17104010565283931,
+      "deriva_ultimo_segundo_m": 0.00011679825286106671,
+      "velocidad_max_m_s": 0.644518733450784,
+      "deslizamiento_pico_m_s": [
+        0.00025345123926745629,
+        0.00026047276319867882
+      ],
+      "velocidad_pico_eje_rpm": [
+        106.96572631823214,
+        106.96542174175191
+      ],
+      "par_dinamico_disponible_Nm": 3.2,
+      "par_estatico_disponible_Nm": 3.2,
+      "par_pico_freno_Nm": [
+        3.2,
+        3.2
+      ],
+      "margen_minimo_apoyo_mm": 80.13202112560495,
+      "momento_guinada_restringida_pico_Nm": 0.046805307230027141,
+      "energia_por_freno_J": [
+        7.0688218829889244,
+        7.0686017410668365
+      ],
+      "energia_deslizamiento_J": 0.019706267797985014,
+      "error_balance_energia_J": 6.3167646296654473E-5,
+      "capacidad_estatica_N": 111.24228625083084,
+      "demanda_pendiente_N": 34.217793574335111,
+      "factor_retencion_estatica": 3.251006994625965
+    },
+    {
+      "caso": "bajada_par_reducido",
+      "pendiente_deg": 5,
+      "v_inicial_m_s": 0.65,
+      "retardo_s": 0.1,
+      "rampa_s": 0.06,
+      "coef_rodadura": 0,
+      "mu_estatica": 0.55,
+      "mu_cinetica": 0.44,
+      "frenos_activos": [
+        true,
+        true
+      ],
+      "velocidad_final_m_s": 0.00012273880411253356,
+      "desplazamiento_final_m": 0.29485575093752914,
+      "se_detiene_longitudinalmente": true,
+      "tiempo_parada_s": 0.674,
+      "distancia_parada_m": 0.29444514806151667,
+      "deriva_ultimo_segundo_m": 0.00012273807559198824,
+      "velocidad_max_m_s": 0.7328476981483667,
+      "deslizamiento_pico_m_s": [
+        0.00021736650474211885,
+        0.00022312500814939247
+      ],
+      "velocidad_pico_eje_rpm": [
+        121.62605680714287,
+        121.62574784027576
+      ],
+      "par_dinamico_disponible_Nm": 2.7840000000000003,
+      "par_estatico_disponible_Nm": 2.7840000000000003,
+      "par_pico_freno_Nm": [
+        2.7840000000000003,
+        2.7840000000000003
+      ],
+      "margen_minimo_apoyo_mm": 87.93287555808098,
+      "momento_guinada_restringida_pico_Nm": 0.046263008906317148,
+      "energia_por_freno_J": [
+        9.8598726502698621,
+        9.8596493928608862
+      ],
+      "energia_deslizamiento_J": 0.019641374751959824,
+      "error_balance_energia_J": 5.18393042335738E-5,
+      "capacidad_estatica_N": 96.780789038222849,
+      "demanda_pendiente_N": 34.217793574335111,
+      "factor_retencion_estatica": 2.82837608532459
+    }
+  ],
+  "alcance": "Movimiento longitudinal y giro de cada piñón. La guiñada restringida y el plano rígido requieren contraste con el prototipo."
+}

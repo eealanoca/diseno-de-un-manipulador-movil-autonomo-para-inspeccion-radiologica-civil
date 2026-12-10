@@ -1,0 +1,41 @@
+{
+  "revision": "AETHER-M07-R07",
+  "cierre": [
+    {
+      "eficiencia_husillo_asumida": 0.2,
+      "max_par_husillo_Nm": 0.042971834634811745,
+      "max_par_gearmotor_Nm": 0.033703399713577845,
+      "diferencia_tension_correa_N": 6.617647058823531,
+      "max_corriente_estimada_A": 0.18935241901948952,
+      "max_rpm_gearmotor": 225.0,
+      "margen_frente_punto_catalogo": 3.200660791396125
+    },
+    {
+      "eficiencia_husillo_asumida": 0.3,
+      "max_par_husillo_Nm": 0.028647889756541162,
+      "max_par_gearmotor_Nm": 0.02246893314238523,
+      "diferencia_tension_correa_N": 4.411764705882353,
+      "max_corriente_estimada_A": 0.15290161267965968,
+      "max_rpm_gearmotor": 225.0,
+      "margen_frente_punto_catalogo": 4.800991187094188
+    },
+    {
+      "eficiencia_husillo_asumida": 0.42,
+      "max_par_husillo_Nm": 0.020462778397529403,
+      "max_par_gearmotor_Nm": 0.01604923795884659,
+      "diferencia_tension_correa_N": 3.1512605042016806,
+      "max_corriente_estimada_A": 0.13207258048547119,
+      "max_rpm_gearmotor": 225.0,
+      "margen_frente_punto_catalogo": 6.721387661931864
+    }
+  ],
+  "alcance": "Par y velocidad durante cierre del husillo. Los impactos se cotejan en Simscape.",
+  "parametros_cierre": {
+    "paso_husillo_m": 0.0015,
+    "relacion_correa": 1.5,
+    "eficiencia_correa": 0.85,
+    "resistencia_guia_N": 3.0,
+    "inercia_reducida_kg_m2": 5e-06,
+    "carrera_mordaza_m": 0.005
+  }
+}

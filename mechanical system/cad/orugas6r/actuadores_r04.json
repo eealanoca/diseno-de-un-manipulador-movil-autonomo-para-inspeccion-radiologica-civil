@@ -1,0 +1,64 @@
+{
+  "revision": "AETHER-M07-R04",
+  "referencias": {
+    "OG_I": {
+      "referencia": "CubeMars AK70-10 KV100 V2",
+      "step": "ak70-10.step",
+      "par_nominal_Nm": 8.3,
+      "rpm_nominal_24V": 148
+    },
+    "OG_D": {
+      "referencia": "CubeMars AK70-10 KV100 V2",
+      "step": "ak70-10.step",
+      "par_nominal_Nm": 8.3,
+      "rpm_nominal_24V": 148
+    },
+    "J1": {
+      "referencia": "CubeMars AK70-10 KV100 V2",
+      "step": "ak70-10.step",
+      "par_nominal_Nm": 8.3,
+      "rpm_nominal_24V": 148
+    },
+    "J2": {
+      "referencia": "CubeMars AK80-64 KV80",
+      "step": "ak80-64.step",
+      "par_nominal_Nm": 48,
+      "rpm_nominal_24V": 23
+    },
+    "J3": {
+      "referencia": "CubeMars AK80-64 KV80",
+      "step": "ak80-64.step",
+      "par_nominal_Nm": 48,
+      "rpm_nominal_24V": 23
+    },
+    "J4": {
+      "referencia": "CubeMars AK45-10 KV75",
+      "step": "ak45-10.step",
+      "par_nominal_Nm": 2.5,
+      "rpm_nominal_24V": 120
+    },
+    "J5": {
+      "referencia": "CubeMars AK45-10 KV75",
+      "step": "ak45-10.step",
+      "par_nominal_Nm": 2.5,
+      "rpm_nominal_24V": 120
+    },
+    "J6": {
+      "referencia": "CubeMars AK40-10 KV170",
+      "step": "ak40-10.step",
+      "par_nominal_Nm": 1.3,
+      "rpm_nominal_24V": 370
+    },
+    "Pinza": {
+      "referencia": "Pololu 5703 25D 20.4:1",
+      "step": "pololu-5703.step",
+      "par_punto_eficiencia_Nm": 0.10787315,
+      "rpm_punto_eficiencia": 430
+    }
+  },
+  "casos": {
+    "masa_carga_kg": 2.0,
+    "factor_servicio_par": 1.5,
+    "coeficiente_lateral_max": 0.65
+  }
+}

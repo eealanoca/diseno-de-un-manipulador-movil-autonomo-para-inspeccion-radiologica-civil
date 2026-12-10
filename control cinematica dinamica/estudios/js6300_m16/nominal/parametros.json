@@ -1,0 +1,128 @@
+{
+  "masa_compuesta_kg": 39.98465607521172,
+  "lastre_kg": 2.0,
+  "centro_m": [
+    -0.0032566712766930787,
+    0.0012656592382957123,
+    0.24201339185553494
+  ],
+  "inercia_kg_m2": [
+    [
+      2.523112323855767,
+      0.016739104339921488,
+      0.09013679134257889
+    ],
+    [
+      0.016739104339921488,
+      2.698486708123373,
+      -0.046300130653921565
+    ],
+    [
+      0.09013679134257889,
+      -0.046300130653921565,
+      1.3408835794046472
+    ]
+  ],
+  "pose_inicial": [
+    0.75,
+    3.9,
+    1.5707963267948966
+  ],
+  "paso_gazebo_s": 0.01,
+  "periodo_control_s": 0.2,
+  "puntos": [
+    [
+      0.75,
+      3.9,
+      1.5707963267948966
+    ],
+    [
+      0.75,
+      10.1,
+      1.5707963267948966
+    ],
+    [
+      9.4,
+      10.1,
+      0.0
+    ],
+    [
+      10.88,
+      8.2,
+      -1.5707963267948966
+    ],
+    [
+      11.15,
+      6.3,
+      3.141592653589793
+    ]
+  ],
+  "objetivo": [
+    9.95,
+    6.3,
+    0.25
+  ],
+  "variante": "nominal",
+  "inclinacion_camara_deg": -3.0,
+  "origen_urdf": "aether_js6300_m16.urdf",
+  "mundo": "js6300_m16.sdf",
+  "contacto_orugas": {
+    "masa": 39.98465607521172,
+    "inercia_z": 1.3408835794046472,
+    "semivia": 0.17400000000000002,
+    "semihuella": 0.12200000000000001,
+    "semiancho_muestreo": 0.024000000000000004,
+    "rigidez_punto": 15000,
+    "amortiguamiento_punto": 220,
+    "mu_x": 0.62,
+    "mu_y": 0.5,
+    "escala_lateral": 0.22,
+    "fuerza_motor": 144.26733998154626,
+    "muestras_por_orden": 20,
+    "piloto": "false"
+  },
+  "tolerancias_llegada_m": [
+    0.024,
+    0.012
+  ],
+  "campo_openmc": "control cinematica dinamica/estudios/js6300_m12/campo/campo_si.npz",
+  "sha256_campo_openmc": "ef520e2925ecde089b45790a62884841bbf3e57d107399dd2e782ca3e91d3351",
+  "montaje_dosimetro": {
+    "marco": "dosimetro_link",
+    "base": "base_link",
+    "xyz_m": [
+      0.155,
+      -0.075,
+      0.27
+    ],
+    "envolvente_m": [
+      0.043,
+      0.034,
+      0.02
+    ],
+    "masa_kg": 0.035
+  },
+  "dosis": {
+    "k_sigma": 2.0,
+    "tasa_sin_soporte_Gy_s": 0.001,
+    "presupuesto_Gy": {
+      "general": 8.0,
+      "camara": 6.0
+    },
+    "velocidades_m_s": [
+      0.35,
+      0.46
+    ],
+    "umbral_acelerar": 0.68,
+    "factor_retorno": 1.25,
+    "espera_contingencia_s": 1.5,
+    "anticipacion_m": 0.75,
+    "paso_perfil_m": 0.08,
+    "fraccion_velocidad_efectiva": 0.76,
+    "giro_estimado_rad_s": 0.42,
+    "asentamiento_s": 1.2,
+    "espera_inspeccion_s": 3.0,
+    "tolerancia_hito_m": 0.075,
+    "tolerancia_base_m": 0.012
+  }
+}

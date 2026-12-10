@@ -1,0 +1,142 @@
+[
+  {
+    "archivo": "bastidor_m25.png",
+    "caso": "cruce_cercano",
+    "t_s": 68.2,
+    "t_rgb_s": 68.0,
+    "t_nube_s": 68.0,
+    "campos": {
+      "indicacion_Sv_h": "77.52683981766138",
+      "indicacion_acumulada_parcial_Sv": "1.723673605880637",
+      "cota_camara_Gy": "1.8837128782645585",
+      "retorno_camara_Gy": "2.9616756873291337",
+      "utilizacion_prevista": "0.8363197251075124",
+      "estado_lectura": "operativo"
+    }
+  },
+  {
+    "archivo": "giro_m25.png",
+    "caso": "cruce_cercano",
+    "t_s": 71.8,
+    "t_rgb_s": 71.6,
+    "t_nube_s": 71.6,
+    "campos": {
+      "indicacion_Sv_h": "82.94081320778008",
+      "indicacion_acumulada_parcial_Sv": "1.8059624096377442",
+      "cota_camara_Gy": "1.9945335009365632",
+      "retorno_camara_Gy": "2.94888519306972",
+      "utilizacion_prevista": "0.8239031156677138",
+      "estado_lectura": "operativo"
+    },
+    "retorno": {
+      "regimen_retorno": "orientacion",
+      "candidatas_retorno": 4,
+      "viables_retorno": 4,
+      "peso_elegida": 0.8318953369596246,
+      "aplicada": [
+        0.0,
+        -0.63
+      ]
+    }
+  },
+  {
+    "archivo": "lectura_maxima_m25.png",
+    "caso": "cruce_cercano",
+    "t_s": 90.4,
+    "t_rgb_s": 90.2,
+    "t_nube_s": 90.2,
+    "campos": {
+      "indicacion_Sv_h": "572.1173945000927",
+      "indicacion_acumulada_parcial_Sv": "3.0257884971862308",
+      "cota_camara_Gy": "3.5547971808065415",
+      "retorno_camara_Gy": "0.8120792831164438",
+      "utilizacion_prevista": "0.7278127439871641",
+      "estado_lectura": "operativo"
+    },
+    "retorno": {
+      "regimen_retorno": "seguimiento",
+      "candidatas_retorno": 21,
+      "viables_retorno": 21,
+      "peso_elegida": 0.6547343115938961,
+      "aplicada": [
+        0.4599995565450163,
+        7.827944495275573e-07
+      ]
+    }
+  },
+  {
+    "archivo": "retorno_m25.png",
+    "caso": "cruce_cercano",
+    "t_s": 90.4,
+    "t_rgb_s": 90.2,
+    "t_nube_s": 90.2,
+    "campos": {
+      "indicacion_Sv_h": "572.1173945000927",
+      "indicacion_acumulada_parcial_Sv": "3.0257884971862308",
+      "cota_camara_Gy": "3.5547971808065415",
+      "retorno_camara_Gy": "0.8120792831164438",
+      "utilizacion_prevista": "0.7278127439871641",
+      "estado_lectura": "operativo"
+    },
+    "retorno": {
+      "regimen_retorno": "seguimiento",
+      "candidatas_retorno": 21,
+      "viables_retorno": 21,
+      "peso_elegida": 0.6547343115938961,
+      "aplicada": [
+        0.4599995565450163,
+        7.827944495275573e-07
+      ]
+    }
+  },
+  {
+    "archivo": "ajuste_m25.png",
+    "caso": "cruce_cercano",
+    "t_s": 119.4,
+    "t_rgb_s": 119.0,
+    "t_nube_s": 119.0,
+    "campos": {
+      "indicacion_Sv_h": "4.195161114976528",
+      "indicacion_acumulada_parcial_Sv": "3.3182798197148085",
+      "cota_camara_Gy": "3.7332196157497286",
+      "retorno_camara_Gy": "0.020908798345193918",
+      "utilizacion_prevista": "0.6256880690158204",
+      "estado_lectura": "operativo"
+    },
+    "retorno": {
+      "regimen_retorno": "seguimiento",
+      "candidatas_retorno": 21,
+      "viables_retorno": 12,
+      "peso_elegida": 0.9104203605025407,
+      "aplicada": [
+        0.45999999999999297,
+        -0.12000000000001243
+      ]
+    }
+  },
+  {
+    "archivo": "acople_m25.png",
+    "caso": "cruce_cercano",
+    "t_s": 130.6,
+    "t_rgb_s": 130.4,
+    "t_nube_s": 130.4,
+    "campos": {
+      "indicacion_Sv_h": "4.196828271669157",
+      "indicacion_acumulada_parcial_Sv": "3.3313010673047416",
+      "cota_camara_Gy": "3.7444196157497274",
+      "retorno_camara_Gy": "0.023525888798145794",
+      "utilizacion_prevista": "0.6279909174246455",
+      "estado_lectura": "operativo"
+    },
+    "retorno": {
+      "regimen_retorno": "acople",
+      "candidatas_retorno": 20,
+      "viables_retorno": 20,
+      "peso_elegida": 0.44401765929081394,
+      "aplicada": [
+        -0.035,
+        0.0
+      ]
+    }
+  }
+]

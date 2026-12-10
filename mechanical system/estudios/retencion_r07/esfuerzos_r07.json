@@ -1,0 +1,394 @@
+{
+  "revision": "AETHER-M07-R07",
+  "sha256_cad": "6ea93ee7afc2805cb5ac1a451ff03394d874a8914dc64a250adb5edc2bd2254e",
+  "E_MPa": 69000.0,
+  "nu": 0.33,
+  "fluencia_MPa": 240.0,
+  "factor_fluencia": 3.0,
+  "peso_N": 392.6051513714457,
+  "exceso_vertical_N": 0.8184887129516198,
+  "muestras": 193,
+  "fuerzas_pico_N": [
+    137.08684963887652,
+    105.37473373675522,
+    64.01513086673826,
+    44.08096448232701,
+    37.02358502734481,
+    32.368460410633716
+  ],
+  "momentos_pico_Nm": [
+    29.540169566916703,
+    29.42084527575958,
+    24.518881884809584,
+    3.7236923537536932,
+    0.10385442008224749,
+    0.06045690186545798
+  ],
+  "perfiles": {
+    "AR10": {
+      "L_mm": 329.0,
+      "b_mm": 44.0,
+      "h_mm": 56.0,
+      "t_mm": 3,
+      "A_mm2": 564.0,
+      "I_mm4": 248092.0,
+      "Z_mm3": 8860.42857142857,
+      "caso": {
+        "eje": 0,
+        "direccion": 2,
+        "fuerza": -250.0,
+        "momento": 48000.0,
+        "signo_cupla": 1,
+        "carga_consistente": true,
+        "revision": "AETHER-M07-R07",
+        "apoyo_simple": false
+      },
+      "mallas": [
+        {
+          "h_mm": 8.0,
+          "longitud_mm": 329.0,
+          "nodos": 8372,
+          "elementos": 1176,
+          "nodos_fijos": 140,
+          "nodos_libres": 140,
+          "reaccion_N": [
+            -1.491145e-10,
+            1.244036e-09,
+            250.0
+          ],
+          "flecha_fem_mm": 0.33664140428571426,
+          "flecha_viga_mm": 0.3251126461891455,
+          "error_flecha_viga_relativo": 0.03546081098875975,
+          "von_mises_max_MPa": 17.694366831101053,
+          "von_mises_interior_MPa": 12.847665965252583,
+          "factor_fluencia_interior": 18.68043585886315
+        },
+        {
+          "h_mm": 5.0,
+          "longitud_mm": 329.0,
+          "nodos": 18680,
+          "elementos": 2640,
+          "nodos_fijos": 200,
+          "nodos_libres": 200,
+          "reaccion_N": [
+            7.522019e-10,
+            -2.721563e-09,
+            250.0
+          ],
+          "flecha_fem_mm": 0.33701878,
+          "flecha_viga_mm": 0.3251126461891455,
+          "error_flecha_viga_relativo": 0.03662156471122846,
+          "von_mises_max_MPa": 18.79428422264011,
+          "von_mises_interior_MPa": 12.870197715717602,
+          "factor_fluencia_interior": 18.647732171736752
+        },
+        {
+          "h_mm": 3.8,
+          "longitud_mm": 329.0,
+          "nodos": 54040,
+          "elementos": 9744,
+          "nodos_fijos": 448,
+          "nodos_libres": 448,
+          "reaccion_N": [
+            -1.809163e-09,
+            1.288023e-09,
+            250.0
+          ],
+          "flecha_fem_mm": 0.33688046964285717,
+          "flecha_viga_mm": 0.3251126461891455,
+          "error_flecha_viga_relativo": 0.03619614183468389,
+          "von_mises_max_MPa": 22.4593161438038,
+          "von_mises_interior_MPa": 12.96509083835548,
+          "factor_fluencia_interior": 18.511247085904888
+        }
+      ],
+      "sigma_viga_MPa": 14.700191864308403,
+      "variacion_flecha": 0.0004103936200315905,
+      "utilizacion": 0.18375239830385504
+    },
+    "AR16": {
+      "L_mm": 320.0,
+      "b_mm": 40.0,
+      "h_mm": 48.0,
+      "t_mm": 3,
+      "A_mm2": 492.0,
+      "I_mm4": 158724.0,
+      "Z_mm3": 6613.5,
+      "caso": {
+        "eje": 0,
+        "direccion": 2,
+        "fuerza": -250.0,
+        "momento": 48000.0,
+        "signo_cupla": 1,
+        "carga_consistente": true,
+        "revision": "AETHER-M07-R07",
+        "apoyo_simple": false
+      },
+      "mallas": [
+        {
+          "h_mm": 8.0,
+          "longitud_mm": 320.0,
+          "nodos": 7410,
+          "elementos": 1040,
+          "nodos_fijos": 130,
+          "nodos_libres": 130,
+          "reaccion_N": [
+            -1.387363e-09,
+            -2.576133e-09,
+            250.0
+          ],
+          "flecha_fem_mm": 0.4858231892307692,
+          "flecha_viga_mm": 0.4737296850596064,
+          "error_flecha_viga_relativo": 0.025528280267345327,
+          "von_mises_max_MPa": 22.37725499412526,
+          "von_mises_interior_MPa": 17.065517441792423,
+          "factor_fluencia_interior": 14.063446995885075
+        },
+        {
+          "h_mm": 5.0,
+          "longitud_mm": 320.0,
+          "nodos": 16308,
+          "elementos": 2304,
+          "nodos_fijos": 180,
+          "nodos_libres": 180,
+          "reaccion_N": [
+            -3.71756e-11,
+            8.4205e-10,
+            250.0
+          ],
+          "flecha_fem_mm": 0.4859185177777778,
+          "flecha_viga_mm": 0.4737296850596064,
+          "error_flecha_viga_relativo": 0.025729510103716047,
+          "von_mises_max_MPa": 23.745066323845588,
+          "von_mises_interior_MPa": 17.020406832693435,
+          "factor_fluencia_interior": 14.100720526785471
+        },
+        {
+          "h_mm": 3.8,
+          "longitud_mm": 320.0,
+          "nodos": 47150,
+          "elementos": 8500,
+          "nodos_fijos": 400,
+          "nodos_libres": 400,
+          "reaccion_N": [
+            3.587878e-09,
+            -2.308854e-09,
+            250.0
+          ],
+          "flecha_fem_mm": 0.4859603475,
+          "flecha_viga_mm": 0.4737296850596064,
+          "error_flecha_viga_relativo": 0.025817808818239252,
+          "von_mises_max_MPa": 28.35619067913594,
+          "von_mises_interior_MPa": 17.30056614520253,
+          "factor_fluencia_interior": 13.872378394192165
+        }
+      ],
+      "sigma_viga_MPa": 19.354350948816816,
+      "variacion_flecha": 8.60838200065217e-05,
+      "utilizacion": 0.2419293868602102
+    },
+    "SU03": {
+      "L_mm": 50.0,
+      "b_mm": 58.0,
+      "h_mm": 56.0,
+      "t_mm": 3,
+      "A_mm2": 648.0,
+      "I_mm4": 307144.0,
+      "Z_mm3": 10969.42857142857,
+      "caso": {
+        "eje": 2,
+        "direccion": 0,
+        "fuerza": -250.0,
+        "momento": 48000.0,
+        "signo_cupla": 1,
+        "carga_consistente": true,
+        "revision": "AETHER-M07-R07",
+        "apoyo_simple": false
+      },
+      "mallas": [
+        {
+          "h_mm": 6.0,
+          "longitud_mm": 50.0,
+          "nodos": 2720,
+          "elementos": 360,
+          "nodos_fijos": 200,
+          "nodos_libres": 200,
+          "reaccion_N": [
+            250.0,
+            -3.519451e-11,
+            -1.166356e-11
+          ],
+          "flecha_fem_mm": 0.01120297063,
+          "flecha_viga_mm": 0.003322648011897298,
+          "error_flecha_viga_relativo": 2.371699496872942,
+          "von_mises_max_MPa": 9.304814327456858,
+          "von_mises_interior_MPa": 6.422525748168349,
+          "factor_fluencia_interior": 37.36847611213486
+        },
+        {
+          "h_mm": 4.5,
+          "longitud_mm": 50.0,
+          "nodos": 4628,
+          "elementos": 624,
+          "nodos_fijos": 260,
+          "nodos_libres": 260,
+          "reaccion_N": [
+            250.0,
+            -1.017775e-11,
+            1.520561e-11
+          ],
+          "flecha_fem_mm": 0.011389449776923077,
+          "flecha_viga_mm": 0.003322648011897298,
+          "error_flecha_viga_relativo": 2.4278231507343673,
+          "von_mises_max_MPa": 9.687107067229274,
+          "von_mises_interior_MPa": 6.940775640561357,
+          "factor_fluencia_interior": 34.578267967265575
+        },
+        {
+          "h_mm": 3.5,
+          "longitud_mm": 50.0,
+          "nodos": 11764,
+          "elementos": 2040,
+          "nodos_fijos": 544,
+          "nodos_libres": 544,
+          "reaccion_N": [
+            250.0,
+            -6.387735e-11,
+            2.18634e-11
+          ],
+          "flecha_fem_mm": 0.011274886952205883,
+          "flecha_viga_mm": 0.003322648011897298,
+          "error_flecha_viga_relativo": 2.393343776359777,
+          "von_mises_max_MPa": 12.59877960694797,
+          "von_mises_interior_MPa": 7.847691011766724,
+          "factor_fluencia_interior": 30.58224382689726
+        }
+      ],
+      "sigma_viga_MPa": 5.515328315057433,
+      "variacion_flecha": 0.010058679476274368,
+      "utilizacion": 0.09809613764708405
+    },
+    "CH11": {
+      "L_mm": 236.0,
+      "b_mm": 50.0,
+      "h_mm": 35.0,
+      "t_mm": 3,
+      "A_mm2": 474.0,
+      "I_mm4": 89219.5,
+      "Z_mm3": 5098.257142857143,
+      "caso": {
+        "eje": 1,
+        "direccion": 2,
+        "fuerza": -393.42364008439733,
+        "momento": 0.0,
+        "signo_cupla": 1,
+        "carga_consistente": true,
+        "revision": "AETHER-M07-R07",
+        "apoyo_simple": true
+      },
+      "mallas": [
+        {
+          "h_mm": 8.0,
+          "longitud_mm": 236.0,
+          "nodos": 5160,
+          "elementos": 720,
+          "nodos_fijos": 240,
+          "nodos_libres": 120,
+          "reaccion_N": [
+            -6.793916e-11,
+            -1.88908e-10,
+            393.4236
+          ],
+          "flecha_fem_mm": 0.024712011833333332,
+          "flecha_viga_mm": 0.017500334427745075,
+          "error_flecha_viga_relativo": 0.41208797668202535,
+          "von_mises_max_MPa": 6.365117328038372,
+          "von_mises_interior_MPa": 6.365117328038372,
+          "factor_fluencia_interior": 37.70551077555144
+        },
+        {
+          "h_mm": 5.0,
+          "longitud_mm": 236.0,
+          "nodos": 11594,
+          "elementos": 1632,
+          "nodos_fijos": 340,
+          "nodos_libres": 170,
+          "reaccion_N": [
+            -9.161205e-11,
+            1.94147e-11,
+            393.4236
+          ],
+          "flecha_fem_mm": 0.024863721999999998,
+          "flecha_viga_mm": 0.017500334427745075,
+          "error_flecha_viga_relativo": 0.42075696339728164,
+          "von_mises_max_MPa": 6.601435075813772,
+          "von_mises_interior_MPa": 6.601435075813772,
+          "factor_fluencia_interior": 36.35573132867852
+        },
+        {
+          "h_mm": 3.8,
+          "longitud_mm": 236.0,
+          "nodos": 34176,
+          "elementos": 6144,
+          "nodos_fijos": 768,
+          "nodos_libres": 384,
+          "reaccion_N": [
+            1.790858e-12,
+            1.014615e-11,
+            393.4236
+          ],
+          "flecha_fem_mm": 0.024831843333333336,
+          "flecha_viga_mm": 0.017500334427745075,
+          "error_flecha_viga_relativo": 0.41893536011316845,
+          "von_mises_max_MPa": 8.096356913035216,
+          "von_mises_interior_MPa": 8.096356913035216,
+          "factor_fluencia_interior": 29.64296196152094
+        }
+      ],
+      "sigma_viga_MPa": 4.552927424914287,
+      "variacion_flecha": 0.0012821357424548374,
+      "utilizacion": 0.10120446141294019
+    }
+  },
+  "cotas": {
+    "Árbol de J2": {
+      "sigma_MPa": 210.5621595228141,
+      "fluencia_MPa": 750.0,
+      "flexion_MPa": 66.48395819616366,
+      "corte_MPa": 115.3491891684864
+    },
+    "Árbol de J3": {
+      "sigma_MPa": 158.1781828935346,
+      "fluencia_MPa": 750.0,
+      "flexion_MPa": 66.48395819616366,
+      "corte_MPa": 82.86579681644139
+    },
+    "Árbol de J5": {
+      "sigma_MPa": 203.51478469294034,
+      "fluencia_MPa": 750.0,
+      "flexion_MPa": 70.99583701443268,
+      "corte_MPa": 110.11790456178319
+    },
+    "Eje del freno de oruga": {
+      "sigma_MPa": 127.02617750518087,
+      "fluencia_MPa": 750.0
+    },
+    "Perfil de estabilizador": {
+      "sigma_MPa": 179.2332268370607,
+      "fluencia_MPa": 750.0
+    },
+    "Perno M6 de estabilizador": {
+      "sigma_MPa": 108.79701183179692,
+      "fluencia_MPa": 640.0
+    },
+    "Pasador de estabilizador": {
+      "sigma_MPa": 58.578695138565415,
+      "fluencia_MPa": 640.0
+    },
+    "Raíz de mordaza en impacto": {
+      "sigma_MPa": 233.03744473476954,
+      "fluencia_MPa": 725
+    }
+  },
+  "residuo_vertical_N": 4.008439731251201e-05
+}

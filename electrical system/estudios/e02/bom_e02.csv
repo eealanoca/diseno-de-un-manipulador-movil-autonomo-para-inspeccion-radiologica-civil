@@ -1,0 +1,28 @@
+id,modelo,fuente
+B1,Lithium Werks ANR26650M1B 300832-001,https://lithiumwerks.com/products/lithium-ion-26650-cells/
+BMS,"JBD SP14S004 40 A, LFP 8S",https://www.jbd-bms.com/products/sp14s004
+F1,Blue Sea Systems 5175 y portafusible 5191,https://www.bluesea.com/products/5175/MRBF_Terminal_Fuse_-_30A
+K1,Omron G9KB-1A DC24,https://components.omron.com/us-en/ds_related_pdf/K340-E1.pdf
+RP1,Vishay Dale RH025 47 ohm 1 %,https://www.vishay.com/docs/30201/rhnh.pdf
+F2/F3,Littelfuse MINI 997 y FHM 0FHM0001SXJ,https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/997
+U1,Cincon CHB500W-24S24N,https://www.cincon.com/productdownload/Datasheet-CHB500W-series.pdf
+U2,Mean Well DDR-30G-5,https://www.meanwell.com/Upload/PDF/DDR-30/DDR-30-SPEC.PDF
+U3,Raspberry Pi 5 8 GB y Active Cooler,https://www.raspberrypi.com/products/raspberry-pi-5/
+U4,PJRC Teensy 4.1,https://www.pjrc.com/store/teensy41.html
+U5,PEAK PCAN-USB opto IPEH-002022,https://www.peak-system.com/produktcd/Pdf/English/PCAN-USB_UserMan_eng.pdf
+K0,Pilz PNOZ s3 750103,https://www.pilz.com/en-INT/eshop/product/750103
+K2,Omron G9KB-1A DC24,https://components.omron.com/us-en/ds_related_pdf/K340-E1.pdf
+U6,Pololu G2 24v13 2992,https://www.pololu.com/product/2992
+U7,Pololu G2 24v13 2992 × 5,https://www.pololu.com/product/2992
+X1,Anderson SB50 992G1 gris con contactos por calibre,https://www.andersonpower.com/content/dam/app/ecommerce/product-pdfs/SB50/111923s1.pdf
+F4,Littelfuse MINI 997 3 A con FHM 0FHM0001SXJ,https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/997
+X2,WAGO 221-415 × 2 por ramal con portador 221-500,https://www.wago.com/global/installation-terminal-blocks-and-connectors/compact-splicing-connector/p/221-415
+X3,Blue Sea Systems 2300 Common BusBar 150 A,https://www.bluesea.com/products/2300/Common_150A_BusBar_-_10_Gang
+QF3,E-T-A ESX10-TB-101-DC24V-4A,https://www.e-t-a.com/fileadmin/user_upload/Ordnerstruktur/pdf-Data/Products/Elek_Ueberstromschutz/DC/2_en/D_ESX10-T_DC24V_en.pdf
+PC01,Tarjeta portadora CHB500W E02,Portadora E02 según notas de aplicación de Cincon
+Kp,"Omron G5LE-1A DC24, relé de precarga",https://components.omron.com/us-en/datasheet_pdf/K100-E1.pdf
+F5,Littelfuse 0997020.WXN MINI 997 20 A y portafusible FHM 30 A,https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/997
+F6,"Littelfuse 099707.5WXN MINI 997 7,5 A y portafusible FHM",https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/997
+S1,Hokuyo UST-10LX,https://www.hokuyo-aut.jp/dl/UST-10LX_Specification.pdf
+S2,Luxonis OAK-D Lite con IMU BMI270,https://docs.luxonis.com/hardware/products/OAK-D%20Lite
+S6,"Kromek GR1-Spectro, candidato a instrumentación gamma",https://www.kromek.com/images/news/100825NewProductLaunch.pdf

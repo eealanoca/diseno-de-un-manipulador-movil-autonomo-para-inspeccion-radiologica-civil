@@ -1,0 +1,219 @@
+{
+  "archivo_CAD": "AETHER-R07.FCStd",
+  "sha256_CAD": "6ea93ee7afc2805cb5ac1a451ff03394d874a8914dc64a250adb5edc2bd2254e",
+  "interfaz": {
+    "masa_carga_kg": 2.0,
+    "fuerza_admisible_N": 1132.9155800428528,
+    "umbral_fluencia_o_engrane_N": 3398.746740128558,
+    "pieza_limitante_fluencia_en_umbral": "flexion_mordaza_17_4PH",
+    "codigos_CAD_guias": [
+      "PI051",
+      "PI052"
+    ],
+    "guia_fluencia_MPa": 650.0,
+    "guia_flexion_MPa_por_N": 0.09040000767619655,
+    "rigidez_translacion_N_m": 3930903.1282350374,
+    "amortiguamiento_translacion_N_s_m": 616.8560794976017,
+    "rigidez_giro_Nm_rad": [
+      14151.251261646134,
+      1419.0560292928485,
+      14151.251261646134
+    ],
+    "amortiguamiento_giro_Nms_rad": [
+      1.482895429748088,
+      0.34454489046266323,
+      1.3610525115743362
+    ],
+    "brazo_par_minimo_m": 0.019,
+    "solape_minimo_exigido_mm": 2.8,
+    "solape_inicial_mm": 3.1,
+    "espesor_diente_x_mm": 22.0,
+    "espesor_diente_z_mm": 19.0,
+    "tensiones_por_unidad_de_fuerza": {
+      "flexion_guia_440C": {
+        "MPa_por_N": 0.09040000767619655,
+        "fluencia_MPa": 650.0,
+        "fuerza_fluencia_N": 7190.264876173823
+      },
+      "flexion_mordaza_17_4PH": {
+        "MPa_por_N": 0.2133139228763414,
+        "fluencia_MPa": 725.0,
+        "fuerza_fluencia_N": 3398.746740128558
+      },
+      "flexion_llave_integral": {
+        "MPa_por_N": 0.008462082487984612,
+        "fluencia_MPa": 725.0,
+        "fuerza_fluencia_N": 85676.30970620224
+      },
+      "aplastamiento_alojamiento_17_4PH": {
+        "MPa_por_N": 0.02736842105263158,
+        "fluencia_MPa": 725.0,
+        "fuerza_fluencia_N": 26490.384615384613
+      }
+    },
+    "luz_guia_mm": 35.5,
+    "inercia_guia_mm4": 490.8738521234052,
+    "E_guia_MPa": 200000.0,
+    "rigidez_guia_N_mm": 105330.96731611354,
+    "rigidez_mordaza_N_mm": 7858.328638317055,
+    "rigidez_marco_asumida_N_mm": 8500.0,
+    "fuentes": {
+      "guia": "https://uk.misumi-ec.com/files/images/products/docs/linearshafts.pdf#page=7",
+      "placa_7075": "https://online.kaiseraluminum.com/depot/PublicProductInformation/Document/1010/Kaiser_Aluminum_Sheet___Plate.pdf#page=21",
+      "acero_17_4PH": "https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Custom%20630%20%2817-4%20PH%29.pdf#page=6",
+      "acero_316L": "https://www.outokumpu.com/en/products/product-ranges/-/media/files/products/supra/outokumpu-supra-range-datasheet.pdf#page=7",
+      "bronce": "https://www.ampcometal.com/documents/Technical-Datasheet-AMPCO-18-EN.pdf#page=2",
+      "flexion": "https://engineeringlibrary.org/reference/simple-beam-bending-air-force-stress-manual",
+      "pernos": "https://ntrs.nasa.gov/citations/19900009424",
+      "norma_pernos": "https://www.iso.org/standard/60610.html"
+    },
+    "verificacion_direccional": {
+      "factor_fluencia": 3.0,
+      "marco": "TCP, ejes XYZ de la pinza. Se verifica cada lado con toda la resultante aplicada.",
+      "semiluz_mordaza_mm": 60.0,
+      "x_guia_relativo_tcp_mm": -41.5,
+      "z_guia_mm": 15.5,
+      "guia_d_mm": 10.0,
+      "apoyo_guia_interior_mm": 47.0,
+      "apoyo_guia_exterior_mm": 82.5,
+      "ancho_apoyo_guia_mm": 7.0,
+      "fluencia_apoyo_guia_MPa": 435.0,
+      "ancho_casquillo_mm": 16.0,
+      "brazo_carga_casquillo_mm": 12.0,
+      "fluencia_casquillo_MPa": 270.0,
+      "x_raiz_mordaza_mm": -30.0,
+      "ancho_raiz_mordaza_y_mm": 10.4,
+      "alto_raiz_mordaza_z_mm": 23.6,
+      "fluencia_mordaza_MPa": 725.0,
+      "factor_entalla_mordaza": 1.65,
+      "factor_modulo_torsion_mordaza": 0.2,
+      "largo_llave_mm": 22.0,
+      "alto_llave_mm": 19.0,
+      "profundidad_apoyo_llave_mm": 2.5,
+      "reserva_desgaste_mm": 0.1,
+      "fluencia_cajera_MPa": 725.0,
+      "validez_cajera": "Ambas llaves tienen solape. El momento de cabeceo My y las fuerzas se atribuyen por entero a una llave. Mx y Mz se transmiten con un par de reacciones opuestas entre llaves; requiere mantener los dos encastres."
+    }
+  },
+  "contactos": {
+    "izquierda": {
+      "marco": "Brida",
+      "objetos": [
+        "PI071"
+      ],
+      "centro_m": [
+        0.07652500000000001,
+        -0.06190000000000003,
+        0.0
+      ],
+      "dimensiones_m": [
+        0.07095,
+        0.0206,
+        0.045899999999999996
+      ]
+    },
+    "derecha": {
+      "marco": "Brida",
+      "objetos": [
+        "PI072"
+      ],
+      "centro_m": [
+        0.07652500000000001,
+        0.06190000000000003,
+        0.0
+      ],
+      "dimensiones_m": [
+        0.07095,
+        0.0206,
+        0.045899999999999996
+      ]
+    },
+    "portacarga": {
+      "marco": "Carga",
+      "objetos": [
+        "Pieza",
+        "PC01"
+      ],
+      "centro_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensiones_m": [
+        0.06,
+        0.12,
+        0.08
+      ]
+    }
+  },
+  "mesas": {
+    "recogida": {
+      "centro_m": [
+        0.9099999999999743,
+        -0.25000000000010275,
+        0.375
+      ],
+      "dimensiones_m": [
+        1.0000000000001552,
+        1.5000000000001037,
+        0.75
+      ]
+    },
+    "entrega": {
+      "centro_m": [
+        0.9100000000000259,
+        0.24999999999989597,
+        0.375
+      ],
+      "dimensiones_m": [
+        1.0000000000001554,
+        1.5000000000001035,
+        0.75
+      ]
+    }
+  },
+  "asiento": {
+    "centro_plano_m": [
+      -0.030199999999999998,
+      0.0,
+      0.0
+    ],
+    "semilados_z_y_m": [
+      0.04,
+      0.04
+    ],
+    "puntos_carga_m": [
+      [
+        -0.03,
+        -0.029,
+        -0.031
+      ],
+      [
+        -0.03,
+        -0.029,
+        0.031
+      ],
+      [
+        -0.03,
+        0.029,
+        -0.031
+      ],
+      [
+        -0.03,
+        0.029,
+        0.031
+      ]
+    ],
+    "rigidez_por_punto_N_m": 1000000.0,
+    "amortiguamiento_por_punto_N_s_m": 110.0,
+    "fuerza_admisible_N": 2149.135802469136,
+    "fuerza_admisible_por_punto_N": 1074.567901234568,
+    "umbral_fluencia_N": 6447.407407407408,
+    "carrera_elastica_max_m": 0.001,
+    "area_anillo_mm2": 85.10574498574748,
+    "modulo_respaldo_mm3": 170.66666666666666,
+    "sigma_respaldo_MPa_por_N": 0.052734375,
+    "sigma_nervio_MPa_por_N": 0.09585789529109037,
+    "asiento_alcance": "Flexión nominal del nervio y del respaldo y compresión del aro. El par en la brida AK40 se comprueba por separado."
+  }
+}

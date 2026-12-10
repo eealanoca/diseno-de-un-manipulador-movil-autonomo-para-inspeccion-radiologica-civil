@@ -1,0 +1,82 @@
+[
+  {
+    "caso": "primario_sobrecarga",
+    "inicio_falla_s": 0.1,
+    "proteccion": "BMS",
+    "retardo_s": 0.1,
+    "pico_A": 62.337662337662344,
+    "I2t_A2s": 387.62691853629815,
+    "I_residual_A": 2.8799987040005833E-5,
+    "corriente_max_convertidor_A": 100000
+  },
+  {
+    "caso": "primario_corto",
+    "inicio_falla_s": 0.005,
+    "proteccion": "BMS",
+    "retardo_s": 0.00029999999999999992,
+    "pico_A": 252.63157894736847,
+    "I2t_A2s": 18.508587257625756,
+    "I_residual_A": 2.87999970624003E-5,
+    "corriente_max_convertidor_A": 100000
+  },
+  {
+    "caso": "primario_corto_bms_fallado",
+    "inicio_falla_s": 0.005,
+    "proteccion": "fusible",
+    "retardo_s": 0.062400000000000004,
+    "pico_A": 252.63157894736847,
+    "I2t_A2s": 3980.9418282550641,
+    "I_residual_A": 2.87999970624003E-5,
+    "corriente_max_convertidor_A": 100000
+  },
+  {
+    "caso": "rama_sobrecarga",
+    "inicio_falla_s": 0.1,
+    "proteccion": "fusible",
+    "retardo_s": 0.8475,
+    "pico_A": 10.08403361344538,
+    "I2t_A2s": 86.154932563765016,
+    "I_residual_A": 2.3999943168134578E-5,
+    "corriente_max_convertidor_A": 26.25
+  },
+  {
+    "caso": "rama_corto",
+    "inicio_falla_s": 0.1,
+    "proteccion": "hiccup sin apertura",
+    "retardo_s": null,
+    "pico_A": 26.250000000000004,
+    "I2t_A2s": 82.89421875,
+    "I_residual_A": 26.25,
+    "corriente_max_convertidor_A": 26.25
+  },
+  {
+    "caso": "rama_corto_limite_bajo",
+    "inicio_falla_s": 0.1,
+    "proteccion": "hiccup sin apertura",
+    "retardo_s": null,
+    "pico_A": 23.100000000000005,
+    "I2t_A2s": 85.511002499999947,
+    "I_residual_A": 0,
+    "corriente_max_convertidor_A": 23.1
+  },
+  {
+    "caso": "rama_corto_selectivo_rapido",
+    "inicio_falla_s": 0.1,
+    "proteccion": "QF3",
+    "retardo_s": 0.1,
+    "pico_A": 7.2000000000000011,
+    "I2t_A2s": 5.171040001872095,
+    "I_residual_A": 2.3999998800000059E-5,
+    "corriente_max_convertidor_A": 7.2
+  },
+  {
+    "caso": "rama_corto_selectivo_lento",
+    "inicio_falla_s": 0.1,
+    "proteccion": "QF3",
+    "retardo_s": 3,
+    "pico_A": 7.2000000000000011,
+    "I2t_A2s": 155.5070400002021,
+    "I_residual_A": 2.3999998800000062E-5,
+    "corriente_max_convertidor_A": 7.2
+  }
+]

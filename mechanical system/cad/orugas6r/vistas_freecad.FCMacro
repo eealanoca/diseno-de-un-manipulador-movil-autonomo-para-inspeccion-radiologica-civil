@@ -1,0 +1,73 @@
+"""Presentación nativa, vistas de agarre y acceso de servicio de AETHER R02."""
+
+import json
+import os
+import sys
+
+from PySide import QtCore, QtWidgets
+
+salida=os.environ["AETHER_R02_SALIDA"]
+sys.path.insert(0,os.environ["AETHER_R02_RAIZ"]+"/cad/orugas6r")
+from geometria import CONFIG, postura_mesa
+
+doc=App.openDocument(salida+"/AETHER-R02.FCStd")
+for objeto in doc.Objects:
+    if objeto.TypeId=="App::Part":
+        objeto.ViewObject.Visibility=not objeto.Name.startswith("Espacios")
+for objeto in doc.Objects:
+    if "Codigo" in objeto.PropertiesList:
+        objeto.ViewObject.ShapeColor=tuple(objeto.ColorCAD[:3])
+        objeto.ViewObject.LineColor=(0.13,0.15,0.16)
+        objeto.ViewObject.Visibility=True
+    elif objeto.Name.startswith("RV"):
+        objeto.ViewObject.Visibility=False
+        objeto.ViewObject.ShapeColor=(0.9,0.58,0.15)
+        objeto.ViewObject.Transparency=78
+doc.Espacios.ViewObject.Visibility=False
+vista=Gui.activeDocument().activeView()
+vista.setCameraType("Orthographic")
+
+
+def capturar(nombre,modo="iso",ancho=1350,alto=1160):
+    if modo=="iso":
+        vista.viewIsometric()
+    elif modo=="planta":
+        vista.viewTop()
+    else:
+        vista.viewRight()
+    Gui.updateGui()
+    vista.fitAll()
+    vista.redraw()
+    Gui.updateGui()
+    vista.fitAll()
+    vista.saveImage(salida+"/"+nombre+".png",ancho,alto,"White")
+
+
+def mover(angulos):
+    for i,angle in enumerate(angulos,2):
+        doc.Parametros.set("B"+str(i),f"{angle:.10f}")
+    doc.recompute()
+
+
+mover(postura_mesa(780))
+capturar("R02-agarre")
+mover(CONFIG["estiba_deg"])
+capturar("R02-estiba")
+doc.save()
+for nombre in ("TA01","TA03","CH08","CH091","CH092","EQ13","EQ14","EQ10","EQ111","EQ112"):
+    doc.getObject(nombre).ViewObject.Visibility=False
+doc.Giro.ViewObject.Visibility=False
+capturar("R02-compartimentos","planta",1370,1030)
+doc.saveAs(salida+"/AETHER-R02-servicio.FCStd")
+doc.Casco.ViewObject.Visibility=False
+doc.Equipos.ViewObject.Visibility=False
+doc.OrugaD.ViewObject.Visibility=False
+for nombre in ("TG12I","TG13I1","TG13I2","TG06I2","TG07I2"):
+    doc.getObject(nombre).ViewObject.Visibility=False
+capturar("R02-oruga","iso",1450,820)
+
+marca=os.environ.get("AETHER_R02_MARCA")
+if marca:
+    with open(marca,"w",encoding="utf-8") as f:
+        f.write("Presentación, cinco juntas subordinadas más giro y secciones guardadas.\n")
+    QtCore.QTimer.singleShot(300,QtWidgets.QApplication.instance().quit)

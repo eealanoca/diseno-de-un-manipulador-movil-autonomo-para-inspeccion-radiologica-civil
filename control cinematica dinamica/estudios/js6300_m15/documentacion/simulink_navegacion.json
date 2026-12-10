@@ -1,0 +1,77 @@
+{
+  "modelo": "aether_js6300_lazo_cerrado",
+  "paso_s": 0.2,
+  "solucionador": "FixedStepDiscrete",
+  "bloques": [
+    {
+      "nombre": "Recepción y publicación ROS 2",
+      "tipo": "M-S-Function"
+    },
+    {
+      "nombre": "Percepción RGB",
+      "tipo": "SubSystem"
+    },
+    {
+      "nombre": "Supervisor y control",
+      "tipo": "SubSystem"
+    },
+    {
+      "nombre": "Ruta JS6300",
+      "tipo": "Constant"
+    },
+    {
+      "nombre": "Horizonte y llegada",
+      "tipo": "Constant"
+    },
+    {
+      "nombre": "Registro",
+      "tipo": "ToWorkspace"
+    },
+    {
+      "nombre": "Confirmar envío",
+      "tipo": "UnitDelay"
+    },
+    {
+      "nombre": "Fin de misión",
+      "tipo": "Stop"
+    }
+  ],
+  "conexiones": [
+    {
+      "origen": "Recepción y publicación ROS 2/1",
+      "destino": "Supervisor y control/1"
+    },
+    {
+      "origen": "Recepción y publicación ROS 2/2",
+      "destino": "Percepción RGB/1"
+    },
+    {
+      "origen": "Percepción RGB/1",
+      "destino": "Supervisor y control/2"
+    },
+    {
+      "origen": "Ruta JS6300/1",
+      "destino": "Supervisor y control/3"
+    },
+    {
+      "origen": "Horizonte y llegada/1",
+      "destino": "Supervisor y control/4"
+    },
+    {
+      "origen": "Supervisor y control/1",
+      "destino": "Registro/1"
+    },
+    {
+      "origen": "Supervisor y control/1",
+      "destino": "Recepción y publicación ROS 2/1"
+    },
+    {
+      "origen": "Supervisor y control/2",
+      "destino": "Confirmar envío/1"
+    },
+    {
+      "origen": "Confirmar envío/1",
+      "destino": "Fin de misión/1"
+    }
+  ]
+}

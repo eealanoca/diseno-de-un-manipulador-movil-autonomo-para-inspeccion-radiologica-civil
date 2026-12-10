@@ -1,0 +1,66 @@
+{
+  "registro_ros": "control cinematica dinamica/estudios/js6300_m16/nominal/registro_ros_m16.csv",
+  "matlab": "2025b",
+  "solucionador": "FixedStepDiscrete",
+  "periodo_s": 0.2,
+  "primer_sello_ros_s": 0.4,
+  "ultimo_sello_ros_s": 126.2,
+  "muestras": 630,
+  "canales": [
+    "dosimetro",
+    "computadora",
+    "convertidor",
+    "lidar",
+    "camara",
+    "supervisor",
+    "logica_5V",
+    "adaptador_can",
+    "driver_pinza"
+  ],
+  "dosis_anterior_mision_Gy": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "final_simulink_Gy": [
+    3.8283255135453178,
+    3.8958009565879226,
+    3.8387753606176682,
+    3.8148056485944233,
+    3.7837366119456797,
+    3.8481074221318705,
+    3.7673011479377454,
+    3.7696487754385077,
+    3.8286412589365395
+  ],
+  "final_ros_Gy": [
+    3.8283255135453178,
+    3.8958009565879226,
+    3.8387753606176682,
+    3.8148056485944233,
+    3.7837366119456797,
+    3.8481074221318705,
+    3.7673011479377454,
+    3.7696487754385077,
+    3.8286412589365395
+  ],
+  "error_maximo_por_canal_Gy": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "error_maximo_Gy": 0,
+  "tolerancia_Gy": 1E-10
+}

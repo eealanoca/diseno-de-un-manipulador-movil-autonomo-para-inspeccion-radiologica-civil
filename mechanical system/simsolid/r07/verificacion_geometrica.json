@@ -1,0 +1,60 @@
+{
+  "esquema": "STEP AP214",
+  "t_s": 0.0860212358427545,
+  "q_deg": [
+    0.007628324562512436,
+    82.80566907453205,
+    -75.52292445389625,
+    -0.024352517824580637,
+    -101.16767095490053,
+    0.0020346324244710804
+  ],
+  "sha256_cad_maestro": "6ea93ee7afc2805cb5ac1a451ff03394d874a8914dc64a250adb5edc2bd2254e",
+  "sha256_bom": "de489ecf8aeca06cf67b369182823416c6a79eed08434f1d32132d40b4969f50",
+  "sha256_step": "e2905031facca0ac6d2c3102639f54f5b47a42f467ddfd78a88a5d062d4ed0d1",
+  "sha256_fcstd_copia": "af50b9b227cd51f22eb6b3b99783eaeb53ab1afe4f34b7076f64c71516bf7880",
+  "error_TCP_mm": 6.945368907926315e-13,
+  "fuente": {
+    "posiciones": 979,
+    "solidos": 992,
+    "pares_evaluados": 2517,
+    "solapes": []
+  },
+  "paso_reimportado": {
+    "posiciones": 979,
+    "solidos": 992,
+    "pares_evaluados": 2517,
+    "solapes": [],
+    "max_error_volumen_mm3": 0.2807453543537122,
+    "max_error_centro_mm": 0.0005436344489537977,
+    "max_error_limite_mm": 5.99377153776004e-06
+  },
+  "BOP_local": [
+    "CH01",
+    "CH03D",
+    "CH03I",
+    "CH11",
+    "SU04",
+    "AR20",
+    "AR22",
+    "AR23",
+    "PI01",
+    "PI09",
+    "AB5CI",
+    "AB5CE"
+  ],
+  "correcciones": [
+    {
+      "id": "EQ111",
+      "cuerpo_recortado": 6,
+      "cuerpo_referencia": 7,
+      "volumen_retirado_mm3": 34.93805509807607,
+      "cambio_envolvente_mm": 0.0,
+      "solidos": 13,
+      "masa_nominal_kg": 0.061
+    }
+  ],
+  "umbral_solape_mm3": 1e-06,
+  "tolerancia_cajas_mm": 1e-07,
+  "tiempo_s": 227.89484731199627
+}

@@ -1,0 +1,10 @@
+id,referencia,tipo,destino,borne_o_tema
+S1,Hokuyo UST-10LX,LaserScan,U3 Eth0,/scan
+S2,Luxonis OAK-D Lite con BMI270,Depth+Imu,U3 USB3,/oak/stereo/image_raw /oak/imu/data
+S3,CubeMars encoders de salida,JointState,U5 PCAN,/aether/orugas/feedback /aether/brazo/feedback
+S4,Contacto seco con guiado de manipulación,Bool,U4 pines 4 A 11,estiba pestillo base_quieta apoyo par_sosten frenos retirado
+S5,PNOZ s3 estado cableado,Bool,U4 pin 2,/aether/cadena_io
+S6,Kromek GR1-Spectro candidato reporte USB,telemetría gamma,U3 USB de servicio,espectro y tasa exigen SDK y calibración
+U5,PEAK PCAN-USB opto,CAN clásico,AK seis juntas y dos orugas,CANH DB9 7; CANL DB9 2; CANGND DB9 3
+U4,PJRC Teensy 4.1,USB CDC,U3,"S/T/A/D y E02, contactos y PWM"
+U2,DDR-30G-5,CC/CC,U3,J8 2+4 +5.1 V; J8 6+9 retorno

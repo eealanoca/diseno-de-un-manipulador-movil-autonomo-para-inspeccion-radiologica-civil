@@ -1,0 +1,4 @@
+frame_id: lidar_link
+dimensiones: 151 x 19
+formato: PointCloud2 (x,y,z FLOAT32)
+nubes_recibidas: 657

@@ -1,0 +1,8 @@
+Comienza Simscape con 1039 muestras de referencia.
+{Error using assert
+Cotejo articular falló.
+
+Error in simular_brazo_m26 (line 60)
+assert(all(isfinite(par),'all') && max(error)<1e-3, 'Cotejo articular falló.');
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

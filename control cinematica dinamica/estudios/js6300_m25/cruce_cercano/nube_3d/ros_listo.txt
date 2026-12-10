@@ -1,0 +1,1 @@
+PointCloud2: puente Gazebo–ROS 2 descubierto

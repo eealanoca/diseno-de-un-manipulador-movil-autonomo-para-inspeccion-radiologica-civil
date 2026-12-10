@@ -1,0 +1,2 @@
+[INFO] [1796515929.560611435] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/aether/m15/scan/points (gz.msgs.PointCloudPacked) -> /aether/m15/scan/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[INFO] [1796515950.061692437] [rclcpp]: signal_handler(SIGINT/SIGTERM)

@@ -1,0 +1,21 @@
+{
+  "version": "25.2.0.2998904 (R2025b)",
+  "modelo": "aether_brazo_lazo_cerrado.slx",
+  "periodo_s": 0.02,
+  "retraso_referencia_s": 0.02,
+  "masa_TCP_kg": 2,
+  "referencias_recibidas": 1176,
+  "ultimo_sello_s": 23.5,
+  "tiempo_final_simulado_s": 23.52,
+  "terminado": true,
+  "proteccion": false,
+  "muestras_pinza": 413,
+  "pares_maximos_Nm": [
+    2.8842145356624975,
+    27.185832895260635,
+    28.345442896651846,
+    0.38743507039083264,
+    0.65528627741295453,
+    0.017605009611893596
+  ]
+}

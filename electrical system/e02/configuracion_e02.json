@@ -1,0 +1,340 @@
+{
+  "revision": "AETHER-M07-R07-E02",
+  "convertidor": {
+    "id": "U1",
+    "modelo": "Cincon CHB500W-24S24N",
+    "entrada_V": [
+      9.5,
+      40
+    ],
+    "salida_V": 24,
+    "potencia_nominal_W": 500,
+    "potencia_operacion_W": 402,
+    "eficiencia_diseno": 0.9,
+    "masa_kg": 0.12,
+    "dimensiones_mm": [
+      61,
+      57.9,
+      12.7
+    ],
+    "ilim_multiplicadores": [
+      1.1,
+      1.25,
+      1.4
+    ],
+    "fuente": "https://www.cincon.com/productdownload/Datasheet-CHB500W-series.pdf",
+    "fuente_aplicacion": "https://www.cincon.com/productdownload/CHB500W-series-application-note.pdf",
+    "corriente_salida_A": 21,
+    "presupuesto_auxiliar_W": {
+      "pi_y_usb": 29.411764705882355,
+      "lidar": 3.6,
+      "rele_seguridad": 2.5,
+      "bobinas_contactores": 6,
+      "rele_precarga": 0.4
+    }
+  },
+  "componentes": [
+    {
+      "id": "U2",
+      "modelo": "Mean Well DDR-30G-5",
+      "funcion": "5,1 V y 6 A para lógica",
+      "dimensiones_mm": [
+        54.5,
+        35,
+        90
+      ],
+      "masa_kg": 0.19,
+      "fuente": "https://www.meanwell.com/Upload/PDF/DDR-30/DDR-30-SPEC.PDF"
+    },
+    {
+      "id": "U3",
+      "modelo": "Raspberry Pi 5 8 GB y Active Cooler",
+      "funcion": "Ubuntu 24.04 arm64, ROS 2 Jazzy, LiDAR, visión, planificación",
+      "dimensiones_mm": [
+        56,
+        85,
+        30
+      ],
+      "masa_kg": 0.09,
+      "fuente": "https://www.raspberrypi.com/products/raspberry-pi-5/"
+    },
+    {
+      "id": "U4",
+      "modelo": "PJRC Teensy 4.1",
+      "funcion": "E/S de frenos, pinza y contacto de permiso cableado",
+      "dimensiones_mm": [
+        60.96,
+        17.78,
+        11
+      ],
+      "masa_kg": 0.015,
+      "fuente": "https://www.pjrc.com/store/teensy41.html"
+    },
+    {
+      "id": "U5",
+      "modelo": "PEAK PCAN-USB opto IPEH-002022",
+      "funcion": "USB aislado a CAN clásico 1 Mbit/s",
+      "dimensiones_mm": [
+        43,
+        75,
+        22
+      ],
+      "masa_kg": 0.084,
+      "fuente": "https://www.peak-system.com/produktcd/Pdf/English/PCAN-USB_UserMan_eng.pdf"
+    },
+    {
+      "id": "K0",
+      "modelo": "Pilz PNOZ s3 750103",
+      "funcion": "Paro de dos canales y rearme manual",
+      "dimensiones_mm": [
+        100,
+        17.5,
+        120
+      ],
+      "masa_kg": 0.18,
+      "fuente": "https://www.pilz.com/en-INT/eshop/product/750103"
+    },
+    {
+      "id": "K2",
+      "modelo": "Omron G9KB-1A DC24",
+      "funcion": "Apertura separada del ramal de liberación de frenos",
+      "dimensiones_mm": [
+        50.5,
+        37,
+        50.5
+      ],
+      "masa_kg": 0.13,
+      "fuente": "https://components.omron.com/us-en/ds_related_pdf/K340-E1.pdf"
+    },
+    {
+      "id": "U6",
+      "modelo": "Pololu G2 24v13 2992",
+      "funcion": "Puente H para motor Pololu 5703 de pinza",
+      "dimensiones_mm": [
+        33.1,
+        20.4,
+        12
+      ],
+      "masa_kg": 0.01,
+      "fuente": "https://www.pololu.com/product/2992"
+    },
+    {
+      "id": "U7",
+      "modelo": "Pololu G2 24v13 2992 × 5",
+      "funcion": "Liberación de frenos; tres canales con PWM y dos canales 24 V",
+      "dimensiones_mm": [
+        67,
+        43,
+        27
+      ],
+      "masa_kg": 0.057,
+      "fuente": "https://www.pololu.com/product/2992"
+    },
+    {
+      "id": "X1",
+      "modelo": "Anderson SB50 992G1 gris con contactos por calibre",
+      "funcion": "Desconexión de servicio de batería",
+      "dimensiones_mm": [
+        48,
+        37,
+        17
+      ],
+      "masa_kg": 0.033,
+      "fuente": "https://www.andersonpower.com/content/dam/app/ecommerce/product-pdfs/SB50/111923s1.pdf"
+    },
+    {
+      "id": "F4",
+      "modelo": "Littelfuse MINI 997 3 A con FHM 0FHM0001SXJ",
+      "funcion": "Fusible rama de pinza con límite de corriente del puente",
+      "dimensiones_mm": [
+        56,
+        18,
+        16
+      ],
+      "masa_kg": 0.025,
+      "fuente": "https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/997"
+    },
+    {
+      "id": "X2",
+      "modelo": "WAGO 221-415 × 2 por ramal con portador 221-500",
+      "funcion": "Distribución de señal y baja corriente, positivo y retorno separados",
+      "dimensiones_mm": [
+        35,
+        40,
+        24
+      ],
+      "masa_kg": 0.034,
+      "fuente": "https://www.wago.com/global/installation-terminal-blocks-and-connectors/compact-splicing-connector/p/221-415"
+    },
+    {
+      "id": "X3",
+      "modelo": "Blue Sea Systems 2300 Common BusBar 150 A",
+      "funcion": "Distribución de potencia y retorno con dos barras aisladas",
+      "dimensiones_mm": [
+        110,
+        33,
+        25
+      ],
+      "masa_kg": 0.14,
+      "fuente": "https://www.bluesea.com/products/2300/Common_150A_BusBar_-_10_Gang"
+    },
+    {
+      "id": "QF3",
+      "modelo": "E-T-A ESX10-TB-101-DC24V-4A",
+      "funcion": "Corte electrónico enclavado de la rama auxiliar",
+      "dimensiones_mm": [
+        80,
+        12.5,
+        83
+      ],
+      "masa_kg": 0.065,
+      "fuente": "https://www.e-t-a.com/fileadmin/user_upload/Ordnerstruktur/pdf-Data/Products/Elek_Ueberstromschutz/DC/2_en/D_ESX10-T_DC24V_en.pdf"
+    },
+    {
+      "id": "PC01",
+      "modelo": "Tarjeta portadora CHB500W E02",
+      "funcion": "Bornes, condensadores y sentido local; cuatro redes de potencia aisladas",
+      "dimensiones_mm": [
+        90,
+        73,
+        1.6
+      ],
+      "masa_kg": 0.035,
+      "fuente": "Portadora E02 según notas de aplicación de Cincon"
+    }
+  ],
+  "cable": {
+    "familia": "LAPP ÖLFLEX HEAT 125 SC, instalación fija",
+    "resistividad_20_ohm_mm2_m": 0.0175,
+    "alpha_K": 0.00393,
+    "t_calculo_C": 70,
+    "fuente": "https://imager.lapp.com/e/lapp/6DNXQi2UuBoGj62Oa_XLKA~~/ZN1231000EN.pdf"
+  },
+  "tramos": [
+    {
+      "id": "W01",
+      "desde": "B1+ → X1 → F1 → U1 VIN+",
+      "retorno": "U1 VIN− → X1 → BMS P−",
+      "seccion_mm2": 6,
+      "diam_mm": 5.2,
+      "corriente_A": 22.5,
+      "Iz_cota_A": 34,
+      "fuse_A": 30
+    },
+    {
+      "id": "W02",
+      "desde": "U1 +V → K1 → X3 +24M",
+      "retorno": "X3 0V24 → U1 −V",
+      "seccion_mm2": 4,
+      "diam_mm": 4.5,
+      "corriente_A": 17,
+      "Iz_cota_A": 25,
+      "fuse_A": 20
+    },
+    {
+      "id": "W03",
+      "desde": "K2 → F2 → U7",
+      "retorno": "U7 GND → X3 0V24",
+      "seccion_mm2": 2.5,
+      "diam_mm": 3.9,
+      "corriente_A": 11.35,
+      "Iz_cota_A": 18,
+      "fuse_A": 15
+    },
+    {
+      "id": "W04",
+      "desde": "+24A → F3 → U2 y LiDAR y K0",
+      "retorno": "0V24 dedicado a auxiliares",
+      "seccion_mm2": 1,
+      "diam_mm": 3,
+      "corriente_A": 3.7,
+      "Iz_cota_A": 9,
+      "fuse_A": 5
+    },
+    {
+      "id": "W05",
+      "desde": "U2 +5,1 V → U3 J8/2+4",
+      "retorno": "U3 J8/6+9 → U2 −V",
+      "seccion_mm2": 1.5,
+      "diam_mm": 3.3,
+      "corriente_A": 5,
+      "Iz_cota_A": 12,
+      "fuse_A": 7.5
+    },
+    {
+      "id": "W06",
+      "desde": "F4 → U6 → Pololu 5703",
+      "retorno": "U6 GND → X3 0V24",
+      "seccion_mm2": 0.75,
+      "diam_mm": 2.6,
+      "corriente_A": 2.7,
+      "Iz_cota_A": 7,
+      "fuse_A": 3
+    }
+  ],
+  "proteccion_sim": {
+    "e_pack_V": 28.8,
+    "r_pack_ohm": 0.09,
+    "i_bms_ol_A": 60,
+    "i_bms_sc_A": 180,
+    "t_bms_ol_s": 0.1,
+    "t_bms_sc_s": 0.0003,
+    "curva_mini": {
+      "multiplo": [
+        1.35,
+        2,
+        3.5,
+        6
+      ],
+      "min_s": [
+        0.75,
+        0.15,
+        0.08,
+        0.03
+      ],
+      "max_s": [
+        600,
+        5,
+        0.5,
+        0.1
+      ]
+    },
+    "curva_mrbf_sensibilidad": {
+      "multiplo": [
+        1.35,
+        2,
+        3.5,
+        6,
+        10
+      ],
+      "tiempo_s": [
+        100,
+        5,
+        0.65,
+        0.15,
+        0.04
+      ]
+    },
+    "datos_mini": "https://www.littelfuse.com/assetdocs/littelfuse-datasheet-997-mini58v?assetguid=f4bf5724-5a40-4a44-8f08-c52ae959a5ef",
+    "hiccup_ventana_s": 0.02,
+    "hiccup_periodo_s": 0.1,
+    "fusible_enfriamiento_s": 0.3,
+    "electronico": {
+      "nominal_A": 4,
+      "limite_A": 7.2,
+      "corte_tipico_s": 0.1,
+      "corte_sensibilidad_s": 3.0
+    }
+  },
+  "nav": {
+    "radio_m": 0.05753207899349695,
+    "via_m": 0.348,
+    "dt_s": 0.02,
+    "lim_v_m_s": 0.45,
+    "lim_w_rad_s": 0.55,
+    "edad_lidar_s": 0.25,
+    "edad_camara_s": 0.35,
+    "edad_imu_s": 0.15,
+    "edad_orugas_s": 0.1
+  }
+}

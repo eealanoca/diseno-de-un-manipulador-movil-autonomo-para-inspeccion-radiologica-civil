@@ -1,0 +1,30 @@
+\begingroup
+\definecolor{drlPlotAzul}{HTML}{267180}
+\definecolor{drlPlotCobre}{HTML}{A3501F}
+\definecolor{drlPlotGris}{HTML}{87929C}
+\begin{tikzpicture}
+\begin{axis}[
+  xbar,width=.87\linewidth,height=69mm,bar width=5.5mm,
+  xmin=0,xmax=20,xtick={0,5,10,15,20},ymin=-.55,ymax=5.55,
+  y dir=reverse,ytick={0,...,5},yticklabels={$+X$,$-X$,$+Y$,$-Y$,$+Z$,$-Z$},
+  xlabel={Valor Q de la red activa},axis x line=bottom,axis y line=left,
+  tick align=outside,xmajorgrids=true,grid style={line width=.23pt,black!15},
+  legend columns=3,legend style={at={(.5,1.02)},anchor=south,draw=none,column sep=8pt},
+  nodes near coords={\pgfmathprintnumber[fixed zerofill,precision=2,use comma]{\pgfplotspointmeta}},
+  every node near coord/.append style={anchor=west,font=\normalfont},
+  point meta=x]
+  \addplot[fill=drlPlotGris!55,draw=drlPlotGris,bar shift=0pt]
+    table[col sep=comma,y=i,x expr={\thisrow{permiso}==0 ? \thisrow{q} : nan}]
+    {literatura/drl_m26/datos/decision_brazo.csv};
+  \addlegendentry{Vetada}
+  \addplot[fill=drlPlotAzul!65,draw=drlPlotAzul,bar shift=0pt]
+    table[col sep=comma,y=i,x expr={(\thisrow{permiso}==1)*(\thisrow{elegida}==0) ? \thisrow{q} : nan}]
+    {literatura/drl_m26/datos/decision_brazo.csv};
+  \addlegendentry{Admisible}
+  \addplot[fill=drlPlotCobre!80,draw=drlPlotCobre,bar shift=0pt]
+    table[col sep=comma,y=i,x expr={\thisrow{elegida}==1 ? \thisrow{q} : nan}]
+    {literatura/drl_m26/datos/decision_brazo.csv};
+  \addlegendentry{Elegida}
+\end{axis}
+\end{tikzpicture}
+\endgroup

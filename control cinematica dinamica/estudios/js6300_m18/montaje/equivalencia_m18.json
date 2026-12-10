@@ -1,0 +1,18 @@
+{
+  "sha256_sdf_fisico_m17": "52d394b57c3709376ddd79d2f2c72f7683de78886c1eda2970c757e19a3f3fe5",
+  "sha256_cad_m18": "3aa70d78142a101f392f78f00c2d3a0c378bba103496c3f9fa48911f01cde71e",
+  "equivalentes_masa_inercia_colisiones_sensores": true,
+  "masa_adicional_kg": null,
+  "enlaces_urdf": {
+    "DM61": "cable_salida_sthf_r_link",
+    "DM62": "fischer_se104_envolvente_link",
+    "DM63": "adaptador_em78466_reserva_link",
+    "DM64": "cable_sonda_reserva_link"
+  },
+  "percepcion": {
+    "lidar_x_min_m": 0.236,
+    "camara_x_min_m": 0.2913086679221002,
+    "mallas_m18_max_x_m": 0.020460184663534164,
+    "sin_ocultar_sensores_frontales": true
+  }
+}

@@ -1,0 +1,698 @@
+{
+  "revision": "AETHER-M07-R07-E01",
+  "sha256_cad": "2e72a25a6dc633afaa6079dbcce9b66608a144f814303d70aa5c8d5468644f9d",
+  "sha256_urdf": "1dab9a8ffe71a75e6fb4a780c8b7ed689a817c5653fab7b33e113a883008f734",
+  "sha256_origen": "6ea93ee7afc2805cb5ac1a451ff03394d874a8914dc64a250adb5edc2bd2254e",
+  "base": {
+    "masa": 26.007098863081975,
+    "com": [
+      -0.018948504046967244,
+      0.00046507453361836277,
+      0.10408279612887775
+    ],
+    "inercia": [
+      [
+        0.6748125639960715,
+        0.00010502718479370471,
+        -0.0686610935180641
+      ],
+      [
+        0.00010502718479370471,
+        0.5573334955908251,
+        -0.0017829150801185272
+      ],
+      [
+        -0.0686610935180641,
+        -0.0017829150801185272,
+        0.9443539783397968
+      ]
+    ]
+  },
+  "base_original": {
+    "masa": 26.139098863081973,
+    "com": [
+      -0.019261593473899125,
+      -7.394174663822396e-05,
+      0.10340646958360299
+    ],
+    "inercia": [
+      [
+        0.6754612419222844,
+        -0.00010350959381416917,
+        -0.06932417666768058
+      ],
+      [
+        -0.00010350959381416917,
+        0.558154025301987,
+        -0.0025903997998624416
+      ],
+      [
+        -0.06932417666768058,
+        -0.0025903997998624416,
+        0.9454707697393183
+      ]
+    ]
+  },
+  "pares_comprobados": 26,
+  "solapes_mm3": [],
+  "componentes": [
+    {
+      "id": "BM01",
+      "referencia": "JBD SP14S004 40 A, LFP 8S",
+      "masa_kg": 0.068,
+      "origen_mm": [
+        -53.0,
+        -31.5,
+        62.0
+      ],
+      "dimensiones_mm": [
+        14.0,
+        63.0,
+        52.0
+      ],
+      "fuente": "https://www.jbd-bms.com/products/sp14s004"
+    },
+    {
+      "id": "BM02",
+      "referencia": "Guía aislante del BMS",
+      "masa_kg": 0.006,
+      "origen_mm": [
+        -39.0,
+        -33.0,
+        61.0
+      ],
+      "dimensiones_mm": [
+        0.25,
+        66.0,
+        54.0
+      ],
+      "fuente": "Montaje de la tarjeta"
+    },
+    {
+      "id": "BP11",
+      "referencia": "Pletina de pareja en paralelo",
+      "masa_kg": 0.003,
+      "origen_mm": [
+        -156.6,
+        -44.8,
+        121.65
+      ],
+      "dimensiones_mm": [
+        8.0,
+        35.2,
+        0.5
+      ],
+      "fuente": "Resguardo de terminales a cualificar"
+    },
+    {
+      "id": "BP12",
+      "referencia": "Pletina de pareja en paralelo",
+      "masa_kg": 0.003,
+      "origen_mm": [
+        -156.6,
+        9.6,
+        121.65
+      ],
+      "dimensiones_mm": [
+        8.0,
+        35.2,
+        0.5
+      ],
+      "fuente": "Resguardo de terminales a cualificar"
+    },
+    {
+      "id": "BP21",
+      "referencia": "Pletina de pareja en paralelo",
+      "masa_kg": 0.003,
+      "origen_mm": [
+        -129.39999999999998,
+        -44.8,
+        121.65
+      ],
+      "dimensiones_mm": [
+        8.0,
+        35.2,
+        0.5
+      ],
+      "fuente": "Resguardo de terminales a cualificar"
+    },
+    {
+      "id": "BP22",
+      "referencia": "Pletina de pareja en paralelo",
+      "masa_kg": 0.003,
+      "origen_mm": [
+        -129.39999999999998,
+        9.6,
+        121.65
+      ],
+      "dimensiones_mm": [
+        8.0,
+        35.2,
+        0.5
+      ],
+      "fuente": "Resguardo de terminales a cualificar"
+    },
+    {
+      "id": "BP31",
+      "referencia": "Pletina de pareja en paralelo",
+      "masa_kg": 0.003,
+      "origen_mm": [
+        -102.2,
+        -44.8,
+        121.65
+      ],
+      "dimensiones_mm": [
+        8.0,
+        35.2,
+        0.5
+      ],
+      "fuente": "Resguardo de terminales a cualificar"
+    },
+    {
+      "id": "BP32",
+      "referencia": "Pletina de pareja en paralelo",
+      "masa_kg": 0.003,
+      "origen_mm": [
+        -102.2,
+        9.6,
+        121.65
+      ],
+      "dimensiones_mm": [
+        8.0,
+        35.2,
+        0.5
+      ],
+      "fuente": "Resguardo de terminales a cualificar"
+    },
+    {
+      "id": "BP41",
+      "referencia": "Pletina de pareja en paralelo",
+      "masa_kg": 0.003,
+      "origen_mm": [
+        -75.0,
+        -44.8,
+        121.65
+      ],
+      "dimensiones_mm": [
+        8.0,
+        35.2,
+        0.5
+      ],
+      "fuente": "Resguardo de terminales a cualificar"
+    },
+    {
+      "id": "BP42",
+      "referencia": "Pletina de pareja en paralelo",
+      "masa_kg": 0.003,
+      "origen_mm": [
+        -75.0,
+        9.6,
+        121.65
+      ],
+      "dimensiones_mm": [
+        8.0,
+        35.2,
+        0.5
+      ],
+      "fuente": "Resguardo de terminales a cualificar"
+    },
+    {
+      "id": "BT90",
+      "referencia": "Cubierta aislante desmontable",
+      "masa_kg": 0.07,
+      "origen_mm": [
+        -168.2,
+        -56.0,
+        126.4
+      ],
+      "dimensiones_mm": [
+        130.7,
+        112.0,
+        1.5
+      ],
+      "fuente": "Cubierta propuesta"
+    },
+    {
+      "id": "CL11",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -165.82999999999998,
+        -54.03,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.45999999999998,
+        26.460000000000004,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL12",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -165.82999999999998,
+        -26.83,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.45999999999998,
+        26.46,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL13",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -165.82999999999998,
+        0.3699999999999992,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.45999999999998,
+        26.46,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL14",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -165.82999999999998,
+        27.569999999999997,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.45999999999998,
+        26.460000000000004,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL21",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -138.63,
+        -54.03,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.460000000000008,
+        26.460000000000004,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL22",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -138.63,
+        -26.83,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.460000000000008,
+        26.46,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL23",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -138.63,
+        0.3699999999999992,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.460000000000008,
+        26.46,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL24",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -138.63,
+        27.569999999999997,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.460000000000008,
+        26.460000000000004,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL31",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -111.43,
+        -54.03,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.460000000000008,
+        26.460000000000004,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL32",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -111.43,
+        -26.83,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.460000000000008,
+        26.46,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL33",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -111.43,
+        0.3699999999999992,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.460000000000008,
+        26.46,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL34",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -111.43,
+        27.569999999999997,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.460000000000008,
+        26.460000000000004,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL41",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -84.23,
+        -54.03,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.460000000000008,
+        26.460000000000004,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL42",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -84.23,
+        -26.83,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.460000000000008,
+        26.46,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL43",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -84.23,
+        0.3699999999999992,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.460000000000008,
+        26.46,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "CL44",
+      "referencia": "Lithium Werks ANR26650M1B 300832-001",
+      "masa_kg": 0.076,
+      "origen_mm": [
+        -84.23,
+        27.569999999999997,
+        56.0
+      ],
+      "dimensiones_mm": [
+        26.460000000000008,
+        26.460000000000004,
+        65.65
+      ],
+      "fuente": "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+    },
+    {
+      "id": "EQ01",
+      "referencia": "Bandeja aislada de batería 8S2P",
+      "masa_kg": 0.14199999999999985,
+      "origen_mm": [
+        -168.2,
+        -56.0,
+        54.0
+      ],
+      "dimensiones_mm": [
+        130.7,
+        112.0,
+        72.4
+      ],
+      "fuente": "Carcasa propuesta y patines R07"
+    },
+    {
+      "id": "EQ02",
+      "referencia": "Blue Sea 5191, terminal M8 y cubierta",
+      "masa_kg": 0.043,
+      "origen_mm": [
+        -70.0,
+        -112.0,
+        96.0
+      ],
+      "dimensiones_mm": [
+        61.9,
+        20.0,
+        2.5
+      ],
+      "fuente": "https://www.bluesea.com/products/5191/MRBF_Terminal_Fuse_Block"
+    },
+    {
+      "id": "EQ03",
+      "referencia": "Omron G9KB-1A DC24",
+      "masa_kg": 0.13,
+      "origen_mm": [
+        -70.0,
+        -112.0,
+        53.5
+      ],
+      "dimensiones_mm": [
+        50.5,
+        50.5,
+        37.0
+      ],
+      "fuente": "https://components.omron.com/us-en/ds_related_pdf/K340-E1.pdf"
+    },
+    {
+      "id": "EQ04",
+      "referencia": "Convertidor 24 V a auxiliares",
+      "masa_kg": 0.2,
+      "origen_mm": [
+        -66.0,
+        -89.0,
+        94.0
+      ],
+      "dimensiones_mm": [
+        51.0,
+        28.0,
+        48.0
+      ],
+      "fuente": "Placa térmica y conectores"
+    },
+    {
+      "id": "FR01",
+      "referencia": "15 A",
+      "masa_kg": 0.025,
+      "origen_mm": [
+        -69.0,
+        64.0,
+        137.0
+      ],
+      "dimensiones_mm": [
+        56.0,
+        18.0,
+        16.0
+      ],
+      "fuente": "https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/997"
+    },
+    {
+      "id": "FR02",
+      "referencia": "5 A",
+      "masa_kg": 0.025,
+      "origen_mm": [
+        -69.0,
+        88.0,
+        137.0
+      ],
+      "dimensiones_mm": [
+        56.0,
+        18.0,
+        16.0
+      ],
+      "fuente": "https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/997"
+    },
+    {
+      "id": "FU01",
+      "referencia": "Blue Sea 5175 MRBF 30 A",
+      "masa_kg": 0.03,
+      "origen_mm": [
+        -40.0,
+        -112.0,
+        98.5
+      ],
+      "dimensiones_mm": [
+        21.0,
+        20.0,
+        19.0
+      ],
+      "fuente": "https://www.bluesea.com/products/5175/MRBF_Terminal_Fuse_-_30A"
+    },
+    {
+      "id": "FU02",
+      "referencia": "Capuchón aislante 5191",
+      "masa_kg": 0.012,
+      "origen_mm": [
+        -41.0,
+        -112.0,
+        117.5
+      ],
+      "dimensiones_mm": [
+        28.0,
+        20.0,
+        25.0
+      ],
+      "fuente": "https://www.bluesea.com/products/5191/MRBF_Terminal_Fuse_Block"
+    },
+    {
+      "id": "FU03",
+      "referencia": "Apoyo aislante del fusible",
+      "masa_kg": 0.008,
+      "origen_mm": [
+        -70.0,
+        -112.0,
+        94.0
+      ],
+      "dimensiones_mm": [
+        61.9,
+        20.0,
+        2.0
+      ],
+      "fuente": "Aislamiento del borne y bandeja"
+    },
+    {
+      "id": "KP02",
+      "referencia": "Soporte de relé CC",
+      "masa_kg": 0.019,
+      "origen_mm": [
+        -70.0,
+        -112.0,
+        51.0
+      ],
+      "dimensiones_mm": [
+        50.5,
+        50.5,
+        2.5
+      ],
+      "fuente": "Reserva de soporte y terminales independientes"
+    },
+    {
+      "id": "RP01",
+      "referencia": "Vishay Dale RH025 47 ohm 1 %",
+      "masa_kg": 0.016,
+      "origen_mm": [
+        -70.0,
+        -112.0,
+        145.0
+      ],
+      "dimensiones_mm": [
+        49.23,
+        26.97,
+        13.969999999999999
+      ],
+      "fuente": "https://www.vishay.com/docs/30201/rhnh.pdf"
+    },
+    {
+      "id": "RP02",
+      "referencia": "Placa de disipación de precarga",
+      "masa_kg": 0.004,
+      "origen_mm": [
+        -70.0,
+        -112.0,
+        144.0
+      ],
+      "dimensiones_mm": [
+        50.0,
+        27.0,
+        1.0
+      ],
+      "fuente": "Soporte de aluminio a verificar térmicamente"
+    }
+  ],
+  "extraccion": {
+    "carrera_mm": 150.0,
+    "dimension_pack_mm": [
+      130.7,
+      112.0,
+      73.9
+    ],
+    "puerta_retirada": [
+      "CH08",
+      "CH091",
+      "CH092"
+    ],
+    "solapes_mm3": []
+  }
+}

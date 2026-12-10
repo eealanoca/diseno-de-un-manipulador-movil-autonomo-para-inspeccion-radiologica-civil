@@ -1,0 +1,2 @@
+[ERROR] [1796510853.799367107] [supervisor_radiologico_m17]: [Errno 2] No such file or directory: 'simulink_lazo/respuesta.csv'
+[INFO] [1796510853.821446111] [supervisor_radiologico_m17]: Fase 14 a t=49.00 s.

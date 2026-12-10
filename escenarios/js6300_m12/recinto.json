@@ -1,0 +1,1061 @@
+{
+  "revision": "M12",
+  "marco": "world",
+  "limites_m": [
+    11.7,
+    10.8
+  ],
+  "altura_m": 3.8,
+  "envolvente_m": 0.65,
+  "cajas": {
+    "muro_laberinto_antecamara_d": {
+      "xmin_ymin_xmax_ymax_m": [
+        1.5,
+        0,
+        11.7,
+        2.65
+      ],
+      "zmin_m": 0,
+      "altura_m": 3.8,
+      "material": "concreto"
+    },
+    "muro_laberinto_ala_oeste": {
+      "xmin_ymin_xmax_ymax_m": [
+        1.5,
+        2.65,
+        3.6,
+        9.45
+      ],
+      "zmin_m": 0,
+      "altura_m": 3.8,
+      "material": "concreto",
+      "chaflan_noroeste_m": 0.4
+    },
+    "muro_laberinto_ala_norte": {
+      "xmin_ymin_xmax_ymax_m": [
+        3.6,
+        8.8,
+        7.6,
+        9.45
+      ],
+      "zmin_m": 0,
+      "altura_m": 3.8,
+      "material": "concreto"
+    },
+    "bastidor_transferencia": {
+      "xmin_ymin_xmax_ymax_m": [
+        9.26,
+        6.0,
+        9.95,
+        6.6
+      ],
+      "zmin_m": 0,
+      "altura_m": 2.75,
+      "material": "acero_efectivo"
+    },
+    "barrera_modelo": {
+      "xmin_ymin_xmax_ymax_m": [
+        0,
+        0,
+        1.5,
+        0.05
+      ],
+      "zmin_m": 0,
+      "altura_m": 2.2,
+      "material": "acero_efectivo"
+    },
+    "bandeja_producto_bajo_1": {
+      "xmin_ymin_xmax_ymax_m": [
+        5.79,
+        4.25,
+        6.25,
+        6.94
+      ],
+      "zmin_m": 0.53,
+      "altura_m": 0.61,
+      "material": "acero_efectivo",
+      "voladizo": false
+    },
+    "caja_producto_bajo_1_2": {
+      "xmin_ymin_xmax_ymax_m": [
+        5.82,
+        5.04,
+        6.22,
+        5.44
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_bajo_1_3": {
+      "xmin_ymin_xmax_ymax_m": [
+        5.82,
+        5.75,
+        6.22,
+        6.15
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_bajo_1_4": {
+      "xmin_ymin_xmax_ymax_m": [
+        5.82,
+        6.46,
+        6.22,
+        6.86
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "bandeja_producto_bajo_2": {
+      "xmin_ymin_xmax_ymax_m": [
+        6.32,
+        4.25,
+        6.78,
+        6.94
+      ],
+      "zmin_m": 0.53,
+      "altura_m": 0.61,
+      "material": "acero_efectivo",
+      "voladizo": false
+    },
+    "caja_producto_bajo_2_1": {
+      "xmin_ymin_xmax_ymax_m": [
+        6.35,
+        4.33,
+        6.75,
+        4.73
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_bajo_2_2": {
+      "xmin_ymin_xmax_ymax_m": [
+        6.35,
+        5.04,
+        6.75,
+        5.44
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_bajo_2_3": {
+      "xmin_ymin_xmax_ymax_m": [
+        6.35,
+        5.75,
+        6.75,
+        6.15
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_bajo_2_4": {
+      "xmin_ymin_xmax_ymax_m": [
+        6.35,
+        6.46,
+        6.75,
+        6.86
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "bandeja_producto_bajo_3": {
+      "xmin_ymin_xmax_ymax_m": [
+        7.65,
+        4.25,
+        8.11,
+        6.94
+      ],
+      "zmin_m": 0.53,
+      "altura_m": 0.61,
+      "material": "acero_efectivo",
+      "voladizo": false
+    },
+    "caja_producto_bajo_3_1": {
+      "xmin_ymin_xmax_ymax_m": [
+        7.68,
+        4.33,
+        8.08,
+        4.73
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_bajo_3_2": {
+      "xmin_ymin_xmax_ymax_m": [
+        7.68,
+        5.04,
+        8.08,
+        5.44
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_bajo_3_3": {
+      "xmin_ymin_xmax_ymax_m": [
+        7.68,
+        5.75,
+        8.08,
+        6.15
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_bajo_3_4": {
+      "xmin_ymin_xmax_ymax_m": [
+        7.68,
+        6.46,
+        8.08,
+        6.86
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "bandeja_producto_bajo_4": {
+      "xmin_ymin_xmax_ymax_m": [
+        8.18,
+        4.25,
+        8.64,
+        6.94
+      ],
+      "zmin_m": 0.53,
+      "altura_m": 0.61,
+      "material": "acero_efectivo",
+      "voladizo": false
+    },
+    "caja_producto_bajo_4_1": {
+      "xmin_ymin_xmax_ymax_m": [
+        8.21,
+        4.33,
+        8.61,
+        4.73
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_bajo_4_2": {
+      "xmin_ymin_xmax_ymax_m": [
+        8.21,
+        5.04,
+        8.61,
+        5.44
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_bajo_4_3": {
+      "xmin_ymin_xmax_ymax_m": [
+        8.21,
+        5.75,
+        8.61,
+        6.15
+      ],
+      "zmin_m": 0.61,
+      "altura_m": 1.51,
+      "material": "fibra_equivalente",
+      "voladizo": false,
+      "solo_flujo_envolvente": true
+    },
+    "bandeja_producto_alto_1": {
+      "xmin_ymin_xmax_ymax_m": [
+        5.79,
+        4.25,
+        6.25,
+        6.94
+      ],
+      "zmin_m": 1.65,
+      "altura_m": 1.73,
+      "material": "acero_efectivo",
+      "voladizo": true
+    },
+    "caja_producto_alto_1_1": {
+      "xmin_ymin_xmax_ymax_m": [
+        5.82,
+        4.33,
+        6.22,
+        4.73
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_alto_1_2": {
+      "xmin_ymin_xmax_ymax_m": [
+        5.82,
+        5.04,
+        6.22,
+        5.44
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_alto_1_3": {
+      "xmin_ymin_xmax_ymax_m": [
+        5.82,
+        5.75,
+        6.22,
+        6.15
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_alto_1_4": {
+      "xmin_ymin_xmax_ymax_m": [
+        5.82,
+        6.46,
+        6.22,
+        6.86
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "bandeja_producto_alto_2": {
+      "xmin_ymin_xmax_ymax_m": [
+        6.32,
+        4.25,
+        6.78,
+        6.94
+      ],
+      "zmin_m": 1.65,
+      "altura_m": 1.73,
+      "material": "acero_efectivo",
+      "voladizo": true
+    },
+    "caja_producto_alto_2_1": {
+      "xmin_ymin_xmax_ymax_m": [
+        6.35,
+        4.33,
+        6.75,
+        4.73
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_alto_2_2": {
+      "xmin_ymin_xmax_ymax_m": [
+        6.35,
+        5.04,
+        6.75,
+        5.44
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_alto_2_3": {
+      "xmin_ymin_xmax_ymax_m": [
+        6.35,
+        5.75,
+        6.75,
+        6.15
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_alto_2_4": {
+      "xmin_ymin_xmax_ymax_m": [
+        6.35,
+        6.46,
+        6.75,
+        6.86
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "bandeja_producto_alto_3": {
+      "xmin_ymin_xmax_ymax_m": [
+        7.65,
+        4.25,
+        8.11,
+        6.94
+      ],
+      "zmin_m": 1.65,
+      "altura_m": 1.73,
+      "material": "acero_efectivo",
+      "voladizo": true
+    },
+    "caja_producto_alto_3_1": {
+      "xmin_ymin_xmax_ymax_m": [
+        7.68,
+        4.33,
+        8.08,
+        4.73
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_alto_3_2": {
+      "xmin_ymin_xmax_ymax_m": [
+        7.655,
+        5.04,
+        8.055,
+        5.44
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_alto_3_3": {
+      "xmin_ymin_xmax_ymax_m": [
+        7.68,
+        5.75,
+        8.08,
+        6.15
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_alto_3_4": {
+      "xmin_ymin_xmax_ymax_m": [
+        7.68,
+        6.46,
+        8.08,
+        6.86
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "bandeja_producto_alto_4": {
+      "xmin_ymin_xmax_ymax_m": [
+        8.18,
+        4.25,
+        8.64,
+        6.94
+      ],
+      "zmin_m": 1.65,
+      "altura_m": 1.73,
+      "material": "acero_efectivo",
+      "voladizo": true
+    },
+    "caja_producto_alto_4_1": {
+      "xmin_ymin_xmax_ymax_m": [
+        8.21,
+        4.33,
+        8.61,
+        4.73
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_alto_4_2": {
+      "xmin_ymin_xmax_ymax_m": [
+        8.21,
+        5.04,
+        8.61,
+        5.44
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "caja_producto_alto_4_3": {
+      "xmin_ymin_xmax_ymax_m": [
+        8.21,
+        5.75,
+        8.61,
+        6.15
+      ],
+      "zmin_m": 1.73,
+      "altura_m": 2.63,
+      "material": "fibra_equivalente",
+      "voladizo": true,
+      "solo_flujo_envolvente": true
+    },
+    "soporte_pistones_oeste": {
+      "xmin_ymin_xmax_ymax_m": [
+        5.04,
+        3.4,
+        5.72,
+        8.2
+      ],
+      "zmin_m": 0.0,
+      "altura_m": 1.56,
+      "material": "acero_efectivo"
+    },
+    "suelo_reservado_piscina": {
+      "xmin_ymin_xmax_ymax_m": [
+        5.76,
+        3.65,
+        8.86,
+        7.68
+      ],
+      "zmin_m": 0,
+      "altura_m": 1.08,
+      "material": "reserva"
+    },
+    "soporte_pistones_este_1": {
+      "xmin_ymin_xmax_ymax_m": [
+        9.26,
+        3.8,
+        9.94,
+        6.0
+      ],
+      "zmin_m": 0.0,
+      "altura_m": 1.56,
+      "material": "acero_efectivo"
+    },
+    "soporte_pistones_este_2": {
+      "xmin_ymin_xmax_ymax_m": [
+        9.26,
+        6.6,
+        9.94,
+        7.85
+      ],
+      "zmin_m": 0.0,
+      "altura_m": 1.56,
+      "material": "acero_efectivo"
+    }
+  },
+  "estaciones": {
+    "base": {
+      "pose_xy_yaw": [
+        0.75,
+        3.9,
+        1.5707963267948966
+      ]
+    },
+    "reconocimiento": {
+      "pose_xy_yaw": [
+        0.75,
+        10.1,
+        1.5707963267948966
+      ]
+    },
+    "umbral": {
+      "pose_xy_yaw": [
+        9.4,
+        10.1,
+        0.0
+      ]
+    },
+    "aproximacion": {
+      "pose_xy_yaw": [
+        10.88,
+        8.2,
+        -1.5707963267948966
+      ]
+    },
+    "inspeccion": {
+      "pose_xy_yaw": [
+        11.15,
+        6.3,
+        3.141592653589793
+      ]
+    }
+  },
+  "pieza": {
+    "id": "lastre_inerte_2kg",
+    "masa_kg": 2.0,
+    "dimensiones_m": [
+      0.08,
+      0.12,
+      0.06
+    ],
+    "tarea": "masa_fija_en_estiba",
+    "despiece": [
+      {
+        "id": "lastre",
+        "centro_m": [
+          0,
+          0,
+          0
+        ],
+        "dim_m": [
+          0.08,
+          0.12,
+          0.06
+        ],
+        "color": "#aa8752"
+      },
+      {
+        "id": "testigo_lastre",
+        "centro_m": [
+          -0.041,
+          0,
+          0
+        ],
+        "dim_m": [
+          0.003,
+          0.073,
+          0.02
+        ],
+        "color": "#526774"
+      }
+    ]
+  },
+  "variantes": {},
+  "conductos": {
+    "impulsion": {
+      "x_m": 0,
+      "y_m": [
+        3.5,
+        4.5
+      ],
+      "z_m": [
+        2.65,
+        3.4
+      ]
+    },
+    "extraccion": {
+      "x_m": 11.7,
+      "y_m": [
+        4.9,
+        5.9
+      ],
+      "z_m": [
+        2.65,
+        3.4
+      ]
+    },
+    "caudal_m3_s": 0.65
+  },
+  "tipo": "Banco JS6300 con cuatro hileras por nivel y portafuente alineado con la piscina",
+  "piscina": {
+    "huella_m": [
+      6.02,
+      3.88,
+      8.6,
+      7.5
+    ],
+    "superficie_m": -0.34,
+    "fondo_m": -5.84,
+    "espesor_visual_m": 0.08,
+    "baranda_frente": true
+  },
+  "portafuente": {
+    "elevado_m": [
+      7.215,
+      5.95,
+      1.75
+    ],
+    "sumergido_m": [
+      7.215,
+      5.95,
+      -5.02
+    ],
+    "dimensiones_m": [
+      0.16,
+      0.6,
+      0.9
+    ],
+    "orientacion_visual": "y",
+    "atascado_m": [
+      7.215,
+      5.95,
+      1.75
+    ],
+    "nominal_m": [
+      7.215,
+      5.95,
+      1.75
+    ],
+    "eje_comun_planta_m": [
+      7.215,
+      5.95
+    ]
+  },
+  "referencia": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub847_web.pdf#page=109",
+  "monorriel": {
+    "eje_xy_m": [
+      [
+        0.78,
+        -1.17
+      ],
+      [
+        0.78,
+        10.08
+      ],
+      [
+        8.7,
+        10.08
+      ],
+      [
+        8.7,
+        8.13
+      ],
+      [
+        8.73,
+        7.3
+      ]
+    ],
+    "cota_m": 3.16,
+    "radio_codos_m": 0.48,
+    "carros": [
+      {
+        "xy_m": [
+          0.78,
+          7.35
+        ],
+        "eje": "y"
+      },
+      {
+        "xy_m": [
+          6.62,
+          10.08
+        ],
+        "eje": "x"
+      },
+      {
+        "xy_m": [
+          8.73,
+          7.3
+        ],
+        "eje": "y"
+      }
+    ],
+    "anclajes_en_eje": true
+  },
+  "evento": {
+    "id": "ATASCO_M12",
+    "portafuente": "atascado",
+    "transporte": "detenido",
+    "acceso_personal": "cerrado",
+    "intervencion": "inspeccion_sin_contacto_del_transferidor",
+    "t0_s": 0
+  },
+  "paleta_campo": [
+    [
+      0.0,
+      "#172caa"
+    ],
+    [
+      0.22,
+      "#2455cb"
+    ],
+    [
+      0.41,
+      "#287bd7"
+    ],
+    [
+      0.57,
+      "#369ed0"
+    ],
+    [
+      0.69,
+      "#72bac1"
+    ],
+    [
+      0.82,
+      "#e2cc75"
+    ],
+    [
+      1.0,
+      "#ffde42"
+    ]
+  ],
+  "espesor_cubierta_m": 1.6,
+  "cotas_referencia": {
+    "cubierta_m": 1.6,
+    "profundidad_piscina_m": 5.5,
+    "cara_efectiva_portafuente_m": [
+      0.6,
+      0.9
+    ],
+    "cubierta": "OIEA Pub. 847, sec. 5.2, p. 30",
+    "piscina": "OIEA Pub. 847, sec. 3.3, p. 7",
+    "planta": "Dibujo funcional sin cotas globales, figura 2"
+  },
+  "espesor_muros_m": {
+    "oeste": 0.85,
+    "este": 2.65,
+    "norte": 2.6,
+    "sur": 0.0
+  },
+  "vista_superior": {
+    "centro_m": [
+      6.1,
+      4.95
+    ],
+    "escala_m": 19.5
+  },
+  "proporciones_laberinto": {
+    "fuente": "OIEA Pub. 847, figuras 2 y 3, página 109 del PDF",
+    "lectura": "Perímetro trazado en planta y escalón del corte A–A. Figura sin escala gráfica.",
+    "ancho_libre_oeste_m": 1.5,
+    "ancho_libre_norte_m": 1.35,
+    "espesor_muro_principal_m": 2.1,
+    "espesor_retorno_m": 0.65,
+    "escala_virtual_m_px": 0.028846153846153848,
+    "raster_origen_px": [
+      374,
+      493
+    ],
+    "cubierta_lateral_fraccion": 0.3739130434782609,
+    "corte_y_m": 5.95,
+    "trazos_referencia_px": {
+      "origen": [
+        374,
+        493
+      ],
+      "frente_ala_izquierda": [
+        331,
+        493
+      ],
+      "frente_ala_derecha": [
+        468,
+        493
+      ],
+      "avance_frontal": [
+        331,
+        555
+      ],
+      "extremo_canal": [
+        373,
+        534
+      ],
+      "chaflan": [
+        [
+          427,
+          180
+        ],
+        [
+          442,
+          165
+        ]
+      ],
+      "fila_oeste": [
+        551,
+        206,
+        575,
+        375
+      ],
+      "fila_este": [
+        695,
+        220,
+        721,
+        359
+      ],
+      "corte_aa_y": 287,
+      "guias_rodillos_salida": [
+        506,
+        503,
+        650,
+        516
+      ]
+    },
+    "equipo_trazos_px": {
+      "camara_x_corte": [
+        370,
+        713
+      ],
+      "eje_portafuente_x_corte": 523,
+      "piscina_x_corte": [
+        473,
+        581
+      ],
+      "suelo_z_corte": 1107,
+      "intradós_z_corte": 898,
+      "modulos_z_corte": [
+        977,
+        1043
+      ]
+    }
+  },
+  "cubierta_escalonada": {
+    "separacion_x_m": 1.5,
+    "espesor_lateral_m": 0.6
+  },
+  "frente_lateral": {
+    "y_puerta_m": [
+      0.15,
+      1.55
+    ],
+    "espesor_hoja_m": 0.14,
+    "altura_puerta_m": 2.35,
+    "espesor_retorno_m": 0.35,
+    "fin_retorno_y_m": 3.2
+  },
+  "rodillos_exteriores": [
+    [
+      -2.24,
+      -2.7,
+      -1.21,
+      0.06
+    ],
+    [
+      2.71,
+      -2.54,
+      3.74,
+      -0.17
+    ]
+  ],
+  "inspeccion_remota": {
+    "equipo": "bastidor_transferencia",
+    "muestra_objetivo_m": [
+      9.95,
+      6.3,
+      0.25
+    ],
+    "pausa_s": 2.0,
+    "frecuencia_lidar_hz": 10.0,
+    "retornos_minimos": 5,
+    "rango_lidar_m": [
+      0.6,
+      1.3
+    ],
+    "semicampo_camara_deg": [
+      34.0,
+      23.0
+    ],
+    "intervencion": "Inspección sin contacto del extremo del transferidor"
+  },
+  "plataforma_frontal": {
+    "limites_m": [
+      -1.2,
+      -1.8,
+      2.7,
+      0.0
+    ],
+    "canal_m": [
+      0.0,
+      -1.2,
+      1.5,
+      0.0
+    ],
+    "altura_m": 0.72
+  },
+  "transportador_interior": {
+    "sentido": "y",
+    "niveles_m": [
+      0.61,
+      1.73
+    ],
+    "soportes": {
+      "oeste": [
+        5.04,
+        3.4,
+        5.72,
+        8.2
+      ],
+      "este": [
+        9.26,
+        3.8,
+        9.94,
+        7.85
+      ]
+    },
+    "filas_producto": [
+      6.02,
+      6.55,
+      7.88,
+      8.41
+    ],
+    "centros_y_m": [
+      4.53,
+      5.24,
+      5.95,
+      6.66
+    ],
+    "paso_lateral_util_m": [
+      0.53,
+      1.33,
+      0.53
+    ],
+    "dimensiones_caja_m": [
+      0.4,
+      0.4,
+      0.9
+    ],
+    "interfaces": [
+      [
+        "bajo",
+        0,
+        0
+      ],
+      [
+        "bajo",
+        3,
+        3
+      ],
+      [
+        "alto",
+        3,
+        3
+      ]
+    ]
+  },
+  "rodillos_transversales": [
+    [
+      3.75,
+      -0.65,
+      7.95,
+      -0.3
+    ]
+  ]
+}

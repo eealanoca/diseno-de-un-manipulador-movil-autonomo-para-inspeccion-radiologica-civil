@@ -1,0 +1,15 @@
+{
+  "iteraciones": 210,
+  "celdas": 14400,
+  "caudales_m3_s": {
+    "inlet": -0.65,
+    "outlet": 0.649992988105,
+    "wall": 0.0
+  },
+  "desequilibrio_pct": 0.001078753076934656,
+  "u_max_m_s": 0.852180995453457,
+  "u_media_m_s": 0.08668001855311346,
+  "u_media_bajo_0_6_m_s": 0.0768118282855694,
+  "volumen_aire_m3": 302.206248,
+  "renovaciones_h": 7.74305632489769
+}

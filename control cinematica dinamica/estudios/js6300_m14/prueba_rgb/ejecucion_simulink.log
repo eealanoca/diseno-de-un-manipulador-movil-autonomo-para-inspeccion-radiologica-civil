@@ -1,0 +1,7 @@
+Server: (argc: 5) (argv[0]: /home/efr_al/.local/MATLAB/R2025b/toolbox/ros/bin/glnxa64/libmwros2server) started (pid: 769142)
+Current directory: "/home/efr_al/Documents/personal_projects/semestre_ii2026/mecatronica_ii/proyecto_final"
+ROS 2 lista: odometría, LiDAR y cámara.
+Primera odometría Gazebo 0.400 s.
+Primera consigna 0.400 s.
+Server: ending (pid: 769142)
+Simulink completó 33 pasos.

@@ -1,0 +1,44 @@
+{
+  "revision": "AETHER-M07-R07-E02",
+  "version": "25.2.0.2998904 (R2025b)",
+  "sha256_urdf": "67a76d8bee2085cc1f0b64f95a3605c6523b51921a97b7710776a95aed036c78",
+  "masa_carga_kg": 2,
+  "duracion_s": 37.199999999999996,
+  "error_base_pico_m": 0.0020820660387115136,
+  "error_base_final_m": 3.6853958050835911E-7,
+  "error_guinada_pico_deg": 0.0050750416898723283,
+  "error_guinada_final_deg": 1.1749100922734419E-6,
+  "error_tcp_pico_m": 0.0025916308294206946,
+  "error_tcp_final_m": 5.43306297851392E-7,
+  "error_junta_pico_deg": 0.50893300650355866,
+  "error_estiba_en_traccion_deg": 0.50893300650355866,
+  "par_orugas_pico_Nm": [
+    3.0575291813740559,
+    3.0571569048153227
+  ],
+  "par_brazo_pico_Nm": [
+    0.058520232023013992,
+    29.445059998423496,
+    24.486150654211407,
+    0.019447036730478828,
+    0.0957851571617857,
+    0.0010942308724846157
+  ],
+  "velocidad_orugas_pico_rpm": [
+    66.692986446017969,
+    66.692768889635659
+  ],
+  "potencia_bus_pico_W": 107.25003936497386,
+  "energia_bus_Wh": 0.85195324382726378,
+  "corriente_bateria_pico_A": 5.4387925071309207,
+  "tension_bateria_min_V": 21.910508674358216,
+  "muestras_traccion": 441,
+  "muestras_manipulacion_destino": 440,
+  "cotejos": {
+    "base": true,
+    "tcp": true,
+    "motor_oruga": true,
+    "coordinacion": true,
+    "fuente": true
+  }
+}

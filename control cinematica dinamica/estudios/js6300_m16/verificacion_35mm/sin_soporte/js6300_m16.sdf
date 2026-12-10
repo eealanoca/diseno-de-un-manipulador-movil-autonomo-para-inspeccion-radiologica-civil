@@ -1,0 +1,4436 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <world name="js6300_m16">
+    <scene>
+      <ambient>.65 .69 .72 1</ambient>
+      <background>.12 .17 .22 1</background>
+    </scene>
+    <light name="general" type="directional">
+      <direction>-.35 .2 -1</direction>
+      <diffuse>.92 .94 .98 1</diffuse>
+    </light>
+    <model name="losa_1">
+      <static>true</static>
+      <pose>2.585 6.7 -0.325 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>6.87 13.4 0.65</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>6.87 13.4 0.65</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42352941 0.52156863 0.55686275 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="losa_2">
+      <static>true</static>
+      <pose>11.475 6.7 -0.325 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>5.75 13.4 0.65</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>5.75 13.4 0.65</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42352941 0.52156863 0.55686275 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="losa_3">
+      <static>true</static>
+      <pose>7.31 1.94 -0.325 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.58 3.88 0.65</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.58 3.88 0.65</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42352941 0.52156863 0.55686275 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="losa_4">
+      <static>true</static>
+      <pose>7.31 10.45 -0.325 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.58 5.9 0.65</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.58 5.9 0.65</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42352941 0.52156863 0.55686275 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="muro_norte">
+      <static>true</static>
+      <pose>5.85 12.1 1.9 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>11.7 2.6 3.8</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>11.7 2.6 3.8</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="muro_este">
+      <static>true</static>
+      <pose>13.025 6.7 1.9 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.65 13.4 3.8</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.65 13.4 3.8</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="muro_oeste">
+      <static>true</static>
+      <pose>-0.425 7.475 1.9 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.85 11.85 3.8</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.85 11.85 3.8</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="muro_oeste_retorno">
+      <static>true</static>
+      <pose>-1.025 2.375 1.9 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.35 1.65 3.8</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.35 1.65 3.8</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="muro_oeste_pie">
+      <static>true</static>
+      <pose>-0.6 0.075 1.9 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.2 0.15 3.8</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1.2 0.15 3.8</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="muro_oeste_dintel">
+      <static>true</static>
+      <pose>-0.425 0.85 3.075 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.85 1.4 1.45</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.85 1.4 1.45</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="puerta_personal">
+      <static>true</static>
+      <pose>-0.07 0.85 1.175 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.14 1.4 2.35</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.14 1.4 2.35</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="plataforma_ala_oeste">
+      <static>true</static>
+      <pose>-0.6 -0.9 0.035 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.2 1.8 1.37</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1.2 1.8 1.37</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="plataforma_ala_este">
+      <static>true</static>
+      <pose>2.1 -0.9 0.035 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.2 1.8 1.37</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1.2 1.8 1.37</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="plataforma_travesano">
+      <static>true</static>
+      <pose>0.75 -1.5 0.035 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.5 0.6 1.37</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1.5 0.6 1.37</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="plataforma_lecho">
+      <static>true</static>
+      <pose>0.75 -0.6 -0.325 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.5 1.2 0.65</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1.5 1.2 0.65</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="cubierta">
+      <static>true</static>
+      <pose>7.925 6.7 4.6 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>12.85 13.4 1.6</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="cubierta_lateral">
+      <static>true</static>
+      <pose>0.325 6.7 4.1 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.35 13.4 0.6</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="cubierta_retorno">
+      <static>true</static>
+      <pose>-1.025 1.6 4.1 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.35 3.2 0.6</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="rodillos_exteriores_0">
+      <static>true</static>
+      <pose>-1.725 -1.32 0.615 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.03 2.76 0.11</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1.03 2.76 0.11</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_0">
+      <static>true</static>
+      <pose>-1.725 -2.6 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_1">
+      <static>true</static>
+      <pose>-1.725 -2.43 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_2">
+      <static>true</static>
+      <pose>-1.725 -2.26 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_3">
+      <static>true</static>
+      <pose>-1.725 -2.09 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_4">
+      <static>true</static>
+      <pose>-1.725 -1.92 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_5">
+      <static>true</static>
+      <pose>-1.725 -1.75 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_6">
+      <static>true</static>
+      <pose>-1.725 -1.58 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_7">
+      <static>true</static>
+      <pose>-1.725 -1.41 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_8">
+      <static>true</static>
+      <pose>-1.725 -1.24 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_9">
+      <static>true</static>
+      <pose>-1.725 -1.07 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_10">
+      <static>true</static>
+      <pose>-1.725 -0.9 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_11">
+      <static>true</static>
+      <pose>-1.725 -0.73 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_12">
+      <static>true</static>
+      <pose>-1.725 -0.56 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_13">
+      <static>true</static>
+      <pose>-1.725 -0.39 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_0_14">
+      <static>true</static>
+      <pose>-1.725 -0.22 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillos_exteriores_1">
+      <static>true</static>
+      <pose>3.225 -1.355 0.615 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.03 2.37 0.11</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1.03 2.37 0.11</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_0">
+      <static>true</static>
+      <pose>3.225 -2.44 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_1">
+      <static>true</static>
+      <pose>3.225 -2.27 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_2">
+      <static>true</static>
+      <pose>3.225 -2.1 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_3">
+      <static>true</static>
+      <pose>3.225 -1.93 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_4">
+      <static>true</static>
+      <pose>3.225 -1.76 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_5">
+      <static>true</static>
+      <pose>3.225 -1.59 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_6">
+      <static>true</static>
+      <pose>3.225 -1.42 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_7">
+      <static>true</static>
+      <pose>3.225 -1.25 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_8">
+      <static>true</static>
+      <pose>3.225 -1.08 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_9">
+      <static>true</static>
+      <pose>3.225 -0.91 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_10">
+      <static>true</static>
+      <pose>3.225 -0.74 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_11">
+      <static>true</static>
+      <pose>3.225 -0.57 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_1_12">
+      <static>true</static>
+      <pose>3.225 -0.4 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.95 0.044 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillos_exteriores_2">
+      <static>true</static>
+      <pose>5.85 -0.475 0.615 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>4.2 0.35 0.11</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>4.2 0.35 0.11</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_0">
+      <static>true</static>
+      <pose>3.85 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_1">
+      <static>true</static>
+      <pose>4.02 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_2">
+      <static>true</static>
+      <pose>4.19 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_3">
+      <static>true</static>
+      <pose>4.36 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_4">
+      <static>true</static>
+      <pose>4.53 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_5">
+      <static>true</static>
+      <pose>4.7 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_6">
+      <static>true</static>
+      <pose>4.87 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_7">
+      <static>true</static>
+      <pose>5.04 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_8">
+      <static>true</static>
+      <pose>5.21 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_9">
+      <static>true</static>
+      <pose>5.38 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_10">
+      <static>true</static>
+      <pose>5.55 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_11">
+      <static>true</static>
+      <pose>5.72 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_12">
+      <static>true</static>
+      <pose>5.89 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_13">
+      <static>true</static>
+      <pose>6.06 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_14">
+      <static>true</static>
+      <pose>6.23 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_15">
+      <static>true</static>
+      <pose>6.4 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_16">
+      <static>true</static>
+      <pose>6.57 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_17">
+      <static>true</static>
+      <pose>6.74 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_18">
+      <static>true</static>
+      <pose>6.91 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_19">
+      <static>true</static>
+      <pose>7.08 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_20">
+      <static>true</static>
+      <pose>7.25 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_21">
+      <static>true</static>
+      <pose>7.42 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rodillo_fuera_2_22">
+      <static>true</static>
+      <pose>7.59 -0.475 0.692 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.044 0.27 0.044</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.65098039 0.71372549 0.7372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="muro_laberinto_antecamara_d">
+      <static>true</static>
+      <pose>6.6 1.325 1.9 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>10.2 2.65 3.8</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>10.2 2.65 3.8</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="muro_laberinto_ala_oeste">
+      <static>true</static>
+      <pose>2.55 6.05 1.9 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>../../js6300_m12/muro_laberinto_ala_oeste.stl</uri>
+            </mesh>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>../../js6300_m12/muro_laberinto_ala_oeste.stl</uri>
+            </mesh>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="muro_laberinto_ala_norte">
+      <static>true</static>
+      <pose>5.6 9.125 1.9 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>4 0.65 3.8</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>4 0.65 3.8</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.60784314 0.6627451 0.69019608 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="bastidor_transferencia">
+      <static>true</static>
+      <pose>9.605 6.3 1.375 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.69 0.6 2.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.69 0.6 2.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="barrera_modelo">
+      <static>true</static>
+      <pose>0.75 0.025 1.1 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.5 0.05 2.2</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1.5 0.05 2.2</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="bandeja_producto_bajo_1">
+      <static>true</static>
+      <pose>6.02 5.595 0.57 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_1_2">
+      <static>true</static>
+      <pose>6.02 5.24 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_1_3">
+      <static>true</static>
+      <pose>6.02 5.95 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_1_4">
+      <static>true</static>
+      <pose>6.02 6.66 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="bandeja_producto_bajo_2">
+      <static>true</static>
+      <pose>6.55 5.595 0.57 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_2_1">
+      <static>true</static>
+      <pose>6.55 4.53 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_2_2">
+      <static>true</static>
+      <pose>6.55 5.24 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_2_3">
+      <static>true</static>
+      <pose>6.55 5.95 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_2_4">
+      <static>true</static>
+      <pose>6.55 6.66 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="bandeja_producto_bajo_3">
+      <static>true</static>
+      <pose>7.88 5.595 0.57 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_3_1">
+      <static>true</static>
+      <pose>7.88 4.53 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_3_2">
+      <static>true</static>
+      <pose>7.88 5.24 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_3_3">
+      <static>true</static>
+      <pose>7.88 5.95 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_3_4">
+      <static>true</static>
+      <pose>7.88 6.66 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="bandeja_producto_bajo_4">
+      <static>true</static>
+      <pose>8.41 5.595 0.57 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_4_1">
+      <static>true</static>
+      <pose>8.41 4.53 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_4_2">
+      <static>true</static>
+      <pose>8.41 5.24 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_bajo_4_3">
+      <static>true</static>
+      <pose>8.41 5.95 1.06 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="bandeja_producto_alto_1">
+      <static>true</static>
+      <pose>6.02 5.595 1.69 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_1_1">
+      <static>true</static>
+      <pose>6.02 4.53 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_1_2">
+      <static>true</static>
+      <pose>6.02 5.24 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_1_3">
+      <static>true</static>
+      <pose>6.02 5.95 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_1_4">
+      <static>true</static>
+      <pose>6.02 6.66 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="bandeja_producto_alto_2">
+      <static>true</static>
+      <pose>6.55 5.595 1.69 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_2_1">
+      <static>true</static>
+      <pose>6.55 4.53 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_2_2">
+      <static>true</static>
+      <pose>6.55 5.24 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_2_3">
+      <static>true</static>
+      <pose>6.55 5.95 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_2_4">
+      <static>true</static>
+      <pose>6.55 6.66 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="bandeja_producto_alto_3">
+      <static>true</static>
+      <pose>7.88 5.595 1.69 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_3_1">
+      <static>true</static>
+      <pose>7.88 4.53 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_3_2">
+      <static>true</static>
+      <pose>7.855 5.24 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_3_3">
+      <static>true</static>
+      <pose>7.88 5.95 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_3_4">
+      <static>true</static>
+      <pose>7.88 6.66 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="bandeja_producto_alto_4">
+      <static>true</static>
+      <pose>8.41 5.595 1.69 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.46 2.69 0.08</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_4_1">
+      <static>true</static>
+      <pose>8.41 4.53 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_4_2">
+      <static>true</static>
+      <pose>8.41 5.24 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="caja_producto_alto_4_3">
+      <static>true</static>
+      <pose>8.41 5.95 2.18 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.72941176 0.63137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="soporte_pistones_oeste">
+      <static>true</static>
+      <pose>5.38 5.8 0.78 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.68 4.8 1.56</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.68 4.8 1.56</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="soporte_pistones_este_1">
+      <static>true</static>
+      <pose>9.6 4.9 0.78 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.68 2.2 1.56</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.68 2.2 1.56</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="soporte_pistones_este_2">
+      <static>true</static>
+      <pose>9.6 7.225 0.78 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.68 1.25 1.56</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.68 1.25 1.56</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.27058824 0.36470588 0.41960784 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="impulsion_0">
+      <static>true</static>
+      <pose>0.04 3.5714286 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.14117647 0.59215686 0.51372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="impulsion_1">
+      <static>true</static>
+      <pose>0.04 3.7142857 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.14117647 0.59215686 0.51372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="impulsion_2">
+      <static>true</static>
+      <pose>0.04 3.8571429 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.14117647 0.59215686 0.51372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="impulsion_3">
+      <static>true</static>
+      <pose>0.04 4 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.14117647 0.59215686 0.51372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="impulsion_4">
+      <static>true</static>
+      <pose>0.04 4.1428571 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.14117647 0.59215686 0.51372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="impulsion_5">
+      <static>true</static>
+      <pose>0.04 4.2857143 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.14117647 0.59215686 0.51372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="impulsion_6">
+      <static>true</static>
+      <pose>0.04 4.4285714 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.14117647 0.59215686 0.51372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="extraccion_0">
+      <static>true</static>
+      <pose>11.66 4.9714286 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.82352941 0.54117647 0.29803922 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="extraccion_1">
+      <static>true</static>
+      <pose>11.66 5.1142857 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.82352941 0.54117647 0.29803922 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="extraccion_2">
+      <static>true</static>
+      <pose>11.66 5.2571429 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.82352941 0.54117647 0.29803922 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="extraccion_3">
+      <static>true</static>
+      <pose>11.66 5.4 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.82352941 0.54117647 0.29803922 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="extraccion_4">
+      <static>true</static>
+      <pose>11.66 5.5428571 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.82352941 0.54117647 0.29803922 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="extraccion_5">
+      <static>true</static>
+      <pose>11.66 5.6857143 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.82352941 0.54117647 0.29803922 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="extraccion_6">
+      <static>true</static>
+      <pose>11.66 5.8285714 3.025 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.06 0.04 0.75</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.82352941 0.54117647 0.29803922 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="agua_de_almacenamiento">
+      <static>true</static>
+      <pose>7.31 5.69 -3.09 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.58 3.62 5.5</size>
+            </box>
+          </geometry>
+          <transparency>0.77</transparency>
+          <material>
+            <diffuse>0.15686275 0.6627451 0.79215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="superficie_del_agua">
+      <static>true</static>
+      <pose>7.31 5.69 -0.3475 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.58 3.62 0.015</size>
+            </box>
+          </geometry>
+          <transparency>0.48</transparency>
+          <material>
+            <diffuse>0.42352941 0.78823529 0.83137255 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="piscina_fondo">
+      <static>true</static>
+      <pose>7.31 5.69 -5.88 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.74 3.78 0.08</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.74 3.78 0.08</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.32156863 0.42745098 0.48235294 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="piscina_este">
+      <static>true</static>
+      <pose>8.64 5.69 -2.92 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.08 3.78 5.84</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.08 3.78 5.84</size>
+            </box>
+          </geometry>
+          <transparency>0.28</transparency>
+          <material>
+            <diffuse>0.3372549 0.45490196 0.51372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="piscina_norte">
+      <static>true</static>
+      <pose>7.35 7.54 -2.92 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.66 0.08 5.84</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.66 0.08 5.84</size>
+            </box>
+          </geometry>
+          <transparency>0.28</transparency>
+          <material>
+            <diffuse>0.3372549 0.45490196 0.51372549 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="piscina_sur">
+      <static>true</static>
+      <pose>7.35 3.84 -2.92 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.66 0.08 5.84</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="piscina_oeste">
+      <static>true</static>
+      <pose>5.98 5.69 -2.92 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.08 3.78 5.84</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="borde_piscina_0">
+      <static>true</static>
+      <pose>7.31 3.84 0.0425 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.74 0.08 0.085</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.74 0.08 0.085</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.69411765 0.74901961 0.76862745 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="borde_piscina_1">
+      <static>true</static>
+      <pose>7.31 7.54 0.0425 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.74 0.08 0.085</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.74 0.08 0.085</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.69411765 0.74901961 0.76862745 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="borde_piscina_2">
+      <static>true</static>
+      <pose>5.98 5.69 0.0425 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.08 3.62 0.085</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.08 3.62 0.085</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.69411765 0.74901961 0.76862745 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="borde_piscina_3">
+      <static>true</static>
+      <pose>8.64 5.69 0.0425 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.08 3.62 0.085</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.08 3.62 0.085</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.69411765 0.74901961 0.76862745 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="baranda_0_0">
+      <static>true</static>
+      <pose>7.31 3.82 0.5525 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.58 0.04 0.045</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.58 0.04 0.045</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.78823529 0.60392157 0.36078431 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="baranda_1_0">
+      <static>true</static>
+      <pose>7.31 3.82 1.0425 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.58 0.04 0.045</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.58 0.04 0.045</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.78823529 0.60392157 0.36078431 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="poste_0">
+      <static>true</static>
+      <pose>5.94 3.8 0.5775 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.04 0.04 1.005</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.04 0.04 1.005</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.78823529 0.60392157 0.36078431 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="poste_1">
+      <static>true</static>
+      <pose>8.68 3.8 0.5775 0 0 0</pose>
+      <link name="cuerpo">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.04 0.04 1.005</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.04 0.04 1.005</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.78823529 0.60392157 0.36078431 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="guia_bastidor_0">
+      <static>true</static>
+      <pose>7.215 5.6 -1.49 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.052 0.04 8.5</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.34117647 0.41960784 0.47058824 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="guia_bastidor_1">
+      <static>true</static>
+      <pose>7.215 6.3 -1.49 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.052 0.04 8.5</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.34117647 0.41960784 0.47058824 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="puente_izaje">
+      <static>true</static>
+      <pose>7.215 5.95 2.82 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.44 1.04 0.12</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.34117647 0.41960784 0.47058824 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="eje_cable_izaje">
+      <static>true</static>
+      <pose>7.215 5.95 3.31 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.018 0.018 0.98</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.41176471 0.48627451 0.52156863 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="portafuente_elevado">
+      <static>true</static>
+      <pose>7.215 5.95 1.75 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.16 0.6 0.9</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.83137255 0.6 0.34509804 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_0_0">
+      <static>true</static>
+      <pose>0.78 4.455 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.13 11.38 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_1_0">
+      <static>true</static>
+      <pose>4.74 10.08 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>8.05 0.13 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_2_0">
+      <static>true</static>
+      <pose>8.7 9.105 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.13 2.08 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_3_0">
+      <static>true</static>
+      <pose>8.70125 8.0954167 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1325 0.19916667 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_3_1">
+      <static>true</static>
+      <pose>8.70375 8.02625 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1325 0.19916667 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_3_2">
+      <static>true</static>
+      <pose>8.70625 7.9570833 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1325 0.19916667 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_3_3">
+      <static>true</static>
+      <pose>8.70875 7.8879167 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1325 0.19916667 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_3_4">
+      <static>true</static>
+      <pose>8.71125 7.81875 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1325 0.19916667 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_3_5">
+      <static>true</static>
+      <pose>8.71375 7.7495833 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1325 0.19916667 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_3_6">
+      <static>true</static>
+      <pose>8.71625 7.6804167 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1325 0.19916667 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_3_7">
+      <static>true</static>
+      <pose>8.71875 7.61125 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1325 0.19916667 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_3_8">
+      <static>true</static>
+      <pose>8.72125 7.5420833 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1325 0.19916667 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_3_9">
+      <static>true</static>
+      <pose>8.72375 7.4729167 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1325 0.19916667 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_3_10">
+      <static>true</static>
+      <pose>8.72625 7.40375 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1325 0.19916667 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_tramo_3_11">
+      <static>true</static>
+      <pose>8.72875 7.3345833 3.16 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1325 0.19916667 0.14</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.42745098 0.53333333 0.59215686 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_colgador_0">
+      <static>true</static>
+      <pose>0.78 7.35 2.58 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.07 0.07 1.02</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.32941176 0.4 0.43529412 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_carro_0">
+      <static>true</static>
+      <pose>0.78 7.35 1.6 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.46 0.46 0.94</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.65098039 0.46666667 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_colgador_1">
+      <static>true</static>
+      <pose>6.62 10.08 2.58 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.07 0.07 1.02</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.32941176 0.4 0.43529412 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_carro_1">
+      <static>true</static>
+      <pose>6.62 10.08 1.6 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.46 0.46 0.94</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.65098039 0.46666667 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_colgador_2">
+      <static>true</static>
+      <pose>8.73 7.3 2.58 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.07 0.07 1.02</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.32941176 0.4 0.43529412 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="monorriel_carro_2">
+      <static>true</static>
+      <pose>8.73 7.3 1.6 0 0 0</pose>
+      <link name="cuerpo">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.46 0.46 0.94</size>
+            </box>
+          </geometry>
+          <transparency>0</transparency>
+          <material>
+            <diffuse>0.76470588 0.65098039 0.46666667 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <physics name="contacto_orugas" type="dart">
+      <max_step_size>0.01</max_step_size>
+      <real_time_factor>0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <model name="aether">
+      <static>false</static>
+      <pose>0.75 3.9 -0.00217841954861 0 0 1.5707963</pose>
+      <link name="base_link">
+        <visual name="base_link_0">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_01.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.169 0.2 0.231 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_1">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_02.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.18 0.361 0.522 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_2">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_03.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.212 0.49 0.329 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_3">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_04.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.22 0.22 0.239 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_4">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_05.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.22 0.37 0.52 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_5">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_06.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.22 0.42 0.529 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_6">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_07.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.239 0.302 0.329 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_7">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_08.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.278 0.412 0.631 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_8">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_09.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.278 0.459 0.329 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_9">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_10.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.341 0.4 0.459 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_10">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_11.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.58 0.639 0.678 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_11">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_12.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.65 0.68 0.77 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_12">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_13.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.651 0.69 0.741 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_13">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_14.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.702 0.502 0.212 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_14">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_15.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.722 0.439 0.188 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_15">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_16.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.741 0.161 0.129 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_16">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_17.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.741 0.169 0.149 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_17">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_18.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.769 0.529 0.149 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_18">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_19.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.8 0.678 0.439 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="base_link_19">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../../../mechanical system/estudios/fase9_e02/urdf/meshes/base_e02_20.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.859 0.341 0.09 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="giro_0">
+          <pose>0.06 0 0.334 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/giro_01.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.169 0.2 0.231 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="giro_1">
+          <pose>0.06 0 0.334 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/giro_02.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.239 0.302 0.329 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="giro_2">
+          <pose>0.06 0 0.334 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/giro_03.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.341 0.4 0.459 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="giro_3">
+          <pose>0.06 0 0.334 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/giro_04.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.651 0.69 0.741 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="giro_4">
+          <pose>0.06 0 0.334 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/giro_05.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.741 0.161 0.129 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="giro_5">
+          <pose>0.06 0 0.334 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/giro_06.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.859 0.341 0.09 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="hombro_0">
+          <pose>0.06 0 0.43 3.1415927 -0.89012214 3.1415927</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/hombro_01.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.169 0.2 0.231 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="hombro_1">
+          <pose>0.06 0 0.43 3.1415927 -0.89012214 3.1415927</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/hombro_02.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.239 0.302 0.329 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="hombro_2">
+          <pose>0.06 0 0.43 3.1415927 -0.89012214 3.1415927</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/hombro_03.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.341 0.4 0.459 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="hombro_3">
+          <pose>0.06 0 0.43 3.1415927 -0.89012214 3.1415927</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/hombro_04.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.651 0.69 0.741 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="hombro_4">
+          <pose>0.06 0 0.43 3.1415927 -0.89012214 3.1415927</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/hombro_05.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.741 0.161 0.129 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="hombro_5">
+          <pose>0.06 0 0.43 3.1415927 -0.89012214 3.1415927</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/hombro_06.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.859 0.341 0.09 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="codo_0">
+          <pose>-0.21061 0 0.76417 0 0.6632239 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/codo_01.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.169 0.2 0.231 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="codo_1">
+          <pose>-0.21061 0 0.76417 0 0.6632239 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/codo_02.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.239 0.302 0.329 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="codo_2">
+          <pose>-0.21061 0 0.76417 0 0.6632239 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/codo_03.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.341 0.4 0.459 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="codo_3">
+          <pose>-0.21061 0 0.76417 0 0.6632239 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/codo_04.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.651 0.69 0.741 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="codo_4">
+          <pose>-0.21061 0 0.76417 0 0.6632239 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/codo_05.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.859 0.341 0.09 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="rollo_0">
+          <pose>0.12036 0 0.50559 0 0.6632239 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/rollo_01.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.169 0.2 0.231 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="rollo_1">
+          <pose>0.12036 0 0.50559 0 0.6632239 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/rollo_02.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.239 0.302 0.329 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="rollo_2">
+          <pose>0.12036 0 0.50559 0 0.6632239 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/rollo_03.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.341 0.4 0.459 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="rollo_3">
+          <pose>0.12036 0 0.50559 0 0.6632239 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/rollo_04.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.651 0.69 0.741 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="rollo_4">
+          <pose>0.12036 0 0.50559 0 0.6632239 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/rollo_05.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.741 0.161 0.129 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="rollo_5">
+          <pose>0.12036 0 0.50559 0 0.6632239 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/rollo_06.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.859 0.341 0.09 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="inclinacion_0">
+          <pose>0.1897 0 0.45142 -0 1.5707963 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/inclinacion_01.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.169 0.2 0.231 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="inclinacion_1">
+          <pose>0.1897 0 0.45142 -0 1.5707963 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/inclinacion_02.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.239 0.302 0.329 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="inclinacion_2">
+          <pose>0.1897 0 0.45142 -0 1.5707963 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/inclinacion_03.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.341 0.4 0.459 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="inclinacion_3">
+          <pose>0.1897 0 0.45142 -0 1.5707963 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/inclinacion_04.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.651 0.69 0.741 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="brida_0">
+          <pose>0.1897 0 0.40142 -0 1.5707963 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/brida_01.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.169 0.2 0.231 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="brida_1">
+          <pose>0.1897 0 0.40142 -0 1.5707963 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/brida_02.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.22 0.42 0.529 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="brida_2">
+          <pose>0.1897 0 0.40142 -0 1.5707963 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/brida_03.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.341 0.4 0.459 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="brida_3">
+          <pose>0.1897 0 0.40142 -0 1.5707963 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/brida_04.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.651 0.69 0.741 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="brida_4">
+          <pose>0.1897 0 0.40142 -0 1.5707963 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/brida_05.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.8 0.678 0.439 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <visual name="brida_5">
+          <pose>0.1897 0 0.40142 -0 1.5707963 0</pose>
+          <geometry>
+            <mesh>
+              <uri>../../retencion_r07/urdf/meshes/brida_06.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.859 0.341 0.09 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <sensor name="lidar" type="gpu_lidar">
+          <pose>0.236 0 0.231 0 0 0</pose>
+          <topic>/aether/gz/scan</topic>
+          <update_rate>10.0</update_rate>
+          <always_on>true</always_on>
+          <lidar>
+            <scan>
+              <horizontal>
+                <samples>91</samples>
+                <min_angle>-1.308996939</min_angle>
+                <max_angle>1.308996939</max_angle>
+              </horizontal>
+            </scan>
+            <range>
+              <min>0.04</min>
+              <max>4.0</max>
+              <resolution>0.01</resolution>
+            </range>
+          </lidar>
+        </sensor>
+        <sensor name="camera" type="camera">
+          <pose>0.218 0 0.15 0 -0.052359878 0</pose>
+          <topic>/aether/gz/camera</topic>
+          <update_rate>5</update_rate>
+          <always_on>true</always_on>
+          <camera>
+            <horizontal_fov>1.186823891</horizontal_fov>
+            <image>
+              <width>320</width>
+              <height>192</height>
+              <format>R8G8B8</format>
+            </image>
+            <clip>
+              <near>0.075</near>
+              <far>22</far>
+            </clip>
+          </camera>
+        </sensor>
+        <gravity>true</gravity>
+        <inertial>
+          <pose>-0.00325667127669 0.0012656592383 0.242013391856 0 0 0</pose>
+          <mass>39.98465607521172</mass>
+          <inertia>
+            <ixx>2.523112323855767</ixx>
+            <ixy>0.016739104339921488</ixy>
+            <ixz>0.09013679134257889</ixz>
+            <iyy>2.698486708123373</iyy>
+            <iyz>-0.046300130653921565</iyz>
+            <izz>1.3408835794046472</izz>
+          </inertia>
+        </inertial>
+        <visual name="portacarga_2kg">
+          <pose>0.1897 0 0.31142 -0 1.5707963 0</pose>
+          <geometry>
+            <box>
+              <size>0.08 0.12 0.06</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.38 0.45 1</ambient>
+            <diffuse>0.29 0.38 0.45 1</diffuse>
+            <specular>.22 .22 .22 1</specular>
+          </material>
+        </visual>
+        <collision name="proteccion_izquierda">
+          <pose>0 0.174 0.071 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.418 0.072 0.12</size>
+            </box>
+          </geometry>
+        </collision>
+        <collision name="proteccion_derecha">
+          <pose>0 -0.174 0.071 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.418 0.072 0.12</size>
+            </box>
+          </geometry>
+        </collision>
+        <collision name="casco">
+          <pose>0 0 0.15 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.417 0.276 0.189</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="dosimetro_embarcado">
+          <pose>0.155 -0.075 0.27 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.034 0.02</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.08 .34 .45 1</ambient>
+            <diffuse>.08 .34 .45 1</diffuse>
+          </material>
+        </visual>
+        <visual name="soporte_dosimetro">
+          <pose>0.155 -0.075 0.252 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.047 0.038 0.016</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.30 .31 .34 1</ambient>
+            <diffuse>.30 .31 .34 1</diffuse>
+          </material>
+        </visual>
+        <visual name="visor_dosimetro">
+          <pose>0.155 -0.075 0.2802 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.022 0.019 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>.28 .76 .79 1</ambient>
+            <diffuse>.28 .76 .79 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <frame name="dosimetro_link" attached_to="base_link">
+        <pose>0.155 -0.075 0.27 0 0 0</pose>
+      </frame>
+    </model>
+    <plugin filename="libaether_lazo.so" name="aether::Lazo">
+      <robot>aether</robot>
+      <contacto_orugas>
+        <masa>39.98465607521172</masa>
+        <inercia_z>1.3408835794046472</inercia_z>
+        <semivia>0.17400000000000002</semivia>
+        <semihuella>0.12200000000000001</semihuella>
+        <semiancho_muestreo>0.024000000000000004</semiancho_muestreo>
+        <rigidez_punto>15000</rigidez_punto>
+        <amortiguamiento_punto>220</amortiguamiento_punto>
+        <mu_x>0.62</mu_x>
+        <mu_y>0.5</mu_y>
+        <escala_lateral>0.22</escala_lateral>
+        <fuerza_motor>144.26733998154626</fuerza_motor>
+        <muestras_por_orden>20</muestras_por_orden>
+        <piloto>false</piloto>
+        <losa>
+          <min>-0.85 0 -0.65</min>
+          <max>6.02 13.4 0</max>
+        </losa>
+        <losa>
+          <min>8.6 0 -0.65</min>
+          <max>14.35 13.4 0</max>
+        </losa>
+        <losa>
+          <min>6.02 0 -0.65</min>
+          <max>8.6 3.88 0</max>
+        </losa>
+        <losa>
+          <min>6.02 7.5 -0.65</min>
+          <max>8.6 13.4 0</max>
+        </losa>
+      </contacto_orugas>
+    </plugin>
+    <model name="testigo_inspeccion">
+      <static>true</static>
+      <link name="tarjeta">
+        <visual name="fondo">
+          <pose>9.962 6.3 0.3 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.015 0.26 0.22</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.07 0.09 0.12 1</ambient>
+            <diffuse>0.07 0.09 0.12 1</diffuse>
+          </material>
+        </visual>
+        <visual name="cian">
+          <pose>9.973 6.241 0.3 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.004 0.098 0.17</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.015 0.9 0.88 1</ambient>
+            <diffuse>0.015 0.9 0.88 1</diffuse>
+            <emissive>0.015 0.9 0.88 1</emissive>
+          </material>
+        </visual>
+        <visual name="fucsia">
+          <pose>9.973 6.359 0.3 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.004 0.098 0.17</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.95 0.022 0.65 1</ambient>
+            <diffuse>0.95 0.022 0.65 1</diffuse>
+            <emissive>0.95 0.022 0.65 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="planta">
+      <static>true</static>
+      <pose>7.1 6.7 40 0 1.5707963 1.5707963</pose>
+      <link name="soporte">
+        <sensor name="planta" type="camera">
+          <topic>/aether/gz/planta</topic>
+          <always_on>true</always_on>
+          <update_rate>1.5</update_rate>
+          <camera>
+            <horizontal_fov>0.5</horizontal_fov>
+            <image>
+              <width>600</width>
+              <height>420</height>
+              <format>R8G8B8</format>
+            </image>
+            <clip>
+              <near>0.1</near>
+              <far>90</far>
+            </clip>
+          </camera>
+        </sensor>
+      </link>
+    </model>
+    <model name="perspectiva">
+      <static>true</static>
+      <pose>11.35 3.45 8.3 0 1.061 2.235</pose>
+      <link name="soporte">
+        <sensor name="perspectiva" type="camera">
+          <topic>/aether/gz/perspectiva</topic>
+          <always_on>true</always_on>
+          <update_rate>1.5</update_rate>
+          <camera>
+            <horizontal_fov>0.86</horizontal_fov>
+            <image>
+              <width>600</width>
+              <height>420</height>
+              <format>R8G8B8</format>
+            </image>
+            <clip>
+              <near>0.1</near>
+              <far>90</far>
+            </clip>
+          </camera>
+        </sensor>
+      </link>
+    </model>
+    <gravity>0 0 -9.80665</gravity>
+  </world>
+</sdf>

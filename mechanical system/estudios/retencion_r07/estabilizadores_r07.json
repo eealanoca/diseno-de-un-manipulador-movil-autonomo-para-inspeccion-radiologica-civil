@@ -1,0 +1,17 @@
+{
+  "apoyo_x_trasero_m": 0.14,
+  "apoyo_x_delantero_conservador_m": 0.314,
+  "apoyo_y_conservador_m": 0.11,
+  "carga_compresion_por_apoyo_N": 550.0,
+  "factor_fluencia_exigido": 3.0,
+  "inercia_perfil_mm4": 3338.6666666666665,
+  "tension_nominal_perfil_MPa": 179.2332268370607,
+  "limite_fluencia_adoptado_MPa": 750.0,
+  "factor_fluencia_perfil": 4.184491978609626,
+  "tension_equivalente_perno_m6_MPa": 108.79701183179692,
+  "factor_fluencia_perno_m6": 5.882514503150666,
+  "tension_equivalente_pasador_MPa": 58.578695138565415,
+  "factor_fluencia_pasador": 10.925473817504933,
+  "carga_mision_bloqueada_antes_de_abrir": true,
+  "piso": "Plano rígido. Certificar apoyo y carga en los dos pies antes del movimiento."
+}

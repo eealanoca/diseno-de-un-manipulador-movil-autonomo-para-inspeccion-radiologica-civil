@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/efr_al/Documents/personal_projects/semestre_ii2026/mecatronica_ii/proyecto_final/electrical system/e03/portadora/portadora_e03.kicad_sch</source>
+    <date>2026-12-01T17:49:42</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>AETHER | Portadora de potencia</title>
+        <company>Proyecto AETHER</company>
+        <rev>E03</rev>
+        <date>2026-12-01</date>
+        <source>portadora_e03.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C2">
+      <value>GRM31CR71H105KA61L</value>
+      <footprint>Aether:MLCC_1210</footprint>
+      <datasheet>https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM31CR71H105KA61%22%5D</datasheet>
+      <description>Portadora AETHER E03</description>
+      <fields>
+        <field name="Footprint">Aether:MLCC_1210</field>
+        <field name="Datasheet">https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM31CR71H105KA61%22%5D</field>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <libsource lib="Aether" part="MLCC_1210" description="Portadora AETHER E03"/>
+      <property name="Sheetname" value="portadora_e03"/>
+      <property name="Sheetfile" value="portadora_e03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7fe3c6b-7532-50bf-ab08-28a8044d67ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>T598D106M050ATW090</value>
+      <footprint>Aether:Tantalio_7343</footprint>
+      <datasheet>https://search.kemet.com/component-documentation/download/specsheet/T598D106M050ATW090</datasheet>
+      <description>Portadora AETHER E03</description>
+      <fields>
+        <field name="Footprint">Aether:Tantalio_7343</field>
+        <field name="Datasheet">https://search.kemet.com/component-documentation/download/specsheet/T598D106M050ATW090</field>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <libsource lib="Aether" part="Tantalio_7343" description="Portadora AETHER E03"/>
+      <property name="Sheetname" value="portadora_e03"/>
+      <property name="Sheetfile" value="portadora_e03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8df36646-569b-561e-ad32-b130e2ab3c0e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>T598D106M050ATW090</value>
+      <footprint>Aether:Tantalio_7343</footprint>
+      <datasheet>https://search.kemet.com/component-documentation/download/specsheet/T598D106M050ATW090</datasheet>
+      <description>Portadora AETHER E03</description>
+      <fields>
+        <field name="Footprint">Aether:Tantalio_7343</field>
+        <field name="Datasheet">https://search.kemet.com/component-documentation/download/specsheet/T598D106M050ATW090</field>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <libsource lib="Aether" part="Tantalio_7343" description="Portadora AETHER E03"/>
+      <property name="Sheetname" value="portadora_e03"/>
+      <property name="Sheetfile" value="portadora_e03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>85263a56-9a7e-5f58-be8f-4c47856424d1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Bateria protegida</value>
+      <footprint>Aether:Terminal_cable_4mm</footprint>
+      <description>Portadora AETHER E03</description>
+      <fields>
+        <field name="Footprint">Aether:Terminal_cable_4mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <libsource lib="Aether" part="Terminal_cable_4mm" description="Portadora AETHER E03"/>
+      <property name="Sheetname" value="portadora_e03"/>
+      <property name="Sheetfile" value="portadora_e03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>346ee7f6-31ca-53bd-a490-02afbf3e704f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Bus aislado 24 V</value>
+      <footprint>Aether:Terminal_cable_4mm</footprint>
+      <description>Portadora AETHER E03</description>
+      <fields>
+        <field name="Footprint">Aether:Terminal_cable_4mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <libsource lib="Aether" part="Terminal_cable_4mm" description="Portadora AETHER E03"/>
+      <property name="Sheetname" value="portadora_e03"/>
+      <property name="Sheetfile" value="portadora_e03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cefb5fa2-9d51-5aff-9854-b3aaa8dbac7f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Contacto seco NO</value>
+      <footprint>Aether:Cable_permiso</footprint>
+      <description>Portadora AETHER E03</description>
+      <fields>
+        <field name="Footprint">Aether:Cable_permiso</field>
+        <field name="Datasheet"/>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <libsource lib="Aether" part="Cable_permiso" description="Portadora AETHER E03"/>
+      <property name="Sheetname" value="portadora_e03"/>
+      <property name="Sheetfile" value="portadora_e03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c31c6f5-d2bf-5df5-b1ab-5d758bcc56ae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>C1 externo 2200 uF / 100 V</value>
+      <footprint>Aether:Cable_capacidad</footprint>
+      <description>Portadora AETHER E03</description>
+      <fields>
+        <field name="Footprint">Aether:Cable_capacidad</field>
+        <field name="Datasheet"/>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <libsource lib="Aether" part="Cable_capacidad" description="Portadora AETHER E03"/>
+      <property name="Sheetname" value="portadora_e03"/>
+      <property name="Sheetfile" value="portadora_e03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e111fb11-061e-53c7-88d3-134106525a80</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>CHB500W-24S24N</value>
+      <footprint>Aether:Cincon_CHB500W</footprint>
+      <datasheet>https://www.cincon.com/productdownload/CHB500W-series-application-note.pdf</datasheet>
+      <description>Portadora AETHER E03</description>
+      <fields>
+        <field name="Footprint">Aether:Cincon_CHB500W</field>
+        <field name="Datasheet">https://www.cincon.com/productdownload/CHB500W-series-application-note.pdf</field>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <libsource lib="Aether" part="Cincon_CHB500W" description="Portadora AETHER E03"/>
+      <property name="Sheetname" value="portadora_e03"/>
+      <property name="Sheetfile" value="portadora_e03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe531aa3-484d-5177-949d-4b92cea68725</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Aether" part="Cable_capacidad">
+      <description>Portadora AETHER E03</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Cable_capacidad</field>
+        <field name="Footprint">Aether:Cable_capacidad</field>
+        <field name="Datasheet"/>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Aether" part="Cable_permiso">
+      <description>Portadora AETHER E03</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Cable_permiso</field>
+        <field name="Footprint">Aether:Cable_permiso</field>
+        <field name="Datasheet"/>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <pins>
+        <pin num="1" name="ON#" type="passive"/>
+        <pin num="2" name="VIN-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Aether" part="Cincon_CHB500W">
+      <description>Portadora AETHER E03</description>
+      <docs>https://www.cincon.com/productdownload/CHB500W-series-application-note.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Cincon_CHB500W</field>
+        <field name="Footprint">Aether:Cincon_CHB500W</field>
+        <field name="Datasheet">https://www.cincon.com/productdownload/CHB500W-series-application-note.pdf</field>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN+" type="power_in"/>
+        <pin num="2" name="ON#" type="input"/>
+        <pin num="4" name="VIN-" type="power_in"/>
+        <pin num="5" name="-V" type="power_out"/>
+        <pin num="6" name="-S" type="input"/>
+        <pin num="7" name="TRIM" type="input"/>
+        <pin num="8" name="+S" type="input"/>
+        <pin num="9" name="+V" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Aether" part="MLCC_1210">
+      <description>Portadora AETHER E03</description>
+      <docs>https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM31CR71H105KA61%22%5D</docs>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">MLCC_1210</field>
+        <field name="Footprint">Aether:MLCC_1210</field>
+        <field name="Datasheet">https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM31CR71H105KA61%22%5D</field>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Aether" part="Tantalio_7343">
+      <description>Portadora AETHER E03</description>
+      <docs>https://search.kemet.com/component-documentation/download/specsheet/T598D106M050ATW090</docs>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Tantalio_7343</field>
+        <field name="Footprint">Aether:Tantalio_7343</field>
+        <field name="Datasheet">https://search.kemet.com/component-documentation/download/specsheet/T598D106M050ATW090</field>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Aether" part="Terminal_cable_4mm">
+      <description>Portadora AETHER E03</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Terminal_cable_4mm</field>
+        <field name="Footprint">Aether:Terminal_cable_4mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Portadora AETHER E03</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Aether">
+      <uri>${KIPRJMOD}/Aether.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/BAT_P" class="Default">
+      <node ref="J1" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VIN+_1" pintype="power_in"/>
+    </net>
+    <net code="2" name="/BAT_R" class="Default">
+      <node ref="J1" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="VIN-_2" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="VIN-_4" pintype="power_in"/>
+    </net>
+    <net code="3" name="/ON" class="Default">
+      <node ref="J3" pin="1" pinfunction="ON#_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="ON#_2" pintype="input"/>
+    </net>
+    <net code="4" name="/RET24" class="Default">
+      <node ref="C2" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="-V_5" pintype="power_out"/>
+      <node ref="U1" pin="6" pinfunction="-S_6" pintype="input"/>
+    </net>
+    <net code="5" name="/V24" class="Default">
+      <node ref="C2" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="C3" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="+S_8" pintype="input"/>
+      <node ref="U1" pin="9" pinfunction="+V_9" pintype="power_out"/>
+    </net>
+    <net code="6" name="unconnected-(U1-TRIM-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="TRIM_7" pintype="input+no_connect"/>
+    </net>
+  </nets>
+</export>

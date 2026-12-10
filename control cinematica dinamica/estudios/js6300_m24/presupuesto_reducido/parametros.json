@@ -1,0 +1,226 @@
+{
+  "masa_compuesta_kg": 40.16651126651061,
+  "lastre_kg": 2.0,
+  "centro_m": [
+    -0.003320445393337802,
+    0.001360001993492436,
+    0.24264109170005782
+  ],
+  "inercia_kg_m2": [
+    [
+      2.5187711660907404,
+      0.010742290346077482,
+      0.09250470263697258
+    ],
+    [
+      0.010742290346077482,
+      2.7045222590296336,
+      -0.04115505920627868
+    ],
+    [
+      0.09250470263697258,
+      -0.04115505920627868,
+      1.3516008927435612
+    ]
+  ],
+  "pose_inicial": [
+    0.75,
+    3.9,
+    1.5707963267948966
+  ],
+  "paso_gazebo_s": 0.01,
+  "periodo_control_s": 0.2,
+  "puntos": [
+    [
+      0.75,
+      3.9,
+      1.5707963267948966
+    ],
+    [
+      0.75,
+      10.1,
+      1.5707963267948966
+    ],
+    [
+      9.4,
+      10.1,
+      0.0
+    ],
+    [
+      10.88,
+      8.2,
+      -1.5707963267948966
+    ],
+    [
+      11.15,
+      6.3,
+      3.141592653589793
+    ]
+  ],
+  "objetivo": [
+    9.95,
+    6.3,
+    0.25
+  ],
+  "variante": "presupuesto_reducido",
+  "inclinacion_camara_deg": -3.0,
+  "origen_urdf": "aether_js6300_m23.urdf",
+  "mundo": "js6300_m23.sdf",
+  "contacto_orugas": {
+    "masa": 40.16651126651061,
+    "inercia_z": 1.3516008927435612,
+    "semivia": 0.17400000000000002,
+    "semihuella": 0.12200000000000001,
+    "semiancho_muestreo": 0.024000000000000004,
+    "rigidez_punto": 15000,
+    "amortiguamiento_punto": 220,
+    "mu_x": 0.62,
+    "mu_y": 0.5,
+    "escala_lateral": 0.22,
+    "fuerza_motor": 144.26733998154626,
+    "muestras_por_orden": 20,
+    "piloto": "false"
+  },
+  "tolerancias_llegada_m": [
+    0.024,
+    0.012
+  ],
+  "campo_openmc": "control cinematica dinamica/estudios/js6300_m12/campo/campo_si.npz",
+  "sha256_campo_openmc": "ef520e2925ecde089b45790a62884841bbf3e57d107399dd2e782ca3e91d3351",
+  "montaje_dosimetro": {
+    "marco": "dosimetro_link",
+    "base": "base_link",
+    "xyz_m": [
+      0.0575,
+      -0.095,
+      0.232
+    ],
+    "envolvente_m": [
+      0.093,
+      0.02,
+      0.02
+    ],
+    "masa_kg": 0.43138491296211784,
+    "modelo": "Mirion STHF-R",
+    "sha256_cad": "fd52f422d254739bcfeeddd9fdc58eaf317dbe5d8c25d6552f1fa1bee7a6241d"
+  },
+  "dosis": {
+    "k_sigma": 2.0,
+    "tasa_sin_soporte_Gy_s": 0.001,
+    "presupuesto_Gy": {
+      "general": 8.0,
+      "camara": 1.8
+    },
+    "velocidades_m_s": [
+      0.35,
+      0.46
+    ],
+    "umbral_acelerar": 0.68,
+    "factor_retorno": 1.25,
+    "espera_contingencia_s": 1.5,
+    "anticipacion_m": 0.75,
+    "paso_perfil_m": 0.08,
+    "fraccion_velocidad_efectiva": 0.76,
+    "giro_estimado_rad_s": 0.42,
+    "asentamiento_s": 1.2,
+    "espera_inspeccion_s": 3.0,
+    "tolerancia_hito_m": 0.075,
+    "tolerancia_base_m": 0.012
+  },
+  "instrumento": {
+    "modelo": "Mirion STHF-R",
+    "referencia": "EM84483",
+    "unidad": "Sv/h",
+    "magnitud": "H*(10)",
+    "minimo": 0.001,
+    "maximo": 1000.0,
+    "energia_nominal_MeV": [
+      0.05,
+      2.0
+    ],
+    "variacion_respuesta_energia_rel": 0.3,
+    "respuesta_ficha": {
+      "limite_s": 1.0,
+      "factor_escalon": 10.0,
+      "banda_Sv_h": "> 0.001",
+      "criterio_t90_publicado": false
+    },
+    "t90_s": 1.0,
+    "periodo_s": 0.4,
+    "caducidad_s": 1.2,
+    "factor_GySi_a_indicacion": 4196.83202568381,
+    "transferencia": {
+      "factor_Sv_GySi": 1.1657866738010583,
+      "factor_H10_kerma_aire_Sv_Gy": 1.16,
+      "energia_Co60_MeV": [
+        1.1732,
+        1.3325
+      ],
+      "muen_aire_cm2_g": [
+        0.027037856,
+        0.0262673
+      ],
+      "muen_Si_cm2_g": [
+        0.026907072,
+        0.0261339
+      ],
+      "modelo": "Fluencia igual por fotopico; kerma colisional aproximado, sin plegado del espectro disperso"
+    },
+    "cabezal_mm": {
+      "diametro": 20.0,
+      "longitud": 93.0
+    },
+    "cabezal_kg": 0.1,
+    "interfaz_mm": [
+      63.0,
+      58.0,
+      38.0
+    ],
+    "interfaz_kg": 0.2,
+    "cable_kit_m": 50,
+    "cable_salida_fischer_m": 0.25,
+    "adaptador_pc_usb": "EM78466",
+    "xyz_m": [
+      0.0575,
+      -0.095,
+      0.232
+    ]
+  },
+  "m18": {
+    "sha256_sdf_fisico": "52d394b57c3709376ddd79d2f2c72f7683de78886c1eda2970c757e19a3f3fe5",
+    "sha256_sdf_origen": "7eae2db556f144ab1d16832a1f10d58b6737485d2dd4144fce3787290bc693a9",
+    "sha256_sdf_ejecucion": "7eae2db556f144ab1d16832a1f10d58b6737485d2dd4144fce3787290bc693a9",
+    "fuente_intervencion": "Emulador instrumental; OpenMC se conserva."
+  },
+  "horizonte_s": 115.0,
+  "m20": {
+    "caso": "cruce_cercano",
+    "sha256_sdf_m18": "7eae2db556f144ab1d16832a1f10d58b6737485d2dd4144fce3787290bc693a9",
+    "sha256_sdf_ejecucion": "d78cfa9f1d81f4fd3082015385e3841e9881a6542a6c2a0d55cbac5f6935e654",
+    "radio_circunscrito_base_m": 0.29627858511880334,
+    "ancho_base_m": 0.42,
+    "obstaculos": []
+  },
+  "m23": {
+    "corredor_x_m": [
+      0.0,
+      1.4999999999999998
+    ],
+    "cruce": {
+      "id": "m23_obstaculo_cruce",
+      "dimensiones_m": [
+        0.38,
+        0.42,
+        0.6
+      ],
+      "x_inicial_m": 0.21,
+      "x_final_m": 1.29,
+      "y_m": 5.22,
+      "z_m": 0.3,
+      "t_inicio_s": 1.35,
+      "t_final_s": 4.95,
+      "velocidad_x_m_s": 0.3,
+      "fuente_verdad": "obstaculo_gazebo.csv"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+% Lámina original inspirada en la representación de redes densas de TikZ.net.
+\begingroup
+\definecolor{dqnTinta}{HTML}{183247}
+\definecolor{dqnActiva}{HTML}{205779}
+\definecolor{dqnOculta}{HTML}{226D62}
+\definecolor{dqnObjetivo}{HTML}{6E4273}
+\definecolor{dqnMascara}{HTML}{89531A}
+\definecolor{dqnBorde}{HTML}{B5C3CC}
+\definecolor{dqnPapel}{HTML}{F0F5F8}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\normalfont\normalsize,text=dqnTinta,
+  titulo/.style={anchor=west,font=\normalfont\bfseries,inner sep=0pt},
+  rotulo/.style={inner sep=.45mm,align=center},
+  borde/.style={draw=dqnBorde,line width=.52pt},
+  paso/.style={draw=dqnActiva,line width=.8pt,-{Stealth[length=1.8mm,width=1.2mm]}},
+  veto/.style={paso,draw=dqnMascara,densely dashed},
+  bloque/.style={draw=dqnBorde,fill=white,line width=.52pt,rounded corners=.8mm,
+    minimum height=9mm,align=center,inner sep=1.1mm}]
+  \node[titulo] at (0,207) {(a) Red activa en la planificación del brazo};
+  \draw[borde] (0,202.5) -- (153,202.5);
+  \foreach \x/\nombre/\dim in {29/{Entrada}/{15 variables},63.5/{Densa 1}/{48 ReLU},
+      99.5/{Densa 2}/{48 ReLU},132/{Salida}/{6 valores lineales}}{
+    \node[font=\normalfont\bfseries,inner sep=0pt] at (\x,196.8) {\nombre};
+    \node[rotulo] at (\x,191.7) {\dim};
+  }
+
+  % Se colocan las 117 unidades de las cuatro capas. Cada nodo es individual.
+  \foreach[count=\i] \y in {172,167,162,151,146,141,136,131,126,116,111,106,101,96,91}{
+    \coordinate (dqn-s-\i) at (29,\y);
+    \ifnum\i<4 \def\tono{dqnActiva}\else
+      \ifnum\i<10 \def\tono{dqnOculta}\else \def\tono{dqnMascara}\fi
+    \fi
+    \filldraw[fill=\tono!21,draw=\tono,line width=.52pt] (dqn-s-\i) circle[radius=1.21mm];
+  }
+  \foreach \j in {1,...,48}{
+    \coordinate (dqn-huno-\j) at (63.5,{183.5-2.08*(\j-1)});
+    \coordinate (dqn-hdos-\j) at (99.5,{183.5-2.08*(\j-1)});
+    \filldraw[fill=dqnOculta!30,draw=dqnOculta,line width=.45pt]
+       (dqn-huno-\j) circle[radius=.79mm] (dqn-hdos-\j) circle[radius=.79mm];
+  }
+  \foreach[count=\i] \y/\accion in {167/{+X},152/{-X},137/{+Y},122/{-Y},107/{+Z},92/{-Z}}{
+    \coordinate (dqn-q-\i) at (132,\y);
+    \filldraw[fill=dqnActiva!23,draw=dqnActiva,line width=.6pt] (dqn-q-\i) circle[radius=1.3mm];
+    \node[rotulo,anchor=west] at (135.3,\y) {$Q_{\accion}$};
+  }
+
+  % Aristas representativas de cada producto denso.
+  \begin{scope}[on background layer]
+    \draw[dqnActiva!69,line width=.57pt]
+      foreach \i in {2,6,12}{foreach \j in {7,19,31,43}{
+        (dqn-s-\i) -- (dqn-huno-\j)}};
+    \draw[dqnOculta!68,line width=.57pt]
+      foreach \i in {7,19,31,43}{foreach \j in {7,19,31,43}{
+        (dqn-huno-\i) -- (dqn-hdos-\j)}};
+    \draw[dqnActiva!67,line width=.57pt]
+      foreach \i in {7,19,31,43}{foreach \j in {1,...,6}{
+        (dqn-hdos-\i) -- (dqn-q-\j)}};
+  \end{scope}
+  \foreach \j in {7,19,31,43}{
+    \filldraw[fill=dqnOculta!50,draw=dqnTinta,line width=.52pt]
+      (dqn-huno-\j) circle[radius=1.03mm] (dqn-hdos-\j) circle[radius=1.03mm];
+  }
+  \foreach \arr/\centro/\ab/\texto/\variable/\tonorotulo in {
+      174/167/160/{Error TCP}/{\widehat{\boldsymbol e}_k}/dqnActiva,
+      153/138.5/124/{Fase activa}/{\boldsymbol u(f_k)}/dqnOculta,
+      118/103.5/89/{Máscara}/{\boldsymbol m_k}/dqnMascara}{
+    \draw[draw=\tonorotulo,line width=.58pt] (25,\arr) -- (22.6,\arr) -- (22.6,\ab) -- (25,\ab);
+    \node[align=left,anchor=west,inner sep=0pt,text=\tonorotulo] at (0,\centro)
+      {\texto\\$\variable$};
+  }
+  \foreach \x/\nivel/\nt/\ns in {46/1/{15\times48}/48,81.5/2/{48\times48}/48,116/3/{48\times6}/6}{
+    \node[rotulo] at (\x,78.4) {$W_{\nivel}:\ \nt$};
+    \node[rotulo] at (\x,73.2) {$\boldsymbol b_{\nivel}:\ \ns$};
+  }
+  \node[rotulo] at (76.5,66.9) {Aristas ilustrativas de la conectividad densa · 3312 pesos y 102 sesgos por red};
+  \draw[draw=dqnActiva,line width=.57pt] (146.2,170) -- (150.4,170) -- (150.4,89) -- (146.2,89);
+  \node[bloque,draw=dqnActiva,fill=dqnPapel,minimum width=74mm] (dqn-eleccion) at (76.5,55.9)
+    {$a_k=\displaystyle\arg\max_{a:\,m_{k,a}=1}Q_\theta(\boldsymbol s_k,a)$};
+  \draw[paso] (150.4,89) -- (150.4,55.9) -- (dqn-eleccion.east);
+  \draw[veto] (22.6,89) -- (13,89) -- (13,55.9) -- (dqn-eleccion.west);
+  \node[rotulo,text=dqnMascara] at (24.8,60.7) {Filtro};
+  \node[rotulo,text=dqnActiva] at (129.7,60.7) {Seis valores Q};
+
+  \node[titulo] at (0,45.5) {(b) Redes activa y objetivo durante el entrenamiento};
+  \draw[borde] (0,40.9) -- (153,40.9);
+  \node[titulo,text=dqnActiva] at (0,36.3) {Red activa $Q_\theta$};
+  \node[titulo,text=dqnObjetivo] at (0,17.9) {Red objetivo $Q_{\bar\theta}$};
+
+  % Las miniaturas de entrenamiento comparten la topología de la red activa.
+  \foreach \clave/\y/\tono in {act/28.1/dqnActiva,obj/9.7/dqnObjetivo}{
+    \node[rotulo] at (1.2,\y) {$s'$};
+    \foreach \capa in {0,...,3}{
+      \foreach \neurona in {-1,0,1}{
+        \coordinate (dqn-\clave-\capa-\neurona) at ({8+10*\capa},{\y+2.4*\neurona});
+      }
+    }
+    \foreach \origen/\siguiente in {0/1,1/2,2/3}{
+      \draw[draw=\tono!57,line width=.31pt]
+        foreach \i in {-1,0,1}{foreach \j in {-1,0,1}{
+           (dqn-\clave-\origen-\i) -- (dqn-\clave-\siguiente-\j)}};
+    }
+    \foreach \capa in {0,...,3}{\foreach \neurona in {-1,0,1}{
+      \filldraw[draw=\tono,fill=white,line width=.45pt] (dqn-\clave-\capa-\neurona) circle[radius=.72mm];
+    }}
+  }
+  \node[bloque,draw=dqnActiva!72,fill=dqnActiva!6,minimum width=49mm] (dqn-selecta) at (80,28.1)
+    {Selecciona $a^*$ admisible};
+  \node[bloque,draw=dqnObjetivo!72,fill=dqnObjetivo!7,minimum width=49mm] (dqn-evalua) at (80,9.7)
+    {Evalúa $Q_{\bar\theta}(s',a^*)$};
+  \node[bloque,draw=dqnObjetivo!72,fill=dqnObjetivo!7,minimum width=40mm] (dqn-td) at (132.5,9.7)
+    {Objetivo TD\\$y=r+\gamma Q_{\bar\theta}(s',a^*)$};
+  \node[rotulo] at (131.3,28.1) {Si termina o se agotan las\\acciones admisibles, $y=r$.};
+  \draw[paso] (41.6,28.1) -- (dqn-selecta.west);
+  \draw[paso] (dqn-selecta.south) -- node[rotulo,right] {$a^*$} (dqn-evalua.north);
+  \draw[paso,draw=dqnObjetivo] (41.6,9.7) -- (dqn-evalua.west);
+  \draw[paso,draw=dqnObjetivo] (dqn-evalua.east) -- (dqn-td.west);
+  \node[rotulo] at (76.5,0.8)
+    {Ambas redes son $15\to48\to48\to6$\hspace{1mm}\textcolor{dqnBorde}{$\mid$}\hspace{1mm}3414 parámetros por red};
+  \node[rotulo] at (76.5,-4.6)
+    {Huber compara $y$ y $Q_\theta(s,a)$. Adam ajusta $\theta$. Copia $\bar\theta\gets\theta$ cada 200 ajustes.};
+\end{tikzpicture}%
+\endgroup
